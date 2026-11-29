@@ -1,0 +1,91 @@
+{
+ "id": "pyog_sh100_haruki",
+ "status": "ready-ep031-shorts",
+ "hook": "고통은 다리에|괴로움은 머릿속에",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "백 킬로미터를 달리던 소설가 하루키는, 몸이 고기 분쇄기에 갈려 나가는 것 같았대요.",
+    "caption": "100킬로미터를 달리던 소설가 하루키는, 몸이 고기 분쇄기에 갈려 나가는 것 같았대요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "다른 주자들이 하나둘 그를 앞질러 갔고, 일흔쯤 된 할머니는 지나가며 외쳤대요. 힘내요!",
+    "caption": "다른 주자들이 하나둘 그를 앞질러 갔고, 일흔쯤 된 할머니는 지나가며 외쳤대요. 힘내요!"
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그는 속으로 되뇌었어요. 나는 기계다. 아무것도 느낄 필요 없다. 그런데 칠십오 킬로미터 지점에서, 그를 짓누르던 피로가 사라졌어요.",
+    "caption": "그는 속으로 되뇌었어요. 나는 기계다. 아무것도 느낄 필요 없다. 그런데 75킬로미터 지점에서, 그를 짓누르던 피로가 사라졌어요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그는 달리기 책의 첫머리에, 이 말을 적었어요. 고통은 피할 수 없지만, 괴로움은 선택이다.",
+    "caption": "그는 달리기 책의 첫머리에, 이 말을 적었어요. 고통은 피할 수 없지만, 괴로움은 선택이다."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "고통은 다리에 있고, 괴로움은 머릿속에 있어요. 다리의 고통은 어쩔 수 없지만, 머릿속 목소리를 들을지 말지는 내가 정할 수 있어요.",
+    "caption": "고통은 다리에 있고, 괴로움은 머릿속에 있어요. 다리의 고통은 어쩔 수 없지만, 머릿속 목소리를 들을지 말지는 내가 정할 수 있어요."
+   }
+  ],
+  "images": [
+   "a Japanese man in his late forties with short black hair, wearing a white running cap, a sweat-soaked gray running shirt and black running shorts, seen from the side and behind so his face is not detailed, running alone along a long lakeside road in Hokkaido in early summer, exhausted, morning mist over the lake",
+   {
+    "prompt": "a tiny cheerful Japanese woman around seventy in running clothes passing a Japanese man in his late forties with short black hair, wearing a white running cap, a sweat-soaked gray running shirt and black running shorts, seen from the side and behind so his face is not detailed on a lakeside road, waving and shouting encouragement",
+    "ref": 0
+   },
+   {
+    "prompt": "a Japanese man in his late forties with short black hair, wearing a white running cap, a sweat-soaked gray running shirt and black running shorts, seen from the side and behind so his face is not detailed, running steadily on the lakeside road at golden dusk, calm and quiet, the lake glowing",
+    "ref": 0
+   },
+   "close-up of worn running shoes on a wet asphalt road beside a calm lake, soft morning light",
+   {
+    "prompt": "a Japanese man in his late forties with short black hair, wearing a white running cap, a sweat-soaked gray running shirt and black running shorts, seen from the side and behind so his face is not detailed, slowing to a walk after crossing a simple finish line by the lake at evening, peaceful and spent",
+    "ref": 0
+   }
+  ],
+  "animate": [
+   {
+    "image": 0,
+    "motion": "morning mist drifts slowly over the lake as soft light shimmers on the water"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

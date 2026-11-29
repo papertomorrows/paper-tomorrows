@@ -1,0 +1,88 @@
+{
+ "id": "pyog_sh101_deepsea",
+ "status": "ready-ep031-shorts",
+ "hook": "즐거움과 기쁨은|달라요",
+ "hook_size": 104,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "좋아하는 일인데, 왜 이렇게 힘들까요. 즐거움과 기쁨이 다르기 때문이에요.",
+    "caption": "좋아하는 일인데, 왜 이렇게 힘들까요. 즐거움과 기쁨이 다르기 때문이에요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "즐거움은 바다 위의 파도 같아요. 반짝 왔다가, 금방 사라지죠.",
+    "caption": "즐거움은 바다 위의 파도 같아요. 반짝 왔다가, 금방 사라지죠."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "기쁨은 깊은 바다예요. 위에서 파도가 아무리 쳐도, 깊은 곳은 고요해요.",
+    "caption": "기쁨은 깊은 바다예요. 위에서 파도가 아무리 쳐도, 깊은 곳은 고요해요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그래서 기쁨은 힘든 날에도 사라지지 않아요. 내가 원하는 쪽으로 살고 있다는 꽉 찬 느낌이, 밑바닥에서 나를 받쳐 줘요.",
+    "caption": "그래서 기쁨은 힘든 날에도 사라지지 않아요. 내가 원하는 쪽으로 살고 있다는 꽉 찬 느낌이, 밑바닥에서 나를 받쳐 줘요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "힘든 날에도 깊은 곳에 기쁨이 느껴진다면, 그 길은 당신이 걸어도 좋은 길이에요.",
+    "caption": "힘든 날에도 깊은 곳에 기쁨이 느껴진다면, 그 길은 당신이 걸어도 좋은 길이에요."
+   }
+  ],
+  "images": [
+   "a Korean woman in her late twenties with a neat black hair bun, wearing a black leotard, pale pink tights and a soft gray wrap cardigan, sitting on the floor of an empty ballet studio after a long practice, tired, untying her pointe shoes, late afternoon window light",
+   "sparkling restless waves on the sea surface under a bright sky, painterly",
+   "the calm deep ocean far below the surface, soft rays of light falling into still blue water, serene",
+   {
+    "prompt": "a Korean woman in her late twenties with a neat black hair bun, wearing a black leotard, pale pink tights and a soft gray wrap cardigan, dancing alone in the empty ballet studio, eyes closed, serene and fulfilled, warm window light",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with a neat black hair bun, wearing a black leotard, pale pink tights and a soft gray wrap cardigan, walking home along a quiet street at dusk with a ballet bag on her shoulder, a gentle content smile",
+    "ref": 0
+   }
+  ],
+  "animate": [
+   {
+    "image": 0,
+    "motion": "dust motes float slowly in the window light as she takes a long slow breath"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

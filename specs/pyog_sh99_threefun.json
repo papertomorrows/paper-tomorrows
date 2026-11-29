@@ -1,0 +1,94 @@
+{
+ "id": "pyog_sh99_threefun",
+ "status": "ready-ep031-shorts",
+ "hook": "재미에는|세 가지가 있어요",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "산을 오르는 사람들 사이엔, 재미에 세 가지 종류가 있다는 말이 있어요.",
+    "caption": "산을 오르는 사람들 사이엔, 재미에 세 가지 종류가 있다는 말이 있어요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "첫 번째 재미는, 할 때도 즐겁고 지나서도 즐거운 재미예요. 맛있는 음식, 좋아하는 사람과의 수다처럼요.",
+    "caption": "첫 번째 재미는, 할 때도 즐겁고 지나서도 즐거운 재미예요. 맛있는 음식, 좋아하는 사람과의 수다처럼요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "두 번째 재미는, 하는 동안엔 괴로운데, 다 끝나고 돌아보면 가장 빛나는 기억이 되는 재미예요. 숨이 턱까지 차던 새벽 산행처럼요.",
+    "caption": "두 번째 재미는, 하는 동안엔 괴로운데, 다 끝나고 돌아보면 가장 빛나는 기억이 되는 재미예요. 숨이 턱까지 차던 새벽 산행처럼요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "세 번째 재미는, 하는 동안에도 지나고 나서도 괴로운 일이에요. 이건 어쩌면, 방향을 바꾸라는 신호일지도 몰라요.",
+    "caption": "세 번째 재미는, 하는 동안에도 지나고 나서도 괴로운 일이에요. 이건 어쩌면, 방향을 바꾸라는 신호일지도 몰라요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "좋아하는 일인데 힘들다면, 지금 두 번째 재미의 한가운데를 지나고 있는 건지도 몰라요.",
+    "caption": "좋아하는 일인데 힘들다면, 지금 두 번째 재미의 한가운데를 지나고 있는 건지도 몰라요."
+   }
+  ],
+  "images": [
+   "a Korean woman in her early thirties with a high black ponytail, wearing a red windbreaker jacket and carrying a gray hiking backpack, standing with a headlamp at the foot of a misty mountain trail before dawn, the last stars fading above the ridge",
+   {
+    "prompt": "a Korean woman in her early thirties with a high black ponytail, wearing a red windbreaker jacket and carrying a gray hiking backpack, laughing warmly with a friend over hot food at a cozy little restaurant in the evening",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her early thirties with a high black ponytail, wearing a red windbreaker jacket and carrying a gray hiking backpack, climbing steep old stone stairs on a forested mountain, out of breath, hands on her knees, morning mist",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her early thirties with a high black ponytail, wearing a red windbreaker jacket and carrying a gray hiking backpack, standing still at a fork in a foggy mountain trail, looking thoughtfully down a different path",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her early thirties with a high black ponytail, wearing a red windbreaker jacket and carrying a gray hiking backpack, standing on a mountain summit above a sea of clouds at sunrise, shoulders relaxed, a quiet smile",
+    "ref": 0
+   }
+  ],
+  "animate": [
+   {
+    "image": 0,
+    "motion": "her breath fogs in the cold air as the headlamp beam flickers softly and the stars slowly fade"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

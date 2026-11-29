@@ -6,7 +6,7 @@
  "brand_mark": true,
  "mark_text": "당신만의 게임",
  "kicker_text": "당신만의 게임",
- "status": "ready-ep031-full",
+ "status": "ready-ep031-full2",
  "music": "outputs/shorts/pyog_test1/music.mp3",
  "speed": 1.14,
  "captions": true,
@@ -207,6 +207,7 @@
   266074,
   266079,
   266080,
+  266987,
   271871,
   272617,
   272620,
@@ -272,8 +273,7 @@
    "outputs/shorts/pyog_sh101_deepsea/anim_00.mp4",
    "outputs/shorts/pyog_sh101_deepsea/img_01.jpg",
    "outputs/shorts/pyog_sh101_deepsea/img_02.jpg",
-   "outputs/shorts/pyog_sh101_deepsea/img_03.jpg",
-   "outputs/shorts/pyog_sh101_deepsea/img_04.jpg"
+   "outputs/shorts/pyog_sh101_deepsea/img_03.jpg"
   ],
   "end": [
    "outputs/shorts/pyog_sh99_threefun/img_04.jpg"

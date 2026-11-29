@@ -154,7 +154,7 @@
 
 우리는 각자 자기 산을 오르는 것 같지만, 사실 같은 산을 함께 오르고 있는 거예요. 내가 지금 넘고 있는 이 구간을, 누군가는 이미 지나왔고, 누군가는 곧 지나갈 거예요. 그래서 오르막을 밀어내지 않고 받아들일 때, 마음이 맑아지고, 꼭 필요한 순간에 필요한 사람과 도움이 나타나곤 해요.
 
-<!-- section: m1 | visuals: writing desk morning, notebook pen, sunrise window, coffee writing | title: 오늘의 몫만 정하기 | ai: a writer at a desk before dawn with a fresh pot of coffee and a neat stack of finished manuscript pages, painterly, cinematic -->
+<!-- section: m1 | visuals: writing notebook, typing laptop, coffee morning, sunrise window, desk work, mountain trail morning | title: 오늘의 몫만 정하기 | ai: a writer at a desk before dawn with a fresh pot of coffee and a neat stack of finished manuscript pages, painterly, cinematic | paint: a stack of finished handwritten pages on a desk at sunrise, painterly, cinematic; a hiker taking the first steps up a trail at sunrise, painterly, cinematic; a quiet desk with a coffee cup and an open notebook in soft morning light, painterly, cinematic -->
 그럼 이제, 힘든 과정을 피하지 않으면서도 조금 더 즐기며 지나가는 방법을, 세 가지로 이야기해 볼게요.
 
 먼저, 오늘의 몫만 정해 두는 거예요.
@@ -165,7 +165,7 @@
 
 오늘의 몫을 해냈다면, 그날은 그걸로 충분해요. 더 하지 못했다고 나를 다그칠 필요가 없어요. 산도 하루에 다 오르지 않아요. 오늘 오를 만큼 오르고, 내일 또 오르면 돼요.
 
-<!-- section: m2 | visuals: journal writing night, friends talking, mountain shelter, hiker drinking water | title: 투덜거려도 괜찮아 | ai: a woman writing in a journal at night by a warm lamp, a small tired smile, painterly, cinematic; hikers resting at a wooden mountain shelter drinking water, painterly, cinematic -->
+<!-- section: m2 | visuals: journal writing, diary, friends talking cafe, park bench rest, hiker resting | title: 투덜거려도 괜찮아 | ai: a woman writing in a journal at night by a warm lamp, a small tired smile, painterly, cinematic; hikers resting at a wooden mountain shelter drinking water, painterly, cinematic | paint: two friends talking honestly over tea at a kitchen table at night, painterly, cinematic; a hiker sitting on a bench at a mountain rest stop, eyes closed, resting, painterly, cinematic; an open journal with a pen and a cup of tea on a bedside table at night, painterly, cinematic -->
 다음은, 힘들 때 힘들다고 말해도 괜찮다고, 나에게 허락해 주는 거예요.
 
 우리는 좋아서 시작한 일이니까, 힘들다고 말하면 안 될 것 같은 마음이 들어요. 내가 고른 길인데 불평하면 안 되지, 하고요. 그래서 괜찮은 척하다가, 어느 날 한꺼번에 무너지기도 해요.
@@ -178,7 +178,7 @@
 
 힘든 과정을 받아들인다는 건, 아파도 무조건 참고 달리라는 뜻이 아니에요. 지칠 땐 쉬고, 다시 일어날 힘이 생기면, 그때 다시 걸으면 돼요.
 
-<!-- section: m3 | visuals: flag mountain, trail marker, hiking progress, celebration, mountain path sunrise | title: 작은 깃발 꽂기 | ai: small colorful flags planted along a winding mountain trail at intervals, morning light, painterly, cinematic -->
+<!-- section: m3 | visuals: trail marker, prayer flags, hiking trail, mountain path, footsteps trail, hikers celebrating | title: 작은 깃발 꽂기 | ai: small colorful flags planted along a winding mountain trail at intervals, morning light, painterly, cinematic | paint: a hiker raising a small fist in quiet celebration at a trail signpost, painterly, cinematic; a wooden trail signpost on a mountain path at golden hour, painterly, cinematic -->
 마지막은, 큰 정상만 바라보지 말고, 가는 길에 작은 깃발을 여러 개 꽂아 두는 거예요.
 
 목표가 크면 클수록, 그곳까지의 길은 멀고 힘들게 느껴져요. 저기까지 언제 가나, 하는 생각에 오늘 한 일이 하찮아 보이기도 하고요.

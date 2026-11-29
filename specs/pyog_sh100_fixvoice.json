@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh100_haruki",
- "status": "done",
+ "status": "ready-ep031-fixvoice2",
  "assets": {
   "voices": [
    {
@@ -9,8 +9,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "백 킬로미터를 달리던 소설가 하루키는, 몸이 고기 분쇄기에 갈려 나가는 것 같았대요.",
-    "caption": "100킬로미터를 달리던 소설가 하루키는, 몸이 고기 분쇄기에 갈려 나가는 것 같았대요."
+    "text": "백 킬로미터를 달리던 소설가 하루키는, 몸이 금방이라도 산산이 무너져 내릴 것 같았대요.",
+    "caption": "100킬로미터를 달리던 소설가 하루키는, 몸이 금방이라도 산산이 무너져 내릴 것 같았대요."
    }
   ],
   "images": [],

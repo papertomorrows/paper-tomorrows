@@ -44,7 +44,7 @@
 <!-- section: haruki2 | visuals: running road, marathon runner, lake morning, runners race, lake mist | paint: a weary runner on a long lakeside road in early summer, painterly, cinematic; an open book on a wooden table beside a pair of running shoes, painterly, cinematic -->
 1996년 6월, 하루키는 홋카이도의 한 호숫가에서 100킬로미터를 달리는 대회에 나가요. 마라톤의 두 배가 넘는 거리예요.
 
-그날의 이야기를 그는 나중에 책에 이렇게 남겼어요. 몸이 고기 분쇄기에 천천히 갈려 나가는 것 같았다고요. 주차 브레이크를 채운 채 오르막을 오르는 자동차 같았다고요.
+그날의 이야기를 그는 나중에 책에 이렇게 남겼어요. 몸이 금방이라도 산산이 무너져 내릴 것 같았다고요. 주차 브레이크를 채운 채 오르막을 오르는 자동차 같았다고요.
 
 다른 주자들이 하나둘 그를 앞질러 갔어요. 그러다 일흔쯤 되어 보이는 작은 할머니가 그를 지나치면서, 이렇게 외쳤대요. 힘내요!
 

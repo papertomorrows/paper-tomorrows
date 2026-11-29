@@ -845,9 +845,10 @@ def main(spec: str):
         urls = {}
         # an image may be {"prompt": ..., "ref": k}: drawn after image k, with image k as character reference
         img_specs = [p if isinstance(p, dict) else {"prompt": p} for p in a.get("images", [])]
-        a["images"] = [d["prompt"] for d in img_specs]
+        a["images"] = [d.get("prompt", "") for d in img_specs]
+        # {"skip": true} keeps an existing image; {"prompt", "ref_url"} redraws one against an already published image
         imgs = [generate_image.spawn(f"{d['prompt']} {a.get('style', '')}", 3000 + i, iw, ih)
-                if "ref" not in d else None for i, d in enumerate(img_specs)]
+                if "ref" not in d and "ref_url" not in d and not d.get("skip") else None for i, d in enumerate(img_specs)]
         for name, c in calls.items():
             try:
                 r = c.get()
@@ -870,7 +871,8 @@ def main(spec: str):
                     print(f"ASSET FAILED img {i} try {attempt}: {str(exc)[:300]}")
         ref_calls = {i: generate_image.spawn(
             f"The same person(s) as in the reference image, same face, hair and clothes. {d['prompt']} {a.get('style', '')}",
-            3000 + i, iw, ih, [urls[d["ref"]]]) for i, d in enumerate(img_specs) if "ref" in d and urls.get(d["ref"])}
+            3000 + i, iw, ih, [d["ref_url"] if "ref_url" in d else urls[d["ref"]]]) for i, d in enumerate(img_specs)
+            if "ref_url" in d or ("ref" in d and urls.get(d["ref"]))}
         for i, c in ref_calls.items():
             try:
                 u, data = c.get()

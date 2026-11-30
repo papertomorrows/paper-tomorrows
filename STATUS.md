@@ -166,3 +166,10 @@ Write the first draft this way so fewer revision rounds are needed:
 - Hailuo motion on complex body action (high jump) came out wrong (jumper ends up standing / face down). Use stills for athletic motion.
 - Careful with regex edits of section headers: a non-greedy `.*?` with re.S once spanned several headers and copied Fosbury prompts into the `day` section. Edit headers per section, then print every section's ai list to verify.
 - Script rule (user, 2026-11-30, applies to ALL future scripts): easy but precise and delicate — never compress into vague phrases; say exactly what is meant (e.g. not "흐름이 막혔다" but "이 문제가 생긴 근본적인 이유는 뭘까요").
+
+## 롱폼 화면-나레이션 맞추기 규칙 (2026-11-30, EP032부터 기본)
+- 섹션 하나에 검색어 한 묶음을 주면 영상이 섹션 전체에 섞여 깔려서 말과 화면이 어긋남 (EP031 하루키: 글쓰기 이야기에 달리기 영상).
+- 이야기 주제가 바뀌는 문단마다 제목 없는 하위 섹션으로 나누고, 문단 내용에 맞는 visuals/ai/paint/short_media를 따로 지정 (EP032는 47개).
+- para_gap = section_gap(1.0)이라 나눠도 나레이션 타이밍은 그대로.
+- 렌더 전 preview로 picks.txt를 문단 내용과 대조해 vetting, 렌더 후 자막 타임라인과 화면을 나란히 놓고 검사.
+- 기존 ai/paint 프롬프트 문자열을 그대로 재사용하면 캐시되어 무료. max_ai_fallbacks = 이번 렌더에서 새로 생성할 수 있는 그림 수.

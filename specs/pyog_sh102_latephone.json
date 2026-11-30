@@ -1,0 +1,94 @@
+{
+ "id": "pyog_sh102_latephone",
+ "status": "ready-ep032-shorts",
+ "hook": "새벽 휴대폰,|의지 탓이 아니에요",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "새벽까지 휴대폰을 놓지 못한 날, 우리는 보통 이렇게 생각해요. 내 의지가 약해서 그래.",
+    "caption": "새벽까지 휴대폰을 놓지 못한 날, 우리는 보통 이렇게 생각해요. 내 의지가 약해서 그래."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그런데 궁금한 마음으로 왜를 물어 내려가 보면, 다른 답이 나와요. 이대로 자면, 오늘 하루가 그냥 끝나 버릴 것 같았어요.",
+    "caption": "그런데 궁금한 마음으로 왜를 물어 내려가 보면, 다른 답이 나와요. 이대로 자면, 오늘 하루가 그냥 끝나 버릴 것 같았어요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "오늘 하루에, 온전히 나를 위한 시간이 하나도 없었거든요. 거절하면 미움받을 것 같아서, 하루 종일 다른 사람의 일정에 맞춰 움직였어요.",
+    "caption": "오늘 하루에, 온전히 나를 위한 시간이 하나도 없었거든요. 거절하면 미움받을 것 같아서, 하루 종일 다른 사람의 일정에 맞춰 움직였어요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "늦은 밤의 휴대폰은, 하루 동안 잃어버린 나의 시간을, 잠을 줄여서라도 되찾고 싶었던 마음이었던 거예요.",
+    "caption": "늦은 밤의 휴대폰은, 하루 동안 잃어버린 나의 시간을, 잠을 줄여서라도 되찾고 싶었던 마음이었던 거예요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그러니 나를 혼내는 대신, 내일은 하루 일정표에 나만의 시간 삼십 분을 먼저 적어 넣어 주세요.",
+    "caption": "그러니 나를 혼내는 대신, 내일은 하루 일정표에 나만의 시간 삼십 분을 먼저 적어 넣어 주세요."
+   }
+  ],
+  "images": [
+   "a Korean woman in her late twenties with a short black bob haircut and straight bangs, wearing a cream knit cardigan over a white t-shirt, lying in bed in a dark bedroom late at night, her face lit only by the blue glow of her phone screen, eyes tired but still scrolling",
+   {
+    "prompt": "a Korean woman in her late twenties with a short black bob haircut and straight bangs, wearing a cream knit cardigan over a white t-shirt, sitting on the edge of her bed at night, holding the phone loosely, staring into the dark with a thoughtful, wistful face",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with a short black bob haircut and straight bangs, wearing a cream knit cardigan over a white t-shirt, at a busy office desk in the daytime, colleagues on both sides handing her papers and asking favors, she nods with a polite tired smile",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with a short black bob haircut and straight bangs, wearing a cream knit cardigan over a white t-shirt, standing alone by a dark window at night, the phone glowing in her hand, city lights far away, a lonely gentle mood",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with a short black bob haircut and straight bangs, wearing a cream knit cardigan over a white t-shirt, sitting alone on a sunny park bench in the afternoon, reading a book with a cup of tea, relaxed and peaceful, soft golden light",
+    "ref": 0
+   }
+  ],
+  "animate": [
+   {
+    "image": 0,
+    "motion": "the phone screen light flickers softly on her tired face as she slowly scrolls, the dark room still"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

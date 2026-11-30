@@ -1,0 +1,94 @@
+{
+ "id": "pyog_sh103_comfort",
+ "status": "ready-ep032-shorts",
+ "hook": "마음이 편하면|맞는 길일까요?",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "마음이 편안하면, 맞는 길일까요? 꼭 그렇진 않아요.",
+    "caption": "마음이 편안하면, 맞는 길일까요? 꼭 그렇진 않아요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "익숙하고 편한 자리에 머무는 게, 사실은 새로운 일을 피하고 있는 걸 수도 있거든요.",
+    "caption": "익숙하고 편한 자리에 머무는 게, 사실은 새로운 일을 피하고 있는 걸 수도 있거든요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "반대로 마음이 떨린다고, 늘 틀린 길인 것도 아니에요. 처음 가 보는 길 앞에서는, 누구나 조금은 떨리니까요.",
+    "caption": "반대로 마음이 떨린다고, 늘 틀린 길인 것도 아니에요. 처음 가 보는 길 앞에서는, 누구나 조금은 떨리니까요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그래서 결정 하나를 앞에 두고, 조용히 물어봐요. 이 일을 떠올리면, 내 영혼은 지금 어떤 기분일까.",
+    "caption": "그래서 결정 하나를 앞에 두고, 조용히 물어봐요. 이 일을 떠올리면, 내 영혼은 지금 어떤 기분일까."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "떨리면서도 설레는지, 편하긴 한데 답답한지. 그 작은 차이를 알아차릴수록, 나에게 맞는 선택이 조금씩 보여요.",
+    "caption": "떨리면서도 설레는지, 편하긴 한데 답답한지. 그 작은 차이를 알아차릴수록, 나에게 맞는 선택이 조금씩 보여요."
+   }
+  ],
+  "images": [
+   "a Korean man in his mid thirties with short neat black hair and round thin-framed glasses, wearing an olive green wool coat over a gray sweater, sitting in a deep cozy armchair in a warm lamp-lit room at dusk, looking out the window at a faraway glowing road on the horizon",
+   {
+    "prompt": "a Korean man in his mid thirties with short neat black hair and round thin-framed glasses, wearing an olive green wool coat over a gray sweater, standing inside the same cozy warm room, looking at a closed wooden door with a hesitant, restless face",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean man in his mid thirties with short neat black hair and round thin-framed glasses, wearing an olive green wool coat over a gray sweater, standing at the entrance of an unfamiliar misty forest path at dawn, one foot forward, nervous but curious eyes",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean man in his mid thirties with short neat black hair and round thin-framed glasses, wearing an olive green wool coat over a gray sweater, sitting quietly on a wooden bench by a calm lake, eyes closed, one hand resting on his chest, listening inward",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean man in his mid thirties with short neat black hair and round thin-framed glasses, wearing an olive green wool coat over a gray sweater, walking forward on a bright open path at sunrise, a small quiet smile, light breeze in his coat",
+    "ref": 0
+   }
+  ],
+  "animate": [
+   {
+    "image": 0,
+    "motion": "the lamp light flickers warmly and the curtain sways gently while far away the road on the horizon glows"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

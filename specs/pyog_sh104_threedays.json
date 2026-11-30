@@ -1,0 +1,94 @@
+{
+ "id": "pyog_sh104_threedays",
+ "status": "ready-ep032-shorts",
+ "hook": "사흘 만에 그만둔 결심,|진짜 이유",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "아침 운동, 또 사흘 만에 그만두셨나요? 의지가 약해서라고 생각했다면, 왜를 몇 번만 더 물어보세요.",
+    "caption": "아침 운동, 또 사흘 만에 그만두셨나요? 의지가 약해서라고 생각했다면, 왜를 몇 번만 더 물어보세요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "나흘째 아침에 일어날 수 없었던 건, 사흘 내내 평소보다 한 시간 일찍 일어나서, 몸이 지쳐 있었기 때문이에요.",
+    "caption": "나흘째 아침에 일어날 수 없었던 건, 사흘 내내 평소보다 한 시간 일찍 일어나서, 몸이 지쳐 있었기 때문이에요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "일어나는 시간은 당겼는데, 자는 시간은 그대로였어요. 밤에 하던 일을, 하나도 줄이지 않았거든요.",
+    "caption": "일어나는 시간은 당겼는데, 자는 시간은 그대로였어요. 밤에 하던 일을, 하나도 줄이지 않았거든요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "처음부터, 하루의 시간이 맞지 않는 계획이었던 거예요.",
+    "caption": "처음부터, 하루의 시간이 맞지 않는 계획이었던 거예요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그러니 운동을 더하기 전에, 밤에 하던 일 하나를 먼저 빼 보세요. 운동도 처음엔, 딱 십 분만요.",
+    "caption": "그러니 운동을 더하기 전에, 밤에 하던 일 하나를 먼저 빼 보세요. 운동도 처음엔, 딱 십 분만요."
+   }
+  ],
+  "images": [
+   "a Korean woman in her early forties with shoulder-length wavy brown hair, wearing a mint green zip-up track jacket, lying in bed in a dim early morning bedroom, reaching out to turn off a ringing alarm clock, completely exhausted, pillow over her head",
+   {
+    "prompt": "a Korean woman in her early forties with shoulder-length wavy brown hair, wearing a mint green zip-up track jacket, walking slowly and wearily on an empty riverside path at gray dawn, shoulders slumped, out of breath",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her early forties with shoulder-length wavy brown hair, wearing a mint green zip-up track jacket, sitting at a kitchen table late at night still working on a laptop under a single lamp, a wall clock showing almost midnight, tired eyes",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her early forties with shoulder-length wavy brown hair, wearing a mint green zip-up track jacket, sitting at a small desk in the evening, looking at an open paper planner with a pencil, a calm realizing expression",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her early forties with shoulder-length wavy brown hair, wearing a mint green zip-up track jacket, doing a light gentle stretch on a small balcony at sunrise with plants around, a relaxed smile, soft warm light",
+    "ref": 0
+   }
+  ],
+  "animate": [
+   {
+    "image": 0,
+    "motion": "she slowly reaches toward the ringing alarm clock in the dim room as the gray morning light grows at the window"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

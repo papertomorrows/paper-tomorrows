@@ -1,4 +1,4 @@
-<!-- section: hook | visuals: inspector clipboard, woman phone night bed, notebook writing, quiet room night, rain window night | ai: a kind gentle inspector with a clipboard opening the refrigerator of a small cozy cafe kitchen, warm morning light, painterly, cinematic; a young woman lying in bed at night lit only by the blue glow of her phone, painterly, cinematic | paint: a couple sitting apart on a sofa in silence after an argument, soft evening light, painterly, cinematic; a torn page of new year resolutions on a desk, painterly, cinematic -->
+<!-- section: hook | visuals: clipboard, checklist, woman smartphone night, rainy window, notebook writing, sleepless night | ai: a kind gentle inspector with a clipboard opening the refrigerator of a small cozy cafe kitchen, warm morning light, painterly, cinematic; a young woman lying in bed at night lit only by the blue glow of her phone, painterly, cinematic | paint: a couple sitting apart on a sofa in silence after an argument, soft evening light, painterly, cinematic; a torn page of new year resolutions on a desk, painterly, cinematic -->
 회사나 공장, 식당에는 가끔 낯선 손님이 찾아와요. 일이 제대로 되고 있는지 살펴보러 온, 점검하는 사람이에요.
 
 이 사람은 냉장고를 열어 보고, 서류를 넘겨 보고, 일하는 모습을 가만히 지켜봐요. 그러다 문제를 하나 발견하죠.
@@ -15,7 +15,7 @@
 
 영상이 끝날 때쯤이면, 되풀이되는 나의 장면들이 혼날 일이 아니라, 얼마든지 고칠 수 있는 일로 보이기 시작할 거예요.
 
-<!-- section: cafe | visuals: cafe interior morning, coffee shop counter, barista working, milk pouring coffee, cafe kitchen | title: 반창고와 뿌리 | ai: an old forgotten milk bottle hidden at the very back of a cafe refrigerator behind fresh bottles, painterly, cinematic | paint: a small adhesive bandage on a hand, close up, soft light, painterly, cinematic -->
+<!-- section: cafe | visuals: coffee shop, barista, latte art, espresso, cafe, coffee cup | title: 반창고와 뿌리 | ai: an old forgotten milk bottle hidden at the very back of a cafe refrigerator behind fresh bottles, painterly, cinematic | paint: a small adhesive bandage on a hand, close up, soft light, painterly, cinematic -->
 이런 점검을 인증심사라고 해요. 바깥에서 전문가가 와서, 정해 둔 기준대로 일하고 있는지 하나하나 살펴보는 거예요.
 
 점검을 하다 보면, 기준에 어긋난 곳이 꼭 나와요. 이걸 부적합이라고 불러요. 부적합이 나오면, 그곳은 고칠 계획을 세워야 해요. 이 계획을 시정조치 계획이라고 불러요. 쉽게 말하면, 어긋난 곳을 바로잡는 계획이에요.
@@ -32,7 +32,7 @@
 
 뿌리를 찾았으니, 세 번째로 일하는 방식을 바꿔요. 새 우유는 항상 뒤쪽에 넣고, 먼저 들어온 우유를 앞으로 꺼내 두기로요. 겉으로 드러난 문제만 치우는 게 아니라, 같은 문제가 다시 생기지 않도록 근본부터 고치는 거예요.
 
-<!-- section: cafe2 | visuals: cafe interior morning, coffee shop counter, barista working, milk pouring coffee, cafe kitchen | ai: a barista placing new milk bottles at the back of a cafe refrigerator and moving older ones to the front, painterly, cinematic | paint: tree roots spreading under dark soil, painterly, cinematic -->
+<!-- section: cafe2 | visuals: milk bottle, refrigerator, barista, coffee shop, cafe counter, milk | ai: a barista placing new milk bottles at the back of a cafe refrigerator and moving older ones to the front, painterly, cinematic | paint: tree roots spreading under dark soil, painterly, cinematic; a young cafe worker being kindly retrained by a manager behind the counter, painterly, cinematic -->
 그리고 네 번째로, 한 달쯤 지난 뒤에 다시 냉장고를 열어 봐요. 정말 상한 우유가 더는 나오지 않는지 확인하는 거예요.
 
 반창고 붙이기, 뿌리 찾기, 방식 바꾸기, 다시 확인하기. 이 네 가지가 전부예요.
@@ -47,7 +47,7 @@
 
 카페로 치면, 직원이 부주의해서요, 하고 끝낸 거예요. 그러니 같은 장면이, 다음 달에도 또 냉장고 안쪽에서 나오는 거예요.
 
-<!-- section: ohno | visuals: factory machinery, industrial machine, machine gears, conveyor factory, machine oil | title: 기계가 멈춘 진짜 이유 | ai: a 1950s Japanese factory floor where a young manager stands inside a white chalk circle drawn on the floor, watching workers at their machines, painterly, cinematic; a small metal mesh strainer on an old machine oil pump, close up, painterly, cinematic | paint: a worker's hand replacing a blown fuse in an old machine, painterly, cinematic; a vintage Japanese car assembly line in the 1950s, painterly, cinematic -->
+<!-- section: ohno | visuals: car factory, automobile production, factory worker, engine, assembly line, conveyor | title: 기계가 멈춘 진짜 이유 | ai: a 1950s Japanese factory floor where a young manager stands inside a white chalk circle drawn on the floor, watching workers at their machines, painterly, cinematic; a small metal mesh strainer on an old machine oil pump, close up, painterly, cinematic | paint: a worker's hand replacing a blown fuse in an old machine, painterly, cinematic; a vintage Japanese car assembly line in the 1950s, painterly, cinematic; engineers in 1950s work uniforms gathered around a stopped machine on a Japanese factory floor, asking questions, painterly, cinematic; golden machine oil dripping slowly onto turning gears, close up, painterly, cinematic -->
 이 생각을 아주 철저하게 실천한 사람이 있어요. 일본 도요타 자동차의 공장을 이끌었던 오노 다이이치라는 사람이에요. 지금 전 세계 공장들이 배우는 도요타 생산 방식을 만든 사람 중 한 명이죠.
 
 그는 새로 온 관리자를, 공장 바닥에 분필로 그린 작은 동그라미 안에 세워 두곤 했어요. 그리고 몇 시간 동안, 그 자리에서 일하는 모습만 지켜보게 했다고 해요. 문제를 제대로 보려면, 먼저 오래 들여다봐야 한다는 거였죠.
@@ -74,7 +74,7 @@
 
 우리 삶도 그래요. 자꾸 되풀이되는 문제 뒤에는, 생각보다 작은 원인이 숨어 있는 경우가 많아요. 그리고 그 원인을 찾고 나면, 해결책도 생각보다 작고 단순한 경우가 많아요.
 
-<!-- section: andon | visuals: car factory robots, automobile assembly line, assembly line, paper lantern, factory workers | title: 정지 끈 | ai: a long overhead cord running along a car assembly line, a young worker reaching up to pull it as yellow signal lights glow, painterly, cinematic; a glowing Japanese paper lantern in a dark quiet room, painterly, cinematic | paint: a person pausing on a busy street with eyes closed, calm in the crowd, painterly, cinematic; a woman sitting by a window resting her hand on her chest, quiet morning, painterly, cinematic -->
+<!-- section: andon | visuals: car assembly, car factory, automobile, assembly line, paper lantern, lantern | title: 정지 끈 | ai: a long overhead cord running along a car assembly line, a young worker reaching up to pull it as yellow signal lights glow, painterly, cinematic; a glowing Japanese paper lantern in a dark quiet room, painterly, cinematic | paint: a person pausing on a busy street with eyes closed, calm in the crowd, painterly, cinematic; a woman sitting by a window resting her hand on her chest, quiet morning, painterly, cinematic; a team leader in a cap hurrying toward a worker beside a paused car assembly line, yellow light glowing above, painterly, cinematic; workers on a 1970s Japanese car assembly line fixing a small problem together, painterly, cinematic -->
 도요타 공장에는 또 하나 유명한 게 있어요. 생산 라인을 따라 길게 걸려 있는 끈이에요. 일본어로는 안돈이라고 불러요. 종이로 만든 등불이라는 뜻이에요.
 
 이 끈은 공장에서 일하는 사람이라면, 누구든 당길 수 있어요. 갓 들어온 신입 직원도요. 뭔가 이상하다 싶으면, 조금이라도 문제가 있을 것 같으면, 끈을 당기면 돼요.
@@ -134,7 +134,7 @@
 
 다만 여기서 조심할 게 하나 있어요. 마음이 편안하다고 해서, 늘 맞는 길이라는 뜻은 아니에요. 익숙하고 편한 자리에 머무는 게, 사실은 새로운 일을 피하고 있는 걸 수도 있거든요. 반대로 마음이 떨린다고 해서, 늘 틀린 길인 것도 아니에요. 처음 가 보는 길 앞에서는, 누구나 조금은 떨리니까요.
 
-<!-- section: standard2 | visuals: woman smiling sunlight, friends laughing, calm lake morning, notebook writing, sunlight window | paint: a warm cozy room at dusk with soft lamp light, painterly, cinematic -->
+<!-- section: standard2 | visuals: lake sunrise, forest path, calm lake, meditation, sunrise, morning mist | paint: a warm cozy room at dusk with soft lamp light, painterly, cinematic -->
 그래서 영혼의 기분은, 한 번 보고 끝내는 게 아니라 그때그때 살펴야 해요. 지금 내리려는 결정이 무엇인지, 지금 마주한 일이 어떤 일인지에 따라, 영혼이 보내는 대답이 달라지거든요. 같은 일이라도, 어제는 괜찮던 일이 오늘은 유난히 무겁게 느껴질 수 있어요. 그런 날은 무리해서 밀어붙이기보다, 한 걸음 쉬어 가는 게 맞을 수도 있고요.
 
 그러니 결정을 앞두고 있다면, 그 결정 하나만 앞에 두고 조용히 물어봐요. 이 일을 떠올리면, 내 영혼은 지금 어떤 기분일까. 머리로 따지는 좋은 점과 나쁜 점 말고, 그 일을 떠올렸을 때 가장 먼저 올라오는 느낌이요. 떨리면서도 어딘가 설레는지, 편하긴 한데 어딘가 답답한지, 아니면 이유 없이 자꾸 꺼려지는지.
@@ -160,7 +160,7 @@
 
 그리고 이 과정을 거듭할수록, 나는 나를 점점 더 잘 알게 돼요. 내가 어떤 때 흔들리고, 무엇이 나를 지치게 하고, 무엇이 나를 다시 살게 하는지. 그렇게 나를 알아 갈수록, 같은 상황에서도 고를 수 있는 대책이 늘어나요. 예전에는 혼내기밖에 몰랐다면, 이제는 쉬어 갈 수도, 미리 막을 수도, 다르게 반응할 수도 있게 되는 거예요.
 
-<!-- section: s1 | visuals: afternoon nap, deep breath nature, tea cup, calm walk park, quiet room | title: 1단계 반창고 붙이기 | paint: an office worker taking a short nap at her desk at lunchtime, painterly, cinematic; two people sitting quietly apart on a park bench, calming down, painterly, cinematic -->
+<!-- section: s1 | visuals: nap, deep breath, tea, park bench, sunlight window, relax | title: 1단계 반창고 붙이기 | paint: an office worker taking a short nap at her desk at lunchtime, painterly, cinematic; two people sitting quietly apart on a park bench, calming down, painterly, cinematic -->
 그럼 이제, 내 삶에서 어긋난 곳을 바로잡는 방법을, 카페에서 본 네 단계 그대로 따라가 볼게요.
 
 첫 번째 단계는, 반창고 붙이기예요.
@@ -169,7 +169,7 @@
 
 중요한 건, 반창고를 붙이면서 나를 혼내지 않는 거예요. 심사에서 급한 불을 끌 때, 누가 잘못했는지부터 따지지 않잖아요. 일단 상처를 덮고, 숨을 고르는 게 먼저예요.
 
-<!-- section: s2 | visuals: notebook pen writing, planner desk, writing journal, sunrise window, alarm clock | title: 2단계 뿌리 찾기 | paint: a sheet of paper on a wooden desk with three short handwritten lines and a pencil, painterly, cinematic; a calm person writing questions in a notebook under a lamp, painterly, cinematic -->
+<!-- section: s2 | visuals: writing notebook, notebook, journal, pencil, handwriting, writing | title: 2단계 뿌리 찾기 | paint: a sheet of paper on a wooden desk with three short handwritten lines and a pencil, painterly, cinematic; a calm person writing questions in a notebook under a lamp, painterly, cinematic; a woman in a mint green track jacket sitting at a desk under lamp light, thoughtfully writing why questions in a notebook, painterly, cinematic -->
 두 번째 단계는, 뿌리 찾기예요. 왜를 다섯 번 물으며, 되풀이되는 장면의 뿌리를 찾아보는 거예요.
 
 이건 일이 터진 바로 그때가 아니라, 마음이 가라앉은 뒤 조용한 시간에 하는 게 좋아요. 감정이 아직 뜨거울 때 물으면, 왜라는 질문이 자꾸 나를 다그치는 말로 바뀌거든요.
@@ -200,7 +200,7 @@
 
 마지막으로, 어디서 멈출지는 이렇게 알 수 있어요. 이걸 바꾸면 같은 장면이 다시 생기지 않겠다, 싶은 답이 나오면, 거기가 뿌리예요. 세 번 만에 닿을 때도 있고, 일곱 번이 걸릴 때도 있어요. 숫자는 중요하지 않아요.
 
-<!-- section: s3 | visuals: phone charger, folded clothes, book bedside, front door home, deep breath | title: 3단계 방식 바꾸기 | ai: a smartphone charging alone on a living room shelf at night, far from the bedroom, painterly, cinematic; neatly folded running clothes placed by a bed at night, painterly, cinematic; a book resting on a pillow in a cozy bedroom, painterly, cinematic  | paint: a woman taking off her shoes at the front door after work, about to wash up, painterly, cinematic -->
+<!-- section: s3 | visuals: smartphone, sneakers, reading book, bedroom, home entrance, morning | title: 3단계 방식 바꾸기 | ai: a smartphone charging alone on a living room shelf at night, far from the bedroom, painterly, cinematic; neatly folded running clothes placed by a bed at night, painterly, cinematic; a book resting on a pillow in a cozy bedroom, painterly, cinematic  | paint: a woman taking off her shoes at the front door after work, about to wash up, painterly, cinematic; a woman reading a book in bed with her phone charging far away on a shelf, painterly, cinematic -->
 세 번째 단계는, 방식 바꾸기예요. 뿌리를 찾았다면, 생활의 방식 하나를 바꾸는 거예요.
 
 여기서 중요한 건, 의지를 다지는 게 아니에요. 내일부터는 진짜 꾸준히 해야지, 하는 다짐은 퓨즈를 새것으로 가는 것과 같아요. 거름망이 없으면, 또 끊어져요. 거름망을 단다는 건, 내 주변과 하루의 순서를 바꿔 두는 거예요. 같은 상황이 와도, 애쓰지 않고 저절로 다르게 움직이도록요.
@@ -211,7 +211,7 @@
 
 반대로, 하고 싶은 행동은 한 단계 쉽게 만들어요. 운동복을 전날 밤 머리맡에 개어 두면, 아침에 옷을 찾느라 망설일 일이 없어요. 읽고 싶은 책을 휴대폰 대신 베개 옆에 두는 것도 그렇고요.
 
-<!-- section: s32 | visuals: phone charger, folded clothes, book bedside, front door home, deep breath  | paint: a person taking a slow deep breath before speaking, painterly, cinematic -->
+<!-- section: s32 | visuals: planner, walking park, calendar, balcony plants, sunrise city, schedule | paint: a person taking a slow deep breath before speaking, painterly, cinematic; a woman blocking out a half hour for herself in a paper daily planner with a pencil, warm light, painterly, cinematic; a woman taking a calm deep breath before replying to a friend in a quiet cafe, painterly, cinematic -->
 그리고, 나와 미리 약속을 하나 정해 두는 방법도 있어요. 그 장면이 늘 시작되는 순간을 찾아서, 그 순간이 오면 무엇을 할지 딱 하나만 정해 두는 거죠.
 
 예를 들어, 퇴근하고 집에 와서 소파에 앉았다가 그대로 저녁이 다 지나가 버린다면, 이렇게 정해요. 집에 들어오면, 소파에 앉기 전에 먼저 씻는다.
@@ -230,7 +230,7 @@
 
 그리고 한 번에 하나만 바꿔요. 여러 개를 한꺼번에 바꾸면, 무엇이 효과가 있었는지 알 수 없고, 금방 지치거든요. 작고 구체적일수록 좋아요. 오노의 공장에서도, 큰 기계를 살린 건 작은 거름망 하나였으니까요.
 
-<!-- section: s4 | visuals: calendar, monthly planner, wall calendar, sunrise window, notebook | title: 4단계 다시 확인하기 | ai: a paper wall calendar with a few small dots on some days and one date circled a month later, painterly, cinematic | paint: a person smiling at a calendar in the morning light, painterly, cinematic -->
+<!-- section: s4 | visuals: calendar, planner, journal, morning coffee, window light, notebook | title: 4단계 다시 확인하기 | ai: a paper wall calendar with a few small dots on some days and one date circled a month later, painterly, cinematic | paint: a person smiling at a calendar in the morning light, painterly, cinematic; a person looking back through a month of a small diary by a window, gentle smile, painterly, cinematic; a woman in a mint green track jacket stretching happily on a sunny balcony a month later, painterly, cinematic -->
 마지막 네 번째 단계는, 다시 확인하기예요. 시간이 조금 지난 뒤에, 정말 달라졌는지 살펴보는 거예요.
 
 심사에서도 시정조치를 하고 끝내지 않아요. 몇 달 뒤에, 정말 같은 문제가 다시 안 생기는지 확인하죠.

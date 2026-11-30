@@ -123,7 +123,7 @@
 
 심사에서 부적합이 나왔다고 회사가 문을 닫지는 않아요. 오히려 부적합을 하나씩 고쳐 나가면서, 회사는 해마다 조금씩 단단해져요. 우리 삶도 그래요. 지금 발견된 부적합은, 지금 이 시기의 내가 풀어야 할 숙제예요. 이 숙제를 풀고 나면, 다음 시기에는 또 다른 숙제가 기다리고 있겠죠. 그게 자라는 거예요.
 
-<!-- section: standard | visuals: woman smiling sunlight, friends laughing, calm lake morning, notebook writing, sunlight window | title: 나만의 기준표 | paint: a person writing in a small notebook by a sunny window, painterly, cinematic -->
+<!-- section: standard | visuals: woman smiling sunlight, friends laughing, calm lake morning, notebook writing, sunlight window | title: 나만의 기준표 | paint: a person writing in a small notebook by a sunny window, painterly, cinematic; friends laughing together around a small table in warm evening light, painterly, cinematic; a person quietly smiling while sipping tea in a sunlit morning room, painterly, cinematic -->
 그런데 부적합을 알아차리려면, 그 전에 꼭 있어야 하는 게 있어요. 바로, 무엇이 맞는지를 정해 둔 기준이에요. 카페에서 상한 우유를 알아볼 수 있었던 것도, 유통기한이라는 기준이 있었기 때문이죠. 기준이 없으면, 무엇이 어긋났는지조차 알 수 없어요.
 
 우리 삶의 기준은, 남들이 정해 놓은 게 아니에요. 삶에는 반드시 이렇게 살아야 한다는 정답이 없으니까요. 내 삶의 기준은, 나에게 잘 맞고 나를 진심으로 기쁘게 하는 모습이에요. 어떤 하루를 보낼 때 내가 가장 나다운지, 어떤 사람 곁에서 마음이 환해지는지, 무엇을 할 때 저절로 웃음이 나는지.

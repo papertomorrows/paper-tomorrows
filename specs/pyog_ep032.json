@@ -6,7 +6,7 @@
  "brand_mark": true,
  "mark_text": "당신만의 게임",
  "kicker_text": "당신만의 게임",
- "status": "ready-ep032-full3",
+ "status": "ready-ep032-full3b",
  "music": "outputs/shorts/pyog_test1/music.mp3",
  "speed": 1.14,
  "captions": true,
@@ -308,7 +308,7 @@
  ],
  "tts_unit": "para",
  "even_pace": true,
- "max_ai_fallbacks": 26,
+ "max_ai_fallbacks": 28,
  "fresh_before": 1796028951.5060618,
  "preview": false,
  "say": {

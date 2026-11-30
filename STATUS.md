@@ -165,3 +165,4 @@ Write the first draft this way so fewer revision rounds are needed:
 - Pixabay has almost no high-jump footage: for sports/history stories rely on own AI images + `paint` fallback prompts per section; `max_ai_fallbacks` caps new fallback images.
 - Hailuo motion on complex body action (high jump) came out wrong (jumper ends up standing / face down). Use stills for athletic motion.
 - Careful with regex edits of section headers: a non-greedy `.*?` with re.S once spanned several headers and copied Fosbury prompts into the `day` section. Edit headers per section, then print every section's ai list to verify.
+- Script rule (user, 2026-11-30, applies to ALL future scripts): easy but precise and delicate — never compress into vague phrases; say exactly what is meant (e.g. not "흐름이 막혔다" but "이 문제가 생긴 근본적인 이유는 뭘까요").

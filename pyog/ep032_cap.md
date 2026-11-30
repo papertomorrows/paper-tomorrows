@@ -169,7 +169,7 @@
 
 중요한 건, 반창고를 붙이면서 나를 혼내지 않는 거예요. 심사에서 급한 불을 끌 때, 누가 잘못했는지부터 따지지 않잖아요. 일단 상처를 덮고, 숨을 고르는 게 먼저예요.
 
-<!-- section: s2 | visuals: writing notebook, diary, pen paper, letter writing, handwriting, journal, pencil | title: 2단계 뿌리 찾기 | paint: a sheet of paper on a wooden desk with three short handwritten lines and a pencil, painterly, cinematic; a calm person writing questions in a notebook under a lamp, painterly, cinematic; a woman in a mint green track jacket sitting at a desk under lamp light, thoughtfully writing why questions in a notebook, painterly, cinematic -->
+<!-- section: s2 | visuals: writing notebook, diary, pen paper, letter writing, handwriting, notepad, hands writing, desk lamp, thinking woman | title: 2단계 뿌리 찾기 | paint: a sheet of paper on a wooden desk with three short handwritten lines and a pencil, painterly, cinematic; a calm person writing questions in a notebook under a lamp, painterly, cinematic; a woman in a mint green track jacket sitting at a desk under lamp light, thoughtfully writing why questions in a notebook, painterly, cinematic -->
 두 번째 단계는, 뿌리 찾기예요. 왜를 다섯 번 물으며, 되풀이되는 장면의 뿌리를 찾아보는 거예요.
 
 이건 일이 터진 바로 그때가 아니라, 마음이 가라앉은 뒤 조용한 시간에 하는 게 좋아요. 감정이 아직 뜨거울 때 물으면, 왜라는 질문이 자꾸 나를 다그치는 말로 바뀌거든요.
@@ -211,7 +211,7 @@
 
 반대로, 하고 싶은 행동은 한 단계 쉽게 만들어요. 운동복을 전날 밤 머리맡에 개어 두면, 아침에 옷을 찾느라 망설일 일이 없어요. 읽고 싶은 책을 휴대폰 대신 베개 옆에 두는 것도 그렇고요.
 
-<!-- section: s32 | visuals: planner, walking park, calendar, balcony plants, sunrise city, schedule | paint: a person taking a slow deep breath before speaking, painterly, cinematic; a woman blocking out a half hour for herself in a paper daily planner with a pencil, warm light, painterly, cinematic; a woman taking a calm deep breath before replying to a friend in a quiet cafe, painterly, cinematic -->
+<!-- section: s32 | visuals: planner, calendar, walking alone park, morning routine, sunrise city, tea time, plants window, schedule | paint: a person taking a slow deep breath before speaking, painterly, cinematic; a woman blocking out a half hour for herself in a paper daily planner with a pencil, warm light, painterly, cinematic; a woman taking a calm deep breath before replying to a friend in a quiet cafe, painterly, cinematic -->
 그리고, 나와 미리 약속을 하나 정해 두는 방법도 있어요. 그 장면이 늘 시작되는 순간을 찾아서, 그 순간이 오면 무엇을 할지 딱 하나만 정해 두는 거죠.
 
 예를 들어, 퇴근하고 집에 와서 소파에 앉았다가 그대로 저녁이 다 지나가 버린다면, 이렇게 정해요. 집에 들어오면, 소파에 앉기 전에 먼저 씻는다.
@@ -230,7 +230,7 @@
 
 그리고 한 번에 하나만 바꿔요. 여러 개를 한꺼번에 바꾸면, 무엇이 효과가 있었는지 알 수 없고, 금방 지치거든요. 작고 구체적일수록 좋아요. 오노의 공장에서도, 큰 기계를 살린 건 작은 거름망 하나였으니까요.
 
-<!-- section: s4 | visuals: calendar, planner, diary, journal, window light, morning window | title: 4단계 다시 확인하기 | ai: a paper wall calendar with a few small dots on some days and one date circled a month later, painterly, cinematic | paint: a person smiling at a calendar in the morning light, painterly, cinematic; a person looking back through a month of a small diary by a window, gentle smile, painterly, cinematic; a woman in a mint green track jacket stretching happily on a sunny balcony a month later, painterly, cinematic -->
+<!-- section: s4 | visuals: calendar, planner, diary, sunrise window, morning light room, time lapse sky, seasons, journal | title: 4단계 다시 확인하기 | ai: a paper wall calendar with a few small dots on some days and one date circled a month later, painterly, cinematic | paint: a person smiling at a calendar in the morning light, painterly, cinematic; a person looking back through a month of a small diary by a window, gentle smile, painterly, cinematic; a woman in a mint green track jacket stretching happily on a sunny balcony a month later, painterly, cinematic -->
 마지막 네 번째 단계는, 다시 확인하기예요. 시간이 조금 지난 뒤에, 정말 달라졌는지 살펴보는 거예요.
 
 심사에서도 시정조치를 하고 끝내지 않아요. 몇 달 뒤에, 정말 같은 문제가 다시 안 생기는지 확인하죠.

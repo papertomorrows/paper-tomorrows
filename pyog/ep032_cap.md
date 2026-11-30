@@ -192,7 +192,7 @@
 
 이건 일이 터진 바로 그때가 아니라, 마음이 가라앉은 뒤 조용한 시간에 하는 게 좋아요. 감정이 아직 뜨거울 때 물으면, 왜라는 질문이 자꾸 나를 다그치는 말로 바뀌거든요.
 
-<!-- section: s2_b | visuals: pen, notepad, paper | paint: a sheet of paper on a wooden desk with three short handwritten lines and a pencil, painterly, cinematic; a hand writing a short column of why questions down a notebook page with a pencil, warm lamp light, painterly, cinematic -->
+<!-- section: s2_b | visuals: pen, notepad, paper, writing paper | paint: a sheet of paper on a wooden desk with three short handwritten lines and a pencil, painterly, cinematic; a hand writing a short column of why questions down a notebook page with a pencil, warm lamp light, painterly, cinematic -->
 종이를 한 장 꺼내서, 맨 위에 세 줄을 적어요. 첫 줄에는 되풀이되는 장면을, 둘째 줄에는 내가 꿈꾸는 모습을, 셋째 줄에는 둘이 어디서 어긋나 있는지를 적어요. 그 셋째 줄이, 내가 고치려는 부적합이에요.
 
 예를 들어 볼게요. 첫 줄, 아침 운동을 결심했는데, 또 사흘 만에 그만뒀다. 둘째 줄, 몸을 움직이며 하루를 가볍게 시작하는 나. 셋째 줄, 시작은 하는데, 이어지지가 않는다.
@@ -212,7 +212,7 @@
 
 이렇게 내려가 보면, 사흘 만에 그만둔 건 의지가 약해서가 아니었어요. 처음부터 하루의 시간이 맞지 않는 계획이었던 거예요.
 
-<!-- section: s2_d | visuals: pen, notepad, handwriting | paint: a woman in a mint green track jacket sitting at a desk under lamp light, thoughtfully writing why questions in a notebook, painterly, cinematic; a woman in a mint green track jacket crossing out an old plan in her notebook and calmly writing a new one, painterly, cinematic -->
+<!-- section: s2_d | visuals: pen, notepad, handwriting, notebook writing, writing desk | paint: a woman in a mint green track jacket sitting at a desk under lamp light, thoughtfully writing why questions in a notebook, painterly, cinematic; a woman in a mint green track jacket crossing out an old plan in her notebook and calmly writing a new one, painterly, cinematic -->
 이때 기억하면 좋은 게 세 가지 있어요.
 
 하나, 답은 판단이 아니라 사실로 적어요. 나는 게으르다, 가 아니라, 그날 몇 시에 잤고 무엇을 하고 있었는지를 적는 거예요. 사실을 적어야, 그다음 왜를 물을 수 있어요.
@@ -239,7 +239,7 @@
 
 예를 들어, 퇴근하고 집에 와서 소파에 앉았다가 그대로 저녁이 다 지나가 버린다면, 이렇게 정해요. 집에 들어오면, 소파에 앉기 전에 먼저 씻는다.
 
-<!-- section: s32_b | visuals: conversation, talking friends | paint: a young woman politely telling a coworker she will think about a request before answering, calm office, painterly, cinematic -->
+<!-- section: s32_b | visuals: friends talking, coffee friends, talking | paint: a young woman politely telling a coworker she will think about a request before answering, calm office, painterly, cinematic -->
 누가 부탁하면 생각할 틈도 없이 네, 하고 답해 버린다면, 이렇게요. 부탁을 받으면, 바로 답하지 않고, 생각해 보고 알려 줄게, 하고 먼저 말한다.
 
 <!-- section: s32_c | visuals: deep breath, breathing | paint: a person taking a slow deep breath before speaking, painterly, cinematic; a woman taking a calm deep breath before replying to a friend in a quiet cafe, painterly, cinematic -->

@@ -1,0 +1,22 @@
+{
+ "id": "pyog_sh102_latephone",
+ "status": "ready-ep032-fiximg",
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [],
+  "images": [
+   {
+    "skip": true
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with a short black bob haircut and straight bangs, wearing a cream knit cardigan over a white t-shirt, sitting upright on the edge of her bed with both feet on the floor at night, the phone resting face-down on her lap, gazing at the dark window with a thoughtful, wistful face",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh102_latephone/img_00.jpg"
+   }
+  ],
+  "animate": []
+ }
+}

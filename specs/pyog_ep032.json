@@ -6,7 +6,7 @@
  "brand_mark": true,
  "mark_text": "당신만의 게임",
  "kicker_text": "당신만의 게임",
- "status": "ready-ep032-full3b",
+ "status": "ready-ep032-preview4",
  "music": "outputs/shorts/pyog_test1/music.mp3",
  "speed": 1.14,
  "captions": true,
@@ -308,9 +308,9 @@
  ],
  "tts_unit": "para",
  "even_pace": true,
- "max_ai_fallbacks": 28,
+ "max_ai_fallbacks": 6,
  "fresh_before": 1796028951.5060618,
- "preview": false,
+ "preview": true,
  "say": {
   "1974년 12월": "천구백칠십사년 십이월",
   "1976년 4월": "천구백칠십육년 사월",
@@ -318,30 +318,35 @@
   "200만 건": "이백만 건"
  },
  "short_media": {
-  "standard": [
+  "standard_b": [
    "outputs/shorts/pyog_sh103_comfort/anim_00.mp4",
    "outputs/shorts/pyog_sh103_comfort/img_01.jpg",
    "outputs/shorts/pyog_sh103_comfort/img_02.jpg"
   ],
   "standard2": [
-   "outputs/shorts/pyog_sh103_comfort/img_03.jpg",
+   "outputs/shorts/pyog_sh103_comfort/img_03.jpg"
+  ],
+  "standard2_b": [
    "outputs/shorts/pyog_sh103_comfort/img_04.jpg"
   ],
-  "root": [
+  "root_b": [
    "outputs/shorts/pyog_sh102_latephone/anim_00.mp4",
    "outputs/shorts/pyog_sh102_latephone/img_01.jpg",
    "outputs/shorts/pyog_sh102_latephone/img_02.jpg",
    "outputs/shorts/pyog_sh102_latephone/img_03.jpg"
   ],
-  "s2": [
+  "s2_c": [
    "outputs/shorts/pyog_sh104_threedays/anim_00.mp4",
    "outputs/shorts/pyog_sh104_threedays/img_01.jpg",
    "outputs/shorts/pyog_sh104_threedays/img_02.jpg",
    "outputs/shorts/pyog_sh104_threedays/img_03.jpg"
   ],
-  "s32": [
-   "outputs/shorts/pyog_sh104_threedays/img_04.jpg",
+  "s32_d": [
+   "outputs/shorts/pyog_sh104_threedays/img_04.jpg"
+  ],
+  "s32_e": [
    "outputs/shorts/pyog_sh102_latephone/img_04.jpg"
   ]
- }
+ },
+ "paint_clip_seconds": 8
 }

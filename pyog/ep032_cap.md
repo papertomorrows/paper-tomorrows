@@ -239,10 +239,10 @@
 
 예를 들어, 퇴근하고 집에 와서 소파에 앉았다가 그대로 저녁이 다 지나가 버린다면, 이렇게 정해요. 집에 들어오면, 소파에 앉기 전에 먼저 씻는다.
 
-<!-- section: s32_b | visuals: friends talking, coffee friends, talking | paint: a young woman politely telling a coworker she will think about a request before answering, calm office, painterly, cinematic -->
+<!-- section: s32_b | visuals: coffee friends, friends cafe, conversation cafe | paint: a young woman politely telling a coworker she will think about a request before answering, calm office, painterly, cinematic -->
 누가 부탁하면 생각할 틈도 없이 네, 하고 답해 버린다면, 이렇게요. 부탁을 받으면, 바로 답하지 않고, 생각해 보고 알려 줄게, 하고 먼저 말한다.
 
-<!-- section: s32_c | visuals: deep breath, breathing | paint: a person taking a slow deep breath before speaking, painterly, cinematic; a woman taking a calm deep breath before replying to a friend in a quiet cafe, painterly, cinematic -->
+<!-- section: s32_c | visuals: meditation, calm woman, breathe, calm | paint: a woman sitting by a window resting her hand on her chest, quiet morning, painterly, cinematic -->
 서운한 말을 들으면 나도 모르게 바로 날카롭게 받아친다면, 이렇게요. 서운한 말을 들으면, 대답하기 전에 숨을 세 번 쉰다.
 
 이렇게 정해 두면, 그 순간마다 어떻게 할지 고민하며 애쓰지 않아도 돼요. 이미 정해 둔 대로 하면 되니까요. 처음 몇 번은 잊어버릴 수도 있어요. 그래도 몇 번 되풀이하다 보면, 그 순간이 왔을 때 몸이 먼저 기억해요.

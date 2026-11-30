@@ -156,9 +156,9 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
 
     import requests
 
-    def run(cmd):
+    def run(cmd, timeout=900):
         # a broken input (e.g. a corrupt still with -loop 1) can make ffmpeg spin forever: cap each call
-        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=900)
+        subprocess.run(cmd, check=True, stdout=subprocess.DEVNULL, stderr=subprocess.PIPE, timeout=timeout)
 
     def bad_image(p):
         """True if a cached still is missing, tiny or can't be decoded (then it is regenerated)."""
@@ -306,7 +306,9 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
             inputs.append((c["file"], off, tp, ps, None))
             ls = c["sents"][-1]
             t = off + (c["d"] - ps) / tp + (float(spec.get("para_gap", 0.9)) if ls["para_end"] else float(spec.get("sentence_gap", 0.35))) + float(ls.get("hold", 0))
-        t += float(spec.get("section_gap", 0.8))
+        # section_gap only before a titled section when the script is split into untitled sub-sections
+        if not (spec.get("section_gap_titled_only") and si + 1 < len(sections) and not sections[si + 1].get("title")):
+            t += float(spec.get("section_gap", 0.8))
         sec["end"] = t
     total = t + 2.0
 
@@ -722,9 +724,9 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
          f"afade=t=out:st={total - 4:.2f}:d=4[mu];"
          f"[mu][key]sidechaincompress=threshold=0.02:ratio=4:attack=30:release=600[duck];"
          f"[vo][duck]amix=inputs=2:normalize=0,loudnorm=I=-16:TP=-1.5[a]",
-         "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", "medium",
+         "-map", "[v]", "-map", "[a]", "-t", f"{total:.2f}", "-c:v", "libx264", "-preset", spec.get("final_preset", "medium"),
          "-crf", "23", "-maxrate", "4M", "-bufsize", "8M", "-c:a", "aac", "-b:a", "160k",
-         "-movflags", "+faststart", str(final)], )
+         "-movflags", "+faststart", str(final)], timeout=2700)
     credit_lines = [f"{sec['name']}: " + ", ".join(credits.get(c, str(c)) for c in sec.get("stock_ids", []))
                     for sec in sections]
     return {"video": final.read_bytes(), "srt": "\n".join(srt), "credits": "\n".join(credit_lines),

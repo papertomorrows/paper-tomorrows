@@ -10,7 +10,7 @@
 
 새벽까지 놓지 못하는 휴대폰. 매번 같은 말로 시작되는 다툼. 사흘을 못 넘기는 결심. 이런 장면들을 보고도, 이 사람은 아마 나를 혼내지 않을 거예요. 대신 조용히 물어보겠죠. 이 일이 자꾸 되풀이되는 근본적인 이유는 뭘까요.
 
-<!-- section: hook_c | visuals: rainy window, rain window, sunrise window -->
+<!-- section: hook_c | visuals: sunrise window, morning light, sunlight window -->
 그런데 우리는 정작 나 자신에게는, 이 질문을 거의 하지 않아요. 같은 실수를 또 하면, 이유를 묻기도 전에 먼저 혼부터 내죠. 너는 왜 맨날 이 모양이니, 하고요. 그리고 다음 날, 또 같은 장면을 만나요.
 
 오늘은 이 다정한 점검자의 눈으로, 내 삶을 한번 들여다보려고 해요. 기계가 멈출 때마다 왜를 다섯 번 물었던 한 공장장, 그리고 실수를 털어놓아도 벌받지 않는 제도로 하늘길을 지킨 이야기도 함께 들려드릴게요.
@@ -41,14 +41,14 @@
 
 반창고 붙이기, 뿌리 찾기, 방식 바꾸기, 다시 확인하기. 이 네 가지가 전부예요.
 
-<!-- section: cafe_e | visuals: barista, coffee shop counter, cafe | paint: a young cafe worker being kindly retrained by a manager behind the counter, painterly, cinematic -->
+<!-- section: cafe_e | visuals: cafe worker, waitress, barista coffee | paint: a young cafe worker being kindly retrained by a manager behind the counter, painterly, cinematic -->
 그런데 여기서 아주 흔한 실수가 하나 있어요. 왜 우유가 상했냐고 물었을 때, 이렇게 답하는 거예요. 직원이 부주의해서요. 앞으로 직원을 잘 교육하겠습니다.
 
 이 답은 그럴듯해 보이지만, 대개 진짜 뿌리가 아니에요. 그 직원이 그만두고 새 직원이 오면, 그 사람도 똑같이 새 우유를 앞에 넣을 테니까요. 그래서 사람을 탓하는 대신, 누가 그 자리에 있었어도 같은 실수를 할 수밖에 없었던 일의 방식과 순서를 바꿔야 해요.
 
 그래서 점검하는 사람은, 문제를 발견해도 누가 잘못했느냐고 묻지 않아요. 대신 이렇게 묻는 거예요. 이 문제가 생긴 근본적인 이유는 뭘까요.
 
-<!-- section: cafe_f | visuals: woman smartphone night, rainy window -->
+<!-- section: cafe_f | visuals: sleepless night, night city window, insomnia -->
 이제 우리 자신을 떠올려 볼게요. 새벽까지 휴대폰을 놓지 못한 날, 우리는 어떻게 답했나요. 원인은 내 의지가 약해서. 대책은 나를 더 혼내기.
 
 카페로 치면, 직원이 부주의해서요, 하고 끝낸 거예요. 그러니 같은 장면이, 다음 달에도 또 냉장고 안쪽에서 나오는 거예요.
@@ -58,7 +58,7 @@
 
 그는 새로 온 관리자를, 공장 바닥에 분필로 그린 작은 동그라미 안에 세워 두곤 했어요. 그리고 몇 시간 동안, 그 자리에서 일하는 모습만 지켜보게 했다고 해요. 문제를 제대로 보려면, 먼저 오래 들여다봐야 한다는 거였죠.
 
-<!-- section: ohno_b | visuals: machine gears, conveyor, engine | ai: a small metal mesh strainer on an old machine oil pump, close up, painterly, cinematic | paint: a worker's hand replacing a blown fuse in an old machine, painterly, cinematic; golden machine oil dripping slowly onto turning gears, close up, painterly, cinematic; a worker in a cap kneeling to inspect an old oil pump on a factory machine with a flashlight, painterly, cinematic; engineers in 1950s work uniforms gathered around a stopped machine on a Japanese factory floor, asking questions, painterly, cinematic -->
+<!-- section: ohno_b | visuals: machine gears, conveyor, engine | paint: a worker's hand replacing a blown fuse in an old machine, painterly, cinematic; golden machine oil dripping slowly onto turning gears, close up, painterly, cinematic; a worker in a cap kneeling to inspect an old oil pump on a factory machine with a flashlight, painterly, cinematic; engineers in 1950s work uniforms gathered around a stopped machine on a Japanese factory floor, asking questions, painterly, cinematic -->
 그리고 공장에서 문제가 생길 때마다, 직원들에게 한 가지를 가르쳤어요. 문제가 생기면, 왜를 다섯 번 물어라.
 
 그가 책에 남긴 예시가 있어요. 공장의 기계 한 대가 멈췄어요.
@@ -75,14 +75,15 @@
 
 오노는 이렇게 덧붙였어요. 이렇게 끝까지 묻지 않으면, 사람들은 그냥 퓨즈를 갈거나 펌프의 축만 바꿀 거라고요. 그러면 몇 달 안에, 같은 고장이 또 생긴다고요.
 
-<!-- section: ohno_c | visuals: sunrise window, morning light, tea -->
+<!-- section: ohno_c | visuals: machine gears | ai: a small metal mesh strainer on an old machine oil pump, close up, painterly, cinematic -->
 이 이야기에서 가장 놀라운 건, 마지막 답이에요. 그렇게 큰 기계를 멈추게 한 진짜 원인은, 쇳가루를 걸러 줄 작은 거름망 하나가 없었던 거예요. 그리고 진짜 해결책도, 거름망 하나를 다는 거였고요.
 
 퓨즈를 아무리 새것으로 갈아도, 거름망이 없으면 기계는 또 멈춰요. 그런데 거름망 하나만 달면, 퓨즈는 더 이상 끊어지지 않아요.
 
+<!-- section: ohno_d | visuals: sunrise window, morning light, tea -->
 우리 삶도 그래요. 자꾸 되풀이되는 문제 뒤에는, 생각보다 작은 원인이 숨어 있는 경우가 많아요. 그리고 그 원인을 찾고 나면, 해결책도 생각보다 작고 단순한 경우가 많아요.
 
-<!-- section: andon | visuals: assembly line, car factory, conveyor | title: 정지 끈 | ai: a long overhead cord running along a car assembly line, a young worker reaching up to pull it as yellow signal lights glow, painterly, cinematic | paint: a team leader in a cap hurrying toward a worker beside a paused car assembly line, yellow light glowing above, painterly, cinematic; workers on a 1970s Japanese car assembly line fixing a small problem together, painterly, cinematic -->
+<!-- section: andon | visuals: car factory, production line, factory | title: 정지 끈 | ai: a long overhead cord running along a car assembly line, a young worker reaching up to pull it as yellow signal lights glow, painterly, cinematic | paint: a team leader in a cap hurrying toward a worker beside a paused car assembly line, yellow light glowing above, painterly, cinematic; workers on a 1970s Japanese car assembly line fixing a small problem together, painterly, cinematic; a vintage Japanese car assembly line in the 1950s, painterly, cinematic -->
 도요타 공장에는 또 하나 유명한 게 있어요. 생산 라인을 따라 길게 걸려 있는 끈이에요. 일본어로는 안돈이라고 불러요. 종이로 만든 등불이라는 뜻이에요.
 
 이 끈은 공장에서 일하는 사람이라면, 누구든 당길 수 있어요. 갓 들어온 신입 직원도요. 뭔가 이상하다 싶으면, 조금이라도 문제가 있을 것 같으면, 끈을 당기면 돼요.
@@ -119,7 +120,7 @@
 
 이 제도는 50년 동안 이어지며, 200만 건이 넘는 보고를 모았어요. 그 이야기들이 모이고 나누어지면서, 수많은 위험이 사고가 되기 전에 고쳐졌어요.
 
-<!-- section: asrs_c | visuals: woman thinking window, calm lake morning, journal writing | paint: a woman sitting quietly by a window in soft morning light, gently being honest with herself, painterly, cinematic -->
+<!-- section: asrs_c | visuals: lake morning, calm water, morning window | paint: a woman sitting quietly by a window in soft morning light, gently being honest with herself, painterly, cinematic -->
 이 이야기를 우리 마음으로 가져와 보면, 이런 질문이 생겨요. 나는 내 실수를, 나 자신에게 솔직하게 털어놓을 수 있을까.
 
 매번 혼부터 내는 사람 앞에서는, 누구도 솔직하게 말하지 않아요. 그 상대가 나 자신이라도요. 너는 왜 이 모양이니, 하고 다그치는 순간, 우리 마음은 그 일이 일어난 진짜 이유를 숨겨 버려요. 그래서 문제의 뿌리가 끝내 보이지 않는 거예요.
@@ -136,7 +137,7 @@
 
 심사에서 부적합이 나왔다고 회사가 문을 닫지는 않아요. 오히려 부적합을 하나씩 고쳐 나가면서, 회사는 해마다 조금씩 단단해져요. 우리 삶도 그래요. 지금 발견된 부적합은, 지금 이 시기의 내가 풀어야 할 숙제예요. 이 숙제를 풀고 나면, 다음 시기에는 또 다른 숙제가 기다리고 있겠죠. 그게 자라는 거예요.
 
-<!-- section: standard | visuals: friends laughing, woman smiling sunlight, sunlight window | title: 나만의 기준표 | paint: a person writing in a small notebook by a sunny window, painterly, cinematic; friends laughing together around a small table in warm evening light, painterly, cinematic; a person quietly smiling while sipping tea in a sunlit morning room, painterly, cinematic -->
+<!-- section: standard | visuals: sunlight, flowers sunlight, happy, friends laughing | title: 나만의 기준표 | paint: a person writing in a small notebook by a sunny window, painterly, cinematic; friends laughing together around a small table in warm evening light, painterly, cinematic; a person quietly smiling while sipping tea in a sunlit morning room, painterly, cinematic -->
 그런데 부적합을 알아차리려면, 그 전에 꼭 있어야 하는 게 있어요. 바로, 무엇이 맞는지를 정해 둔 기준이에요. 카페에서 상한 우유를 알아볼 수 있었던 것도, 유통기한이라는 기준이 있었기 때문이죠. 기준이 없으면, 무엇이 어긋났는지조차 알 수 없어요.
 
 우리 삶의 기준은, 남들이 정해 놓은 게 아니에요. 삶에는 반드시 이렇게 살아야 한다는 정답이 없으니까요. 내 삶의 기준은, 나에게 잘 맞고 나를 진심으로 기쁘게 하는 모습이에요. 어떤 하루를 보낼 때 내가 가장 나다운지, 어떤 사람 곁에서 마음이 환해지는지, 무엇을 할 때 저절로 웃음이 나는지.
@@ -186,12 +187,12 @@
 
 중요한 건, 반창고를 붙이면서 나를 혼내지 않는 거예요. 심사에서 급한 불을 끌 때, 누가 잘못했는지부터 따지지 않잖아요. 일단 상처를 덮고, 숨을 고르는 게 먼저예요.
 
-<!-- section: s2 | visuals: sunrise window, calm room, tea | title: 2단계 뿌리 찾기 | paint: a calm person writing questions in a notebook under a lamp, painterly, cinematic -->
+<!-- section: s2 | visuals: morning tea, quiet morning, candle | title: 2단계 뿌리 찾기 | paint: a calm person writing questions in a notebook under a lamp, painterly, cinematic -->
 두 번째 단계는, 뿌리 찾기예요. 왜를 다섯 번 물으며, 되풀이되는 장면의 뿌리를 찾아보는 거예요.
 
 이건 일이 터진 바로 그때가 아니라, 마음이 가라앉은 뒤 조용한 시간에 하는 게 좋아요. 감정이 아직 뜨거울 때 물으면, 왜라는 질문이 자꾸 나를 다그치는 말로 바뀌거든요.
 
-<!-- section: s2_b | visuals: notebook, writing notebook, pen paper | paint: a sheet of paper on a wooden desk with three short handwritten lines and a pencil, painterly, cinematic; a hand writing a short column of why questions down a notebook page with a pencil, warm lamp light, painterly, cinematic -->
+<!-- section: s2_b | visuals: pen, notepad, paper | paint: a sheet of paper on a wooden desk with three short handwritten lines and a pencil, painterly, cinematic; a hand writing a short column of why questions down a notebook page with a pencil, warm lamp light, painterly, cinematic -->
 종이를 한 장 꺼내서, 맨 위에 세 줄을 적어요. 첫 줄에는 되풀이되는 장면을, 둘째 줄에는 내가 꿈꾸는 모습을, 셋째 줄에는 둘이 어디서 어긋나 있는지를 적어요. 그 셋째 줄이, 내가 고치려는 부적합이에요.
 
 예를 들어 볼게요. 첫 줄, 아침 운동을 결심했는데, 또 사흘 만에 그만뒀다. 둘째 줄, 몸을 움직이며 하루를 가볍게 시작하는 나. 셋째 줄, 시작은 하는데, 이어지지가 않는다.
@@ -211,7 +212,7 @@
 
 이렇게 내려가 보면, 사흘 만에 그만둔 건 의지가 약해서가 아니었어요. 처음부터 하루의 시간이 맞지 않는 계획이었던 거예요.
 
-<!-- section: s2_d | visuals: writing notebook, diary, handwriting | paint: a woman in a mint green track jacket sitting at a desk under lamp light, thoughtfully writing why questions in a notebook, painterly, cinematic; a woman in a mint green track jacket crossing out an old plan in her notebook and calmly writing a new one, painterly, cinematic -->
+<!-- section: s2_d | visuals: pen, notepad, handwriting | paint: a woman in a mint green track jacket sitting at a desk under lamp light, thoughtfully writing why questions in a notebook, painterly, cinematic; a woman in a mint green track jacket crossing out an old plan in her notebook and calmly writing a new one, painterly, cinematic -->
 이때 기억하면 좋은 게 세 가지 있어요.
 
 하나, 답은 판단이 아니라 사실로 적어요. 나는 게으르다, 가 아니라, 그날 몇 시에 잤고 무엇을 하고 있었는지를 적는 거예요. 사실을 적어야, 그다음 왜를 물을 수 있어요.

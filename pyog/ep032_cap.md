@@ -221,7 +221,7 @@
 
 마지막으로, 어디서 멈출지는 이렇게 알 수 있어요. 이걸 바꾸면 같은 장면이 다시 생기지 않겠다, 싶은 답이 나오면, 거기가 뿌리예요. 세 번 만에 닿을 때도 있고, 일곱 번이 걸릴 때도 있어요. 숫자는 중요하지 않아요.
 
-<!-- section: s3 | visuals: sunrise, morning routine, morning light | title: 3단계 방식 바꾸기 -->
+<!-- section: s3 | visuals: sunrise, morning routine, morning light | title: 3단계 방식 바꾸기 | ai: a small metal mesh strainer on an old machine oil pump, close up, painterly, cinematic | paint: a worker's hand replacing a blown fuse in an old machine, painterly, cinematic -->
 세 번째 단계는, 방식 바꾸기예요. 뿌리를 찾았다면, 생활의 방식 하나를 바꾸는 거예요.
 
 여기서 중요한 건, 의지를 다지는 게 아니에요. 내일부터는 진짜 꾸준히 해야지, 하는 다짐은 퓨즈를 새것으로 가는 것과 같아요. 거름망이 없으면, 또 끊어져요. 거름망을 단다는 건, 내 주변과 하루의 순서를 바꿔 두는 거예요. 같은 상황이 와도, 애쓰지 않고 저절로 다르게 움직이도록요.
@@ -239,7 +239,7 @@
 
 예를 들어, 퇴근하고 집에 와서 소파에 앉았다가 그대로 저녁이 다 지나가 버린다면, 이렇게 정해요. 집에 들어오면, 소파에 앉기 전에 먼저 씻는다.
 
-<!-- section: s32_b | visuals: coffee friends, friends cafe, conversation cafe | paint: a young woman politely telling a coworker she will think about a request before answering, calm office, painterly, cinematic -->
+<!-- section: s32_b | visuals: office, coworkers office, office meeting | paint: a young woman politely telling a coworker she will think about a request before answering, calm office, painterly, cinematic -->
 누가 부탁하면 생각할 틈도 없이 네, 하고 답해 버린다면, 이렇게요. 부탁을 받으면, 바로 답하지 않고, 생각해 보고 알려 줄게, 하고 먼저 말한다.
 
 <!-- section: s32_c | visuals: meditation, calm woman, breathe, calm | paint: a woman sitting by a window resting her hand on her chest, quiet morning, painterly, cinematic -->

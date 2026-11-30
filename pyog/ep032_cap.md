@@ -3,7 +3,7 @@
 
 이 사람은 냉장고를 열어 보고, 서류를 넘겨 보고, 일하는 모습을 가만히 지켜봐요. 그러다 문제를 하나 발견하죠.
 
-그런데 이 사람이 하는 질문이 조금 특이해요. 누가 이랬어요? 가 아니라, 이렇게 물어요. 이 문제가 생긴 근본적인 이유는 뭘까요.
+그런데 이 사람이 하는 질문이 조금 특이해요. 누가 이랬어요, 가 아니라, 이렇게 물어요. 이 문제가 생긴 근본적인 이유는 뭘까요.
 
 만약 이 사람이, 우리 삶을 점검하러 온다면 어떨까요.
 
@@ -47,7 +47,7 @@
 
 카페로 치면, 직원이 부주의해서요, 하고 끝낸 거예요. 그러니 같은 장면이, 다음 달에도 또 냉장고 안쪽에서 나오는 거예요.
 
-<!-- section: ohno | visuals: factory machinery, gears machine, vintage factory, metal workshop, machine oil | title: 기계가 멈춘 진짜 이유 | ai: a 1950s Japanese factory floor where a young manager stands inside a white chalk circle drawn on the floor, watching workers at their machines, painterly, cinematic; a small metal mesh strainer on an old machine oil pump, close up, painterly, cinematic | paint: a worker's hand replacing a blown fuse in an old machine, painterly, cinematic; a vintage Japanese car assembly line in the 1950s, painterly, cinematic -->
+<!-- section: ohno | visuals: factory machinery, industrial machine, machine gears, conveyor factory, machine oil | title: 기계가 멈춘 진짜 이유 | ai: a 1950s Japanese factory floor where a young manager stands inside a white chalk circle drawn on the floor, watching workers at their machines, painterly, cinematic; a small metal mesh strainer on an old machine oil pump, close up, painterly, cinematic | paint: a worker's hand replacing a blown fuse in an old machine, painterly, cinematic; a vintage Japanese car assembly line in the 1950s, painterly, cinematic -->
 이 생각을 아주 철저하게 실천한 사람이 있어요. 일본 도요타 자동차의 공장을 이끌었던 오노 다이이치라는 사람이에요. 지금 전 세계 공장들이 배우는 도요타 생산 방식을 만든 사람 중 한 명이죠.
 
 그는 새로 온 관리자를, 공장 바닥에 분필로 그린 작은 동그라미 안에 세워 두곤 했어요. 그리고 몇 시간 동안, 그 자리에서 일하는 모습만 지켜보게 했다고 해요. 문제를 제대로 보려면, 먼저 오래 들여다봐야 한다는 거였죠.
@@ -74,7 +74,7 @@
 
 우리 삶도 그래요. 자꾸 되풀이되는 문제 뒤에는, 생각보다 작은 원인이 숨어 있는 경우가 많아요. 그리고 그 원인을 찾고 나면, 해결책도 생각보다 작고 단순한 경우가 많아요.
 
-<!-- section: andon | visuals: assembly line factory, car production line, paper lantern, factory workers, warning light | title: 정지 끈 | ai: a long overhead cord running along a car assembly line, a young worker reaching up to pull it as yellow signal lights glow, painterly, cinematic; a glowing Japanese paper lantern in a dark quiet room, painterly, cinematic | paint: a person pausing on a busy street with eyes closed, calm in the crowd, painterly, cinematic; a woman sitting by a window resting her hand on her chest, quiet morning, painterly, cinematic -->
+<!-- section: andon | visuals: car factory robots, automobile assembly line, assembly line, paper lantern, factory workers | title: 정지 끈 | ai: a long overhead cord running along a car assembly line, a young worker reaching up to pull it as yellow signal lights glow, painterly, cinematic; a glowing Japanese paper lantern in a dark quiet room, painterly, cinematic | paint: a person pausing on a busy street with eyes closed, calm in the crowd, painterly, cinematic; a woman sitting by a window resting her hand on her chest, quiet morning, painterly, cinematic -->
 도요타 공장에는 또 하나 유명한 게 있어요. 생산 라인을 따라 길게 걸려 있는 끈이에요. 일본어로는 안돈이라고 불러요. 종이로 만든 등불이라는 뜻이에요.
 
 이 끈은 공장에서 일하는 사람이라면, 누구든 당길 수 있어요. 갓 들어온 신입 직원도요. 뭔가 이상하다 싶으면, 조금이라도 문제가 있을 것 같으면, 끈을 당기면 돼요.
@@ -114,7 +114,7 @@
 
 나를 탓하지 않을 때, 비로소 나는 나에게 솔직해질 수 있어요.
 
-<!-- section: fall | visuals: sprout growing, child walking, climbing stairs, young plant sunlight, morning light | title: 넘어짐은 정보다 | paint: a toddler falling and getting back up on soft grass in a sunny park, painterly, cinematic; a small tree growing stronger season by season, painterly, cinematic -->
+<!-- section: fall | visuals: sprout growing, seedling sunlight, plant growing, young tree, morning light | title: 넘어짐은 정보다 | paint: a toddler falling and getting back up on soft grass in a sunny park, painterly, cinematic; a small tree growing stronger season by season, painterly, cinematic -->
 여기서 한 가지를 분명히 하고 싶어요. 이 방법을 삶에 가져온다는 건, 나라는 사람을 뜯어고친다는 뜻이 아니에요.
 
 심사에서 고치는 건 사람이 아니라 일하는 방식이에요. 우리도 마찬가지예요. 고쳐야 할 건 나라는 존재가 아니라, 나를 자꾸 같은 자리에서 넘어지게 만드는 습관과 생활의 방식이에요.
@@ -124,7 +124,7 @@
 심사에서 부적합이 나왔다고 회사가 문을 닫지는 않아요. 오히려 부적합을 하나씩 고쳐 나가면서, 회사는 해마다 조금씩 단단해져요. 우리 삶도 그래요. 지금 발견된 부적합은, 지금 이 시기의 내가 풀어야 할 숙제예요. 이 숙제를 풀고 나면, 다음 시기에는 또 다른 숙제가 기다리고 있겠죠. 그게 자라는 거예요.
 
 <!-- section: standard | visuals: woman smiling sunlight, friends laughing, calm lake morning, notebook writing, sunlight window | title: 나만의 기준표 | paint: a person writing in a small notebook by a sunny window, painterly, cinematic -->
-그런데 부적합을 알아차리려면, 그 전에 꼭 있어야 하는 게 있어요. 바로 기준이에요. 카페에서 상한 우유를 알아볼 수 있었던 것도, 유통기한이라는 기준이 있었기 때문이죠. 기준이 없으면, 무엇이 어긋났는지조차 알 수 없어요.
+그런데 부적합을 알아차리려면, 그 전에 꼭 있어야 하는 게 있어요. 바로, 무엇이 맞는지를 정해 둔 기준이에요. 카페에서 상한 우유를 알아볼 수 있었던 것도, 유통기한이라는 기준이 있었기 때문이죠. 기준이 없으면, 무엇이 어긋났는지조차 알 수 없어요.
 
 우리 삶의 기준은, 남들이 정해 놓은 게 아니에요. 삶에는 반드시 이렇게 살아야 한다는 정답이 없으니까요. 내 삶의 기준은, 나에게 잘 맞고 나를 진심으로 기쁘게 하는 모습이에요. 어떤 하루를 보낼 때 내가 가장 나다운지, 어떤 사람 곁에서 마음이 환해지는지, 무엇을 할 때 저절로 웃음이 나는지.
 
@@ -143,7 +143,7 @@
 
 기준표가 생기면, 그다음이 보이기 시작해요. 내가 꿈꾸는 모습과 지금의 내 모습을 나란히 놓고 보는 거예요. 그 사이에 벌어진 차이가, 바로 내 삶의 부적합이에요. 차이를 알면 무엇이 문제인지 발견할 수 있고, 문제를 발견하면 그 뿌리를 찾을 수 있고, 뿌리를 찾으면 고칠 방법도 찾을 수 있어요. 그렇게 한 단계씩, 꿈꾸는 모습에 가까워지는 거예요.
 
-<!-- section: root | visuals: journal writing, window night city, woman thinking, tree roots, candle light | title: 내 안의 원인 찾기 | paint: a woman sitting quietly with a cup of tea, gently looking inward, painterly, cinematic; holding a glowing small light in cupped hands, painterly, cinematic -->
+<!-- section: root | visuals: tree roots, candle light, journal writing, woman thinking window, tea cup | title: 내 안의 원인 찾기 | paint: a woman sitting quietly with a cup of tea, gently looking inward, painterly, cinematic; holding a glowing small light in cupped hands, painterly, cinematic -->
 그럼 마음의 문제에서, 뿌리는 어떻게 찾을까요.
 
 오노의 방법을 그대로 써 보면 돼요. 다만 공장과 다른 점이 하나 있어요. 마음의 원인을 찾을 때는, 따지듯이 묻는 게 아니라 궁금해하며 물어야 해요.
@@ -160,7 +160,7 @@
 
 그리고 이 과정을 거듭할수록, 나는 나를 점점 더 잘 알게 돼요. 내가 어떤 때 흔들리고, 무엇이 나를 지치게 하고, 무엇이 나를 다시 살게 하는지. 그렇게 나를 알아 갈수록, 같은 상황에서도 고를 수 있는 대책이 늘어나요. 예전에는 혼내기밖에 몰랐다면, 이제는 쉬어 갈 수도, 미리 막을 수도, 다르게 반응할 수도 있게 되는 거예요.
 
-<!-- section: s1 | visuals: afternoon nap, deep breath nature, bandage, calm walk, tea cup | title: 1단계 반창고 붙이기 | paint: an office worker taking a short nap at her desk at lunchtime, painterly, cinematic; two people sitting quietly apart on a park bench, calming down, painterly, cinematic -->
+<!-- section: s1 | visuals: afternoon nap, deep breath nature, tea cup, calm walk park, quiet room | title: 1단계 반창고 붙이기 | paint: an office worker taking a short nap at her desk at lunchtime, painterly, cinematic; two people sitting quietly apart on a park bench, calming down, painterly, cinematic -->
 그럼 이제, 내 삶에서 어긋난 곳을 바로잡는 방법을, 카페에서 본 네 단계 그대로 따라가 볼게요.
 
 첫 번째 단계는, 반창고 붙이기예요.

@@ -363,6 +363,7 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
                 return True
         return False
 
+    board = []  # storyboard: which pictures play under which words (checked before the final render)
     for sec in sections:
         reuse = [("vshort", pathlib.Path("/cache") / c) for c in spec.get("short_clips", {}).get(sec["name"], [])
                  if (pathlib.Path("/cache") / c).exists()]
@@ -462,6 +463,15 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
             depth += 1
         if spec.get("preview"):  # preview pass: stock picks only, no paid images
             sec["pv"] = [("short", f) for _, f in reuse] + [(cid, f) for cid, f in zip(picked_ids, picked)]
+            n_paint = max(0, need - len(picked))
+            plan = ([f"SHORT:{f.name}" for _, f in reuse] + [f"AI:{x[:70]}" for x in sec["ai"]]
+                    + [f"STOCK:{cid} {TAGMAP.get(cid, '')[:50]}" for cid in picked_ids]
+                    + [f"PAINT:{(sec.get('paint') or sec['visuals'] or ['?'])[k % max(1, len(sec.get('paint') or sec['visuals'] or ['?']))][:70]}"
+                       for k in range(n_paint)])
+            span = sec["end"] - sec["start"]
+            board.append(f"[{sec['start']:7.1f}-{sec['end']:7.1f}s] {sec['name']}  ({len(plan)} shots, ~{span / max(1, len(plan)):.1f}s each)\n"
+                         + "".join(f"    - {x}\n" for x in plan)
+                         + "    TEXT: " + " ".join(x["text"] for x in sec["sentences"]) + "\n")
             continue
         own = []
         for k, item in enumerate(sec["ai"]):  # the channel's own images (always paid, a few per video)
@@ -524,11 +534,17 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
                 f.unlink()
             if not f.exists():
                 if fallbacks >= int(spec.get("max_ai_fallbacks", 99)):
-                    pool = sec["clips"] or clip_files  # budget reached: reuse a clip instead of paying
-                    if pool:
-                        sec["clips"].append(pool[k % len(pool)])
-                        clip_files.append(pool[k % len(pool)])
-                        continue
+                    if spec.get("topic_lock", True):
+                        # never borrow another section's picture: hold this section's own matching
+                        # pictures longer; only a section with nothing at all gets a new on-topic image
+                        if sec["clips"]:
+                            continue
+                    else:
+                        pool = sec["clips"] or clip_files  # budget reached: reuse a clip instead of paying
+                        if pool:
+                            sec["clips"].append(pool[k % len(pool)])
+                            clip_files.append(pool[k % len(pool)])
+                            continue
                 try:
                     f.write_bytes(fallback_image.remote(prompt, 100 + k))
                 except Exception as exc:
@@ -580,7 +596,7 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
         CACHE.commit()
         nmp3 = work / "narration.mp3"
         run(["ffmpeg", "-y", "-i", str(nar), "-af", "loudnorm=I=-16:TP=-1.5", "-b:a", "96k", str(nmp3)])
-        return {"preview": sheet.read_bytes() if sheet.exists() else b"", "picks": "\n".join(lines),
+        return {"preview": sheet.read_bytes() if sheet.exists() else b"", "picks": "\n".join(lines), "board": "\n".join(board),
                 "narration": nmp3.read_bytes(), "pace": "\n".join(voice_lines),
                 "srt": "\n".join(f"{st:.2f}\t{en:.2f}\t{tx}" for st, en, tx in events)}
     for sec in sections:  # spread extra painted scenes between the moving shots
@@ -752,7 +768,7 @@ def main(spec: str):
         (out / "picks.txt").write_text(r["picks"])
         for k_, fn in (("narration", "narration.mp3"), ):
             if r.get(k_): (out / fn).write_bytes(r[k_])
-        for k_, fn in (("pace", "pace.txt"), ("srt", "timing.txt")):
+        for k_, fn in (("pace", "pace.txt"), ("srt", "timing.txt"), ("board", "storyboard.txt")):
             if r.get(k_): (out / fn).write_text(r[k_])
         print(f"SHORT OK id={s['id']} preview picks={r['picks'].count(chr(10)) + 1}")
         return

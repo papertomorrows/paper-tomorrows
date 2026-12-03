@@ -197,8 +197,10 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
         sec["chunks"], cur = [], []
         for s in sec["sentences"]:
             sp = s["text"]
-            for a_, b_ in say_map.items():
-                sp = sp.replace(a_, b_)
+            for a_, b_ in sorted(say_map.items(), key=lambda kv: -len(kv[0])):  # longest first
+                # never touch a number inside a bigger number ("2년" must not hit "2012년")
+                pat = (r"(?<![0-9])" if a_[:1].isdigit() else "") + re.escape(a_)
+                sp = re.sub(pat, lambda m_: b_, sp)
             s["say"] = sp
             cur.append(s)
             if unit == "sentence" or s["para_end"] or s.get("hold") or s is sec["sentences"][-1]:

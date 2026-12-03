@@ -23,7 +23,7 @@
 
 그의 거절 이야기는, 여섯 살 때 교실에서 시작돼요.
 
-<!-- section: gift_b | visuals: children classroom, school children | ai: a 1980s Chinese elementary school classroom, forty small children in a cheerful line at the front, a big pile of wrapped gifts stacked in the corner, a smiling teacher, painterly, cinematic | paint: small Chinese children in a 1980s classroom happily calling out names and clapping as a classmate walks to the front to receive a gift, painterly, cinematic -->
+<!-- section: gift_b | stock: no | ai: a 1980s Chinese elementary school classroom, forty small children in a cheerful line at the front, a big pile of wrapped gifts stacked in the corner, a smiling teacher, painterly, cinematic | paint: small Chinese children in a 1980s classroom happily calling out names and clapping as a classmate walks to the front to receive a gift, painterly, cinematic -->
 초등학교 1학년 어느 날, 선생님이 교실 한쪽에 선물을 잔뜩 쌓아 놓았어요. 그리고 반 아이들 마흔 명을 모두 앞으로 불러 세웠어요. 한 사람씩 친구를 칭찬하고, 칭찬받은 친구는 선물을 하나 받아 자리로 돌아가는 놀이였어요.
 
 아이들은 신이 나서 서로의 이름을 불렀어요. 지아도 친구 이름이 불릴 때마다, 누구보다 크게 환호했어요. 그렇게 남은 아이가 스무 명, 열 명, 다섯 명으로 줄어들고, 마지막에 세 아이가 남았어요. 그중 한 명이, 여섯 살의 지아였어요.

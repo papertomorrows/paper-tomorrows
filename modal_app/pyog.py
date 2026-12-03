@@ -526,6 +526,10 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
         sec["stock_ids"] = picked_ids
         for k in range(need - len(picked)):  # not enough stock: calm AI image instead
             pool_p = sec.get("paint") or sec["visuals"] or ["calm cosmos"]
+            if spec.get("paint_unique") and k >= len(pool_p) and (sec["clips"] or k > 0):
+                break  # one image per written prompt; the section's pictures are held longer instead
+            if spec.get("paint_unique") and not sec.get("paint") and sec["clips"]:
+                break  # no painted prompt written for this section: never paint its search words
             prompt = (f"{pool_p[k % len(pool_p)]}, "
                       + spec.get("ai_style", "cinematic, dreamy, soft volumetric light, peaceful spiritual "
                                              "atmosphere, no text, no watermark"))

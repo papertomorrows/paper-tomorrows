@@ -6,7 +6,7 @@
  "brand_mark": true,
  "mark_text": "당신만의 게임",
  "kicker_text": "당신만의 게임",
- "status": "ready-ep033-full3",
+ "status": "ready-ep033-full4",
  "music": "outputs/shorts/pyog_test1/music.mp3",
  "speed": 1.14,
  "captions": true,
@@ -750,9 +750,9 @@
   "1분": "일 분",
   "2년 뒤": "이 년 뒤",
   "2주": "이 주",
-  "30일": "삼십 일",
-  "100일": "백 일",
-  "1학년": "일 학년"
+  "30일": "삼십일",
+  "100일": "백일",
+  "1학년": "일학년"
  },
  "short_media": {
   "pain": [

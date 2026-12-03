@@ -15,7 +15,7 @@
 
 첫날, 그는 처음 보는 사람에게 100달러를 빌려 달라고 했다가, 거절 한마디에 도망쳤어요. 그런데 사흘째에는, 거절당하러 들어간 가게에서 공짜 도넛 상자를 들고 나왔어요. 그리고 100일 뒤, 그는 오래 꿈꿔 온 일을 이뤄 내요.
 
-<!-- section: hook_d | visuals: door opening light, open door sunlight | paint: two glowing doors side by side in a calm night landscape, one with a hand knocking and one with a hand gently raised in a polite no, painterly, cinematic; a hand knocking on a wooden door with warm light behind it, painterly, cinematic -->
+<!-- section: hook_d | stock: no | paint: two glowing doors side by side in a calm night landscape, one with a hand knocking and one with a hand gently raised in a polite no, painterly, cinematic; a hand knocking on a wooden door with warm light behind it, painterly, cinematic -->
 오늘은 이 남자의 100일을 따라가 볼게요. 그 길 끝에서, 두 가지 용기를 만나게 될 거예요. 거절을 듣고도 다시 문을 두드리는 용기. 그리고 마음에 없는 부탁 앞에서, 솔직하게 아니라고 말하는 용기예요.
 
 <!-- section: gift | visuals: beijing, beijing hutong | title: 여섯 살의 선물 -->
@@ -94,7 +94,7 @@
 
 한참을 들여다본 끝에, 답이 나왔어요. 거절이었어요. 또 거절당할까 봐, 그는 누구에게도 먼저 다가가지 못하고 있었던 거예요.
 
-<!-- section: game_b | visuals: parking lot, supermarket parking | ai: a man with short brown hair and a gray hoodie in a small-town grocery store parking lot asking a stranger beside his car for a ride, the stranger shaking his head, the man smiling gratefully, painterly, cinematic | paint: a man with short brown hair and a gray hoodie standing in a sunny parking lot, smiling and waving thank you to a driver who is leaving, painterly, cinematic; a man with short brown hair and a gray hoodie nervously walking across a grocery store parking lot toward a stranger, painterly, cinematic -->
+<!-- section: game_b | stock: no | ai: a man with short brown hair and a gray hoodie in a small-town grocery store parking lot asking a stranger beside his car for a ride, the stranger shaking his head, the man smiling gratefully, painterly, cinematic | paint: a man with short brown hair and a gray hoodie standing in a sunny parking lot, smiling and waving thank you to a driver who is leaving, painterly, cinematic; a man with short brown hair and a gray hoodie nervously walking across a grocery store parking lot toward a stranger, painterly, cinematic -->
 그러자 제이슨은 엉뚱한 생각을 해요. 거절이 무섭다면, 아예 거절당하는 걸 목표로 삼으면 어떨까. 그는 하루에 한 번, 누군가에게 꼭 거절당하기로 해요.
 
 첫 도전 장소는 동네 마트 주차장이었어요. 그는 처음 보는 사람에게 다가가, 시내 반대편까지 차로 태워 줄 수 있느냐고 물었어요.
@@ -111,7 +111,7 @@
 <!-- section: game_d | visuals: friends laughing cafe -->
 제이슨은 그렇게, 다시 사람들 속으로 걸어 나왔어요. 거절이 덜 무서워지자, 혼자 갇혀 있던 문제가 풀리기 시작한 거예요.
 
-<!-- section: game_e | visuals: camera tripod, video camera | paint: a young man setting up a small video camera on a tripod in his apartment, determined, ready to record, painterly, cinematic; a laptop screen showing a simple video upload page in a dim room at night, no text, painterly, cinematic -->
+<!-- section: game_e | stock: no | paint: a young man setting up a small video camera on a tripod in his apartment, determined, ready to record, painterly, cinematic; a laptop screen showing a simple video upload page in a dim room at night, no text, painterly, cinematic -->
 이 게임을 본 지아는 마음을 정해요. 보통은 30일 동안 하는 이 게임을, 100일 동안 해 보기로요. 그리고 매일의 도전을 영상으로 찍어서, 인터넷에 올리기로 했어요. 중간에 도망치지 못하도록요.
 
 <!-- section: run | visuals: office lobby, building lobby | title: 도망치지 않기 | ai: a young Chinese man about thirty with short black hair, wearing a light blue button-down shirt, standing in front of a big man behind a lobby security desk, asking with a shaky nervous smile, sweat on his forehead, painterly, cinematic | paint: a young Chinese man about thirty with short black hair, wearing a light blue button-down shirt, hurrying away down a building corridor, embarrassed, looking back over his shoulder, painterly, cinematic -->
@@ -219,7 +219,7 @@
 
 중요한 건 기술이 아니라 마음이에요. 부탁하기 전에, 상대의 자리에 한 번 서 보는 것. 그 마음이 전해지면, 설령 거절을 듣더라도 관계는 상하지 않아요.
 
-<!-- section: third | visuals: university hallway, university campus | title: 세 번째 문 | ai: a young Chinese man about thirty with short black hair, wearing a light blue button-down shirt, knocking on a professor's office door in a quiet university hallway, painterly, cinematic | paint: a professor at his desk reading presentation slides with an impressed smile while a young man waits, painterly, cinematic; a young man in a light blue shirt standing outside a closed professor's door after a rejection, taking a breath to try again, painterly, cinematic -->
+<!-- section: third | stock: no | title: 세 번째 문 | ai: a young Chinese man about thirty with short black hair, wearing a light blue button-down shirt, knocking on a professor's office door in a quiet university hallway, painterly, cinematic | paint: a professor at his desk reading presentation slides with an impressed smile while a young man waits, painterly, cinematic; a young man in a light blue shirt standing outside a closed professor's door after a rejection, taking a breath to try again, painterly, cinematic -->
 100일이 거의 끝나 갈 무렵, 지아는 오래 품어 온 꿈 하나에 도전해요. 대학 강의실에서, 학생들 앞에 서서 수업을 해 보는 거였어요.
 
 그는 텍사스 대학교의 교수 연구실을 찾아가, 문을 두드리며 물었어요. 교수님 수업을, 제가 한 번 가르쳐 봐도 될까요?
@@ -235,7 +235,7 @@
 
 그 꿈에 필요했던 건, 특별한 자격이나 인맥이 아니었어요. 거절을 듣고도, 세 번째 문을 두드리는 용기였어요.
 
-<!-- section: no | visuals: moving boxes, moving day | title: 거절할 줄 아는 용기 | paint: a tired man carrying a heavy moving box in a friend's apartment, his mind elsewhere, looking out of the window, painterly, cinematic; a man on the phone with a friend, saying yes with a forced smile while looking at his empty weekend calendar, painterly, cinematic -->
+<!-- section: no | stock: no | title: 거절할 줄 아는 용기 | paint: a tired man carrying a heavy moving box in a friend's apartment, his mind elsewhere, looking out of the window, painterly, cinematic; a man on the phone with a friend, saying yes with a forced smile while looking at his empty weekend calendar, painterly, cinematic; a fridge calendar with one free weekend circled in warm light, a phone lying beside it, painterly, cinematic -->
 이번에는 거절의 반대쪽 이야기를 해 볼게요. 거절당하는 게 무서운 사람에게는, 비밀이 하나 있어요. 거절하는 것도 무서워한다는 거예요.
 
 예를 들어 이런 날이요. 친구가 전화를 걸어 이번 주말에 이사를 도와 달라고 해요. 그 주말은 몇 주 만에 겨우 생긴, 아무 약속 없는 날이에요. 그런데 입에서는 나도 모르게 이 말이 나와요. 그래, 갈게.
@@ -296,7 +296,7 @@
 
 부탁하기 직전이나 거절을 들은 직후에, 1분만 멈춰서 지금 내 상태를 살펴보세요. 먼저 얼굴이 화끈거리는지, 숨이 답답해지는지, 손에 땀이 나는지부터요.
 
-<!-- section: cur_b | visuals: old photos, sunrise breath | paint: a woman looking at an old childhood photograph with a gentle tender expression, painterly, cinematic -->
+<!-- section: cur_b | visuals: old photos, sunrise breath | paint: a woman looking at an old childhood photograph with a gentle tender expression, painterly, cinematic; a woman breathing out softly on a balcony at dawn, letting go, light breeze, painterly, cinematic -->
 그다음엔, 머릿속에서 들리는 목소리에 귀를 기울여 봐요. 방금 이야기한, 남보다 먼저 나를 거절하는 바로 그 목소리요.
 
 그 목소리에게 조용히 물어보는 거예요. 너는 언제부터 거기 있었니. 그 목소리는 대개, 지금 이 부탁이 아니라 오래전 어느 장면에서 시작됐어요.
@@ -320,7 +320,7 @@
 
 거절이 덜 두려워지면, 이 말들을 꺼낼 수 있어요. 그리고 말을 꺼내는 순간, 오래 묶여 있던 문제들이 풀리기 시작해요. 물론 기회가 뜻밖에 찾아올 때도 있어요. 하지만 내가 먼저 묻고 두드리면, 기회는 훨씬 더 자주, 훨씬 더 많이 생겨나요.
 
-<!-- section: inv_d | visuals: helping hand, volunteers | paint: a kind stranger on a city street holding a door open and smiling at a young man with a strange request, painterly, cinematic -->
+<!-- section: inv_d | visuals: helping hand, volunteers | paint: a kind stranger on a city street holding a door open and smiling at a young man with a strange request, painterly, cinematic; a passer-by smiling and kindly giving directions to a young man on a sunny city street, painterly, cinematic -->
 지아는 또 이렇게 말해요. 사람들은, 우리가 생각하는 것보다 훨씬 친절하다고요. 100일 동안 그가 만난 많은 사람들이, 처음 보는 사람의 엉뚱한 부탁을 진지하게 들어 주고, 할 수 있는 만큼 도우려 했어요.
 
 우리는 거절을 떠올릴 때, 차갑게 돌아서는 얼굴부터 그려요. 하지만 문 너머에 서 있는 사람도, 나와 똑같이 하루를 살아가는 사람이에요. 그 사람도 누군가에게 부탁하고, 거절당하고, 또 거절하며 살아요. 우리는 서로 다른 문 앞에 서 있는 것 같지만, 사실은 같은 두려움과 같은 바람을 나눠 가진, 이어져 있는 존재예요.

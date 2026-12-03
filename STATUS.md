@@ -178,3 +178,11 @@ Write the first draft this way so fewer revision rounds are needed:
 - 여러 장 OK, 단 전부 지금 말하는 내용과 맞을 것. 맞는 게 없으면 맞는 한 장을 길게 두거나, 새 그림 생성. 다른 섹션 그림 빌려 오기 금지.
 - pyog.py `topic_lock`(기본 true): 예산이 차면 같은 섹션 그림을 길게 보여 주고, 그림이 하나도 없는 섹션만 새로 생성.
 - preview가 storyboard.txt를 만듦(섹션별 시간, 들어갈 그림 목록, 그동안 나오는 문장). 최종 렌더 전에 이걸로 문장-그림을 하나씩 대조.
+
+## EP033 (2026-12-03) 거절 연습
+- 쇼츠 KR_108/109/110 (pyog_sh108_rejectpain, sh109_sayno, sh110_selfreject), 롱폼 pyog_ep033 (35:04).
+- minimax TTS 콘텐츠 필터 오탐: "숨고 싶어 하는", "몸의 어디가 반응…가슴이 조이는지" 문장이 self-harm/sexual로 막힘 → 뜻 유지하며 표현 바꿈.
+- fresh_before를 지금 시각으로 두면 캐시된 모든 클립이 빠져 stock이 거의 안 잡힘. EP033은 fresh_before 제거 + EP032 credits id 전부 ban.
+- pyog `paint_unique`: 섹션 paint 프롬프트 수만큼만 생성, 나머지는 같은 섹션 그림을 길게(비용 절약, 주제 고정). 섹션마다 장면 paint를 2~3개 써 두기.
+- 키워드 함정: "moving boxes"→구름(moving clouds), "door opening light"→폐허, "parking lot"→후지산. 이런 섹션은 stock: no.
+- 렌더 후 한 클립만 틀리면 재렌더 대신: 같은 섹션 AI 프레임 상단 78% 크롭 + 같은 ASS 스타일 자막(Cap 70/Mark 26) 재생성 → overlay로 교체하며 최종 재인코딩.

@@ -186,3 +186,5 @@ Write the first draft this way so fewer revision rounds are needed:
 - pyog `paint_unique`: 섹션 paint 프롬프트 수만큼만 생성, 나머지는 같은 섹션 그림을 길게(비용 절약, 주제 고정). 섹션마다 장면 paint를 2~3개 써 두기.
 - 키워드 함정: "moving boxes"→구름(moving clouds), "door opening light"→폐허, "parking lot"→후지산. 이런 섹션은 stock: no.
 - 렌더 후 한 클립만 틀리면 재렌더 대신: 같은 섹션 AI 프레임 상단 78% 크롭 + 같은 ASS 스타일 자막(Cap 70/Mark 26) 재생성 → overlay로 교체하며 최종 재인코딩.
+- (2026-12-03 사용자 지적: "2012년"을 이상하게 읽음) 원인: say 규칙 "2년"→"이 년"이 "2012년" 안에 걸려 "201이 년". 수정: pyog say 치환은 긴 키 먼저 + 숫자 앞에 다른 숫자가 붙어 있으면 적용 안 함.
+- 규칙(절대): 대본의 모든 숫자(연도·금액·횟수·시간)를 say 맵에서 한글 읽기로 지정해 TTS가 숫자를 직접 해석하지 않게 함. 렌더 전에 숫자가 들어간 모든 문장의 실제 읽기 문장을 표로 뽑아 확인(남은 숫자 0개).

@@ -1,0 +1,94 @@
+{
+ "id": "pyog_sh110_selfreject",
+ "status": "ready-ep033-shorts",
+ "hook": "우리가 가장 오래|해 온 거절",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "우리가 살면서 가장 많이 해 온 거절은, 누구를 향한 거였을까요.",
+    "caption": "우리가 살면서 가장 많이 해 온 거절은, 누구를 향한 거였을까요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "사실은 나 자신이에요. 누가 안 된다고 하기도 전에, 내가 먼저 나에게 말해 왔거든요. 그건 너무 큰 꿈이야. 괜히 말했다가 창피만 당할 거야.",
+    "caption": "사실은 나 자신이에요. 누가 안 된다고 하기도 전에, 내가 먼저 나에게 말해 왔거든요. 그건 너무 큰 꿈이야. 괜히 말했다가 창피만 당할 거야."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그 목소리는 대개, 오래전 크게 거절당했던 어느 날에서 시작됐어요. 그날 움츠러든 아이가, 아직 내 안에서 대신 대답하고 있는 거예요.",
+    "caption": "그 목소리는 대개, 오래전 크게 거절당했던 어느 날에서 시작됐어요. 그날 움츠러든 아이가, 아직 내 안에서 대신 대답하고 있는 거예요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그 아이를 혼낼 필요는 없어요. 대신 이번에는, 내가 그 아이의 바람을 들어 주는 거예요. 그 아이 대신, 문을 한 번 두드려 주는 거죠.",
+    "caption": "그 아이를 혼낼 필요는 없어요. 대신 이번에는, 내가 그 아이의 바람을 들어 주는 거예요. 그 아이 대신, 문을 한 번 두드려 주는 거죠."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "영혼의 치유는, 남들에게 받아들여지기 전에, 내가 먼저 나를 받아들이는 순간에서 시작돼요.",
+    "caption": "영혼의 치유는, 남들에게 받아들여지기 전에, 내가 먼저 나를 받아들이는 순간에서 시작돼요."
+   }
+  ],
+  "images": [
+   "a Korean woman in her early forties with a low ponytail and a gentle face, wearing an oatmeal turtleneck sweater and a long camel coat, standing in front of a tall closed wooden door in a dim corridor, her hand raised to knock but frozen in mid-air, hesitating",
+   {
+    "prompt": "a Korean woman in her early forties with a low ponytail and a gentle face, wearing an oatmeal turtleneck sweater and a long camel coat, standing before a dark window at night, her own reflection in the glass shaking its head at her with a cold doubtful look, she looks discouraged",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her early forties with a low ponytail and a gentle face, wearing an oatmeal turtleneck sweater and a long camel coat, standing in a dim quiet room, while behind her in the corner a little six-year-old girl with a short black bob haircut and a yellow dress sits curled up hugging her knees, sad and small",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her early forties with a low ponytail and a gentle face, wearing an oatmeal turtleneck sweater and a long camel coat, kneeling and gently holding the hand of a little six-year-old girl with a short black bob haircut and a yellow dress, both facing a wooden door with warm golden light glowing through the gap",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her early forties with a low ponytail and a gentle face, wearing an oatmeal turtleneck sweater and a long camel coat, standing in an open golden field at sunrise, eyes closed, arms gently wrapped around herself in a peaceful embrace, soft wind in her coat",
+    "ref": 0
+   }
+  ],
+  "animate": [
+   {
+    "image": 3,
+    "motion": "the warm golden light through the door gap slowly grows brighter while dust motes float in the air"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

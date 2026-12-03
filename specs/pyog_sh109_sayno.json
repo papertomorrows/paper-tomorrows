@@ -1,0 +1,93 @@
+{
+ "id": "pyog_sh109_sayno",
+ "status": "ready-ep033-shorts",
+ "hook": "거절해도|생각만큼 서운해하지 않아요",
+ "hook_size": 84,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "가고 싶지 않은 모임인데, 거절을 못 해서 억지로 간 적 있나요?",
+    "caption": "가고 싶지 않은 모임인데, 거절을 못 해서 억지로 간 적 있나요?"
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "미국의 한 연구에서, 네 명 가운데 세 명 넘게 그런 적이 있다고 답했어요. 거절하면 상대가 실망할까 봐서요.",
+    "caption": "미국의 한 연구에서, 네 명 가운데 세 명 넘게 그런 적이 있다고 답했어요. 거절하면 상대가 실망할까 봐서요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그런데 실제로 거절해 보게 했더니, 거절당한 쪽은 걱정보다 훨씬 덤덤했어요. 오히려 그 사람도 고민 끝에 말했겠지, 하고 이해해 줬어요.",
+    "caption": "그런데 실제로 거절해 보게 했더니, 거절당한 쪽은 걱정보다 훨씬 덤덤했어요. 오히려 그 사람도 고민 끝에 말했겠지, 하고 이해해 줬어요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그리고 솔직하게 거절할 줄 알게 되면, 내가 하는 좋아라는 대답이 진짜가 돼요. 이 사람은 좋다고 할 때 정말 기꺼이 하는 거구나, 하고요.",
+    "caption": "그리고 솔직하게 거절할 줄 알게 되면, 내가 하는 좋아라는 대답이 진짜가 돼요. 이 사람은 좋다고 할 때 정말 기꺼이 하는 거구나, 하고요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "거절은 관계를 끊는 말이 아니에요. 서로 진심만 주고받게 해 주는 말이에요.",
+    "caption": "거절은 관계를 끊는 말이 아니에요. 서로 진심만 주고받게 해 주는 말이에요."
+   }
+  ],
+  "images": [
+   "a Korean man in his early thirties with short wavy dark brown hair and light stubble, wearing a navy denim jacket over a white hoodie, sitting at a crowded noisy dinner party table at night, looking tired and distant with a forced polite smile while blurred people laugh around him",
+   {
+    "prompt": "a Korean man in his early thirties with short wavy dark brown hair and light stubble, wearing a navy denim jacket over a white hoodie, standing alone in a quiet apartment hallway at night holding his phone, staring at the dark screen with a hesitant, worried face",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean man in his early thirties with short wavy dark brown hair and light stubble, wearing a navy denim jacket over a white hoodie, sitting across a small cafe table from a female friend with long hair and a red scarf, he speaks gently and honestly while she nods with a warm understanding smile",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean man in his early thirties with short wavy dark brown hair and light stubble, wearing a navy denim jacket over a white hoodie, happily carrying a cardboard moving box up the stairs with a friend, a genuine bright smile, sunlight in the stairwell",
+    "ref": 0
+   },
+   {
+    "prompt": "two people's hands across a wooden cafe table, gently passing a small warm glowing light from one palm to the other, soft evening light"
+   }
+  ],
+  "animate": [
+   {
+    "image": 4,
+    "motion": "the small glowing light pulses softly and warmly between the two hands while dust motes drift in the evening light"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

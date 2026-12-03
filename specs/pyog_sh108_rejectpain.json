@@ -1,0 +1,93 @@
+{
+ "id": "pyog_sh108_rejectpain",
+ "status": "ready-ep033-shorts",
+ "hook": "거절이 아픈 건|약해서가 아니에요",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "거절 한마디에 왜 이렇게 마음이 아플까요. 내가 너무 약해서일까요?",
+    "caption": "거절 한마디에 왜 이렇게 마음이 아플까요. 내가 너무 약해서일까요?"
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "이천삼 년, 미국의 한 연구진이 사람들에게 컴퓨터로 공 주고받기 게임을 하게 했어요. 그리고 어느 순간부터, 한 사람에게만 공을 주지 않았죠.",
+    "caption": "2003년, 미국의 한 연구진이 사람들에게 컴퓨터로 공 주고받기 게임을 하게 했어요. 그리고 어느 순간부터, 한 사람에게만 공을 주지 않았죠."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그 순간 그 사람의 뇌에서는, 몸이 아플 때 반응하는 영역 가운데 한 곳이 함께 반응했어요. 뇌는 거절을, 몸의 통증과 비슷하게 느끼는 거예요.",
+    "caption": "그 순간 그 사람의 뇌에서는, 몸이 아플 때 반응하는 영역 가운데 한 곳이 함께 반응했어요. 뇌는 거절을, 몸의 통증과 비슷하게 느끼는 거예요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "무리에서 떨어지면 살아남기 어렵던 먼 옛날, 이 아픔은 우리를 지켜 주는 경보였어요. 다만 지금은, 그 경보가 너무 크게 울릴 뿐이에요.",
+    "caption": "무리에서 떨어지면 살아남기 어렵던 먼 옛날, 이 아픔은 우리를 지켜 주는 경보였어요. 다만 지금은, 그 경보가 너무 크게 울릴 뿐이에요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그러니 거절에 아팠던 날, 나를 탓하지 말아 주세요. 사람이라면 누구나 그렇게 느껴요. 그리고 그 경보는, 거절을 자꾸 만날수록 조금씩 작아져요.",
+    "caption": "그러니 거절에 아팠던 날, 나를 탓하지 말아 주세요. 사람이라면 누구나 그렇게 느껴요. 그리고 그 경보는, 거절을 자꾸 만날수록 조금씩 작아져요."
+   }
+  ],
+  "images": [
+   "a Korean woman in her late twenties with shoulder-length straight black hair and soft bangs, wearing a cream knit cardigan over a white t-shirt and small silver earrings, standing alone in a dim empty office hallway at night right after hearing a refusal, one hand pressed to her chest, eyes lowered, hurt and small",
+   {
+    "prompt": "a Korean woman in her late twenties with shoulder-length straight black hair and soft bangs, wearing a cream knit cardigan over a white t-shirt and small silver earrings, standing apart with empty hands on a dark softly lit stage while three other young people in casual clothes toss a glowing golden ball only among themselves, she watches from the edge, left out",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with shoulder-length straight black hair and soft bangs, wearing a cream knit cardigan over a white t-shirt and small silver earrings, in side profile with closed eyes, a soft warm golden light glowing inside her head and a matching faint aching glow in her chest, as if the heart and mind feel the same pain",
+    "ref": 0
+   },
+   {
+    "prompt": "an ancient prehistoric tribe in animal-skin clothes gathered close around a big campfire at night under the stars, while one lone figure stands far outside the circle of firelight in the dark"
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with shoulder-length straight black hair and soft bangs, wearing a cream knit cardigan over a white t-shirt and small silver earrings, sitting by a window at sunrise wrapped in a soft blanket, gently hugging herself with a calm small smile, warm golden light on her face",
+    "ref": 0
+   }
+  ],
+  "animate": [
+   {
+    "image": 3,
+    "motion": "the campfire flames flicker and sparks rise into the starry night while the lone figure stands still in the dark"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

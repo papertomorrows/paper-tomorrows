@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh111_moralbeauty",
- "status": "ready-ep034-shorts",
+ "status": "ready-ep034-shorts2",
  "hook": "사람들이 가장 많이|경외감을 느낀 곳",
  "hook_size": 92,
  "hook_hi": 1,
@@ -18,8 +18,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "거대한 산, 끝없는 바다, 붉게 지는 노을. 사람들은 언제 가장 많이, 와, 하고 멈춰 설까요?",
-    "caption": "거대한 산, 끝없는 바다, 붉게 지는 노을. 사람들은 언제 가장 많이, 와, 하고 멈춰 설까요?"
+    "text": "거대한 산, 끝없는 바다, 노을 지는 하늘. 사람들은 언제 가장 많이, 와, 하고 멈춰 설까요?",
+    "caption": "거대한 산, 끝없는 바다, 노을 지는 하늘. 사람들은 언제 가장 많이, 와, 하고 멈춰 설까요?"
    },
    {
     "name": "l01",

@@ -377,6 +377,11 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
     # "@name" is drawn from that sheet so the person looks the same everywhere
     refs, ref_new = {}, [0]
     for cname, cprompt in spec.get("chars", {}).items():
+        if cname in spec.get("_char_images", {}):  # an existing picture (e.g. from this episode's short) is the sheet
+            f = cache / "stock" / f"refimg_{cname}_{spec['id']}.jpg"
+            f.write_bytes(base64.b64decode(spec["_char_images"][cname]))
+            refs[cname] = f
+            continue
         full = f"{cprompt}, character reference sheet, full figure, plain soft background, {spec.get('ai_style', 'painterly, cinematic')}"
         f = cache / "stock" / f"ref_{key(full)}.jpg"
         if f.exists() and bad_image(f):
@@ -840,6 +845,8 @@ def main(spec: str):
                                 base64.b64encode(pathlib.Path(p).read_bytes()).decode())
                                for p in paths if pathlib.Path(p).exists()]
                          for sec, paths in s.get("short_media", {}).items()}
+    s["_char_images"] = {n: base64.b64encode(pathlib.Path(v["image"]).read_bytes()).decode()
+                         for n, v in s.get("chars", {}).items() if isinstance(v, dict) and v.get("image")}
     music = pathlib.Path(s["music"]).read_bytes()
     r = produce.remote(s, md, music)
     out = pathlib.Path("outputs/longform") / s["id"]

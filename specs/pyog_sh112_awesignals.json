@@ -1,0 +1,94 @@
+{
+ "id": "pyog_sh112_awesignals",
+ "status": "ready-ep034-shorts",
+ "hook": "소름, 눈물,|그리고 와",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "어떤 노래를 듣다가, 팔에 소름이 돋은 적 있나요? 아니면 나도 모르게 눈물이 핑 돈 적은요?",
+    "caption": "어떤 노래를 듣다가, 팔에 소름이 돋은 적 있나요? 아니면 나도 모르게 눈물이 핑 돈 적은요?"
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "심리학자 대커 켈트너는, 이게 경외감이 몸으로 보내는 신호라고 말해요. 소름, 눈물, 그리고 나도 모르게 나오는 와, 하는 소리.",
+    "caption": "심리학자 대커 켈트너는, 이게 경외감이 몸으로 보내는 신호라고 말해요. 소름, 눈물, 그리고 나도 모르게 나오는 와, 하는 소리."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "경외감은 생각보다 먼저, 몸으로 찾아와요. 그래서 머리로는 그냥 지나쳐 버리기 쉬워요.",
+    "caption": "경외감은 생각보다 먼저, 몸으로 찾아와요. 그래서 머리로는 그냥 지나쳐 버리기 쉬워요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "다음에 이 신호가 오면, 잠깐 멈춰서 호기심을 갖고 들여다보세요. 지금 나는 무엇 앞에 서 있지, 하고요.",
+    "caption": "다음에 이 신호가 오면, 잠깐 멈춰서 호기심을 갖고 들여다보세요. 지금 나는 무엇 앞에 서 있지, 하고요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그 신호가 자주 찾아오는 곳이, 지친 나를 다시 채워 주는 곳이에요.",
+    "caption": "그 신호가 자주 찾아오는 곳이, 지친 나를 다시 채워 주는 곳이에요."
+   }
+  ],
+  "images": [
+   "a Korean man in his early thirties with short neat black hair and round thin-framed glasses, wearing a charcoal wool coat over a gray turtleneck, sitting by the window of a night bus wearing earphones, eyes glistening with tears as he listens to a song, city lights blurred outside",
+   {
+    "prompt": "a Korean man in his early thirties with short neat black hair and round thin-framed glasses, wearing a charcoal wool coat over a gray turtleneck, standing at a cliff-top viewpoint covering his mouth with one hand in wonder as golden light breaks through clouds over a vast valley",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean man in his early thirties with short neat black hair and round thin-framed glasses, wearing a charcoal wool coat over a gray turtleneck, walking fast on a busy street with his head down at his phone, not noticing a breathtaking orange sunset glowing between the buildings behind him",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean man in his early thirties with short neat black hair and round thin-framed glasses, wearing a charcoal wool coat over a gray turtleneck, stopped still on a bridge at sunset with one hand on his chest, looking at the sky with a gentle curious expression",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean man in his early thirties with short neat black hair and round thin-framed glasses, wearing a charcoal wool coat over a gray turtleneck, at a small desk at night writing one line in a little notebook under a warm lamp, a soft smile",
+    "ref": 0
+   }
+  ],
+  "animate": [
+   {
+    "image": 3,
+    "motion": "the sunset clouds drift slowly and the golden light shimmers on the river while his coat moves gently in the breeze"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

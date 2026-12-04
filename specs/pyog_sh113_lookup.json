@@ -1,0 +1,91 @@
+{
+ "id": "pyog_sh113_lookup",
+ "status": "ready-ep034-shorts",
+ "hook": "걱정이 내 전부는|아니라는 걸",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "걱정이 많은 날엔, 같은 길을 걸어도 아무것도 눈에 들어오지 않아요. 마음이 한 가지 걱정에 좁게 붙들려 있으니까요.",
+    "caption": "걱정이 많은 날엔, 같은 길을 걸어도 아무것도 눈에 들어오지 않아요. 마음이 한 가지 걱정에 좁게 붙들려 있으니까요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그럴 때 딱 일 분만, 고개를 들어 하늘을 올려다보세요.",
+    "caption": "그럴 때 딱 1분만, 고개를 들어 하늘을 올려다보세요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "미국의 한 연구에서, 거대한 나무를 일 분 동안 올려다본 학생들은, 그러지 않은 학생들보다 다른 사람을 더 많이 도왔어요. 내 걱정에서 잠시 벗어나니, 옆 사람이 눈에 들어온 거예요.",
+    "caption": "미국의 한 연구에서, 거대한 나무를 1분 동안 올려다본 학생들은, 그러지 않은 학생들보다 다른 사람을 더 많이 도왔어요. 내 걱정에서 잠시 벗어나니, 옆 사람이 눈에 들어온 거예요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "걱정이 다 사라지는 건 아니에요. 하지만 그 걱정이 내 전부는 아니라는 게 느껴져요.",
+    "caption": "걱정이 다 사라지는 건 아니에요. 하지만 그 걱정이 내 전부는 아니라는 게 느껴져요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "희망은 어느 날 갑자기 찾아오는 게 아니에요. 이렇게 고개를 드는 작은 순간들 속에서, 조금씩 자라나요.",
+    "caption": "희망은 어느 날 갑자기 찾아오는 게 아니에요. 이렇게 고개를 드는 작은 순간들 속에서, 조금씩 자라나요."
+   }
+  ],
+  "images": [
+   "a Korean man in his early forties with short black hair graying at the temples, wearing a navy blazer over a light blue shirt and carrying a brown leather bag, walking with his head down on a gray rainy city street, heavy and worried, lost in thought",
+   {
+    "prompt": "a Korean man in his early forties with short black hair graying at the temples, wearing a navy blazer over a light blue shirt and carrying a brown leather bag, stopped on the sidewalk looking up at a wide bright blue sky with drifting white clouds between tall buildings, his face softening",
+    "ref": 0
+   },
+   "university students standing in a grove of giant eucalyptus trees, looking straight up in awe, one student bending to pick up pens a stranger dropped",
+   {
+    "prompt": "a Korean man in his early forties with short black hair graying at the temples, wearing a navy blazer over a light blue shirt and carrying a brown leather bag, standing in soft morning light with eyes closed and a small relieved smile, shoulders relaxed",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean man in his early forties with short black hair graying at the temples, wearing a navy blazer over a light blue shirt and carrying a brown leather bag, crouching on a sidewalk smiling at a small green sprout growing through a crack in the pavement toward warm sunlight",
+    "ref": 0
+   }
+  ],
+  "animate": [
+   {
+    "image": 1,
+    "motion": "white clouds drift slowly across the bright sky and soft light spreads over his face as he keeps looking up"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

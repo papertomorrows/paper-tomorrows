@@ -1,0 +1,91 @@
+{
+ "id": "pyog_sh111_moralbeauty",
+ "status": "ready-ep034-shorts",
+ "hook": "사람들이 가장 많이|경외감을 느낀 곳",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "거대한 산, 끝없는 바다, 붉게 지는 노을. 사람들은 언제 가장 많이, 와, 하고 멈춰 설까요?",
+    "caption": "거대한 산, 끝없는 바다, 붉게 지는 노을. 사람들은 언제 가장 많이, 와, 하고 멈춰 설까요?"
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "미국의 심리학자 대커 켈트너의 연구팀이, 스물여섯 개 나라 사람들에게 경외감을 느꼈던 순간을 물었어요.",
+    "caption": "미국의 심리학자 대커 켈트너의 연구팀이, 26개 나라 사람들에게 경외감을 느꼈던 순간을 물었어요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "결과는 연구팀도 예상하지 못한 것이었어요. 가장 많이 나온 건 자연이 아니라, 다른 사람의 아름다운 마음이었어요.",
+    "caption": "결과는 연구팀도 예상하지 못한 것이었어요. 가장 많이 나온 건 자연이 아니라, 다른 사람의 아름다운 마음이었어요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "누군가의 친절, 용기, 그리고 어려움을 이겨 내는 힘. 우리는 사람 앞에서 가장 자주 마음이 열려요.",
+    "caption": "누군가의 친절, 용기, 그리고 어려움을 이겨 내는 힘. 우리는 사람 앞에서 가장 자주 마음이 열려요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "오늘 누군가의 그런 모습을 봤다면, 그냥 지나치지 말고 말해 주세요. 아까 그 모습, 정말 멋졌어요, 하고요.",
+    "caption": "오늘 누군가의 그런 모습을 봤다면, 그냥 지나치지 말고 말해 주세요. 아까 그 모습, 정말 멋졌어요, 하고요."
+   }
+  ],
+  "images": [
+   "a Korean woman in her late twenties with a low ponytail of black hair, wearing a mustard yellow knit sweater over a white shirt and small gold hoop earrings, standing at a high mountain viewpoint at sunset with a vast sea of clouds below, lips parted in wonder",
+   "many people from different countries and cultures in small glowing windows of a night city, each one telling a story with open hands, warm and diverse",
+   {
+    "prompt": "a Korean woman in her late twenties with a low ponytail of black hair, wearing a mustard yellow knit sweater over a white shirt and small gold hoop earrings, on a rainy city sidewalk watching with moved shining eyes as a young man helps an elderly woman pick up spilled oranges from the ground",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with a low ponytail of black hair, wearing a mustard yellow knit sweater over a white shirt and small gold hoop earrings, at a bus stop at dusk with one hand on her chest, quietly moved while watching a teenage girl kneel to comfort a crying little boy",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with a low ponytail of black hair, wearing a mustard yellow knit sweater over a white shirt and small gold hoop earrings, in a warm office smiling and telling a surprised coworker something kind, the coworker touched and smiling back",
+    "ref": 0
+   }
+  ],
+  "animate": [
+   {
+    "image": 3,
+    "motion": "street lights flicker on softly as the dusk deepens, the woman breathes slowly, gentle rain sparkles"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

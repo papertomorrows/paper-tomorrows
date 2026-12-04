@@ -78,10 +78,16 @@ def animate(img: bytes, motion: str) -> bytes:
 
 
 @app.function(image=image, timeout=600, secrets=[KEYS])
-def fallback_image(prompt: str, seed: int) -> bytes:
+def fallback_image(prompt: str, seed: int, ref: bytes | None = None) -> bytes:
     import fal_client
     import requests
 
+    if ref:  # same character in every scene: FLUX.2 [pro] edit with the character sheet as reference
+        url = "data:image/jpeg;base64," + base64.b64encode(ref).decode()
+        res = fal_client.subscribe("fal-ai/flux-2-pro/edit", arguments={
+            "prompt": prompt, "seed": seed, "output_format": "jpeg", "image_urls": [url],
+            "image_size": {"width": W, "height": H}})
+        return requests.get(res["images"][0]["url"], timeout=120).content
     res = fal_client.subscribe("fal-ai/flux-2-pro", arguments={
         "prompt": prompt, "seed": seed, "output_format": "jpeg", "image_size": {"width": W, "height": H}})
     return requests.get(res["images"][0]["url"], timeout=120).content
@@ -122,6 +128,7 @@ def parse_script(md: str):
                          "ai": [x.strip() for x in fields.get("ai", "").split(";") if x.strip()],
                          "paint": [x.strip() for x in fields.get("paint", "").split(";") if x.strip()],
                          "stock": fields.get("stock", "yes").lower() != "no",
+                         "clip": float(fields["clip"]) if fields.get("clip") else None,
                          "sentences": sents})
     return sections
 
@@ -366,6 +373,61 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
         return False
 
     board = []  # storyboard: which pictures play under which words (checked before the final render)
+    # ---- character sheets: one reference image per recurring person; every scene that names
+    # "@name" is drawn from that sheet so the person looks the same everywhere
+    refs, ref_new = {}, [0]
+    for cname, cprompt in spec.get("chars", {}).items():
+        full = f"{cprompt}, character reference sheet, full figure, plain soft background, {spec.get('ai_style', 'painterly, cinematic')}"
+        f = cache / "stock" / f"ref_{key(full)}.jpg"
+        if f.exists() and bad_image(f):
+            f.unlink()
+        if not f.exists():
+            try:
+                f.write_bytes(fallback_image.remote(full, 4242))
+                ref_new[0] += 1
+                CACHE.commit()
+            except Exception as exc:
+                if "balance" in str(exc).lower() or "locked" in str(exc).lower():
+                    raise RuntimeError("FAL_BALANCE_EXHAUSTED: top up fal.ai and re-run")
+                raise
+        refs[cname] = f
+    print(f"STEP chars: {len(refs)} sheets ({ref_new[0]} new)")
+    def make_own(prompt, full, k):
+        f = cache / "stock" / f"own_{key(full)}.jpg"
+        if f.exists() and bad_image(f):
+            print(f"OWN IMAGE CORRUPT, regenerating '{prompt[:60]}'")
+            f.unlink()
+        if not f.exists():
+            img = None
+            for attempt, seed in enumerate((500 + k, 900 + k)):
+                try:
+                    img = draw(full if attempt == 0 else f"{prompt}, cinematic painting, no text", seed)
+                    break
+                except Exception as exc:
+                    print(f"OWN IMAGE FAILED (try {attempt + 1}) '{prompt[:80]}': {str(exc)[:1500]}")
+                    if "balance" in str(exc).lower() or "locked" in str(exc).lower():
+                        raise RuntimeError("FAL_BALANCE_EXHAUSTED: top up fal.ai and re-run")
+            if img is None:
+                return None
+            f.write_bytes(img)
+            if bad_image(f):
+                print(f"OWN IMAGE UNREADABLE, skipped '{prompt[:60]}'")
+                f.unlink()
+                return None
+            own_new.append(prompt)
+            CACHE.commit()
+        return f
+    char_scenes = []
+
+
+    def draw(prompt, seed):
+        """Generate a scene; '@name' in the prompt = draw that character from its sheet."""
+        m = re.search(r"@(\w+)", prompt)
+        if m and m.group(1) in refs:
+            clean = (prompt.replace("@" + m.group(1), "").strip(" ,") +
+                     ", keep exactly the same faces, ages, hair and clothes as the people in the reference image")
+            return fallback_image.remote(clean, seed, refs[m.group(1)].read_bytes())
+        return fallback_image.remote(prompt, seed)
     for sec in sections:
         reuse = [("vshort", pathlib.Path("/cache") / c) for c in spec.get("short_clips", {}).get(sec["name"], [])
                  if (pathlib.Path("/cache") / c).exists()]
@@ -377,7 +439,7 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
                 reuse.append(("vshort", sf))
             elif not bad_image(sf):
                 reuse.append(("vimage", sf))
-        sec_clip = clip_s if sec.get("stock", True) else float(spec.get("paint_clip_seconds", 6))
+        sec_clip = sec.get("clip") or (clip_s if sec.get("stock", True) else float(spec.get("paint_clip_seconds", 6)))
         need = max(1, math.ceil((sec["end"] - sec["start"]) / sec_clip) - len(sec["ai"]) - len(reuse))
         reused_total[0] += len(reuse)
         lists = []
@@ -463,15 +525,30 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
                     picked_all.add(cid)
                     print(f"PICK {sec['name']} {cid} [{kw}] {TAGMAP.get(cid, '')[:80]}")
             depth += 1
+        if spec.get("preview") and spec.get("preview_chars"):
+            for k, item in enumerate(sec["ai"]):
+                prompt = item.partition(">>")[0].strip()
+                if "@" in prompt:
+                    full = f"{prompt}, {spec.get('ai_style', 'cinematic, dreamy, soft volumetric light, deep blue and warm gold, no text, no watermark')}"
+                    cf_ = make_own(prompt, full, k)
+                    if cf_ is not None:
+                        char_scenes.append((sec["name"], cf_))
         if spec.get("preview"):  # preview pass: stock picks only, no paid images
             sec["pv"] = [("short", f) for _, f in reuse] + [(cid, f) for cid, f in zip(picked_ids, picked)]
             n_paint = max(0, need - len(picked))
+            if spec.get("paint_unique"):  # same rule as the real pass: one image per written prompt
+                n_paint = min(n_paint, len(sec.get("paint") or [])) if (sec.get("paint") or not (picked or sec["ai"] or reuse)) else 0
+                if not sec.get("paint") and not (picked or sec["ai"] or reuse):
+                    n_paint = 1
+            sec["n_new"] = len(sec["ai"]) + n_paint
             plan = ([f"SHORT:{f.name}" for _, f in reuse] + [f"AI:{x[:70]}" for x in sec["ai"]]
                     + [f"STOCK:{cid} {TAGMAP.get(cid, '')[:50]}" for cid in picked_ids]
                     + [f"PAINT:{(sec.get('paint') or sec['visuals'] or ['?'])[k % max(1, len(sec.get('paint') or sec['visuals'] or ['?']))][:70]}"
                        for k in range(n_paint)])
             span = sec["end"] - sec["start"]
-            board.append(f"[{sec['start']:7.1f}-{sec['end']:7.1f}s] {sec['name']}  ({len(plan)} shots, ~{span / max(1, len(plan)):.1f}s each)\n"
+            mh = float(spec.get("max_hold", 0))
+            shots = max(len(plan), math.ceil(span / mh)) if mh else len(plan)
+            board.append(f"[{sec['start']:7.1f}-{sec['end']:7.1f}s] {sec['name']}  ({len(plan)} pictures -> {shots} shots, ~{span / max(1, shots):.1f}s each)\n"
                          + "".join(f"    - {x}\n" for x in plan)
                          + "    TEXT: " + " ".join(x["text"] for x in sec["sentences"]) + "\n")
             continue
@@ -479,29 +556,9 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
         for k, item in enumerate(sec["ai"]):  # the channel's own images (always paid, a few per video)
             prompt, _, motion = (x.strip() for x in item.partition(">>"))
             full = f"{prompt}, {spec.get('ai_style', 'cinematic, dreamy, soft volumetric light, deep blue and warm gold, no text, no watermark')}"
-            f = cache / "stock" / f"own_{key(full)}.jpg"
-            if f.exists() and bad_image(f):
-                print(f"OWN IMAGE CORRUPT, regenerating '{prompt[:60]}'")
-                f.unlink()
-            if not f.exists():
-                img = None
-                for attempt, seed in enumerate((500 + k, 900 + k)):
-                    try:
-                        img = fallback_image.remote(full if attempt == 0 else f"{prompt}, cinematic painting, no text", seed)
-                        break
-                    except Exception as exc:
-                        print(f"OWN IMAGE FAILED (try {attempt + 1}) '{prompt[:80]}': {str(exc)[:1500]}")
-                        if "balance" in str(exc).lower() or "locked" in str(exc).lower():
-                            raise RuntimeError("FAL_BALANCE_EXHAUSTED: top up fal.ai and re-run")
-                if img is None:
-                    continue
-                f.write_bytes(img)
-                if bad_image(f):
-                    print(f"OWN IMAGE UNREADABLE, skipped '{prompt[:60]}'")
-                    f.unlink()
-                    continue
-                own_new.append(prompt)
-                CACHE.commit()
+            f = make_own(prompt, full, k)
+            if f is None:
+                continue
             if motion:
                 mv = cache / "stock" / f"anim_{key(full + motion)}.mp4"
                 if not mv.exists():
@@ -552,7 +609,7 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
                             clip_files.append(pool[k % len(pool)])
                             continue
                 try:
-                    f.write_bytes(fallback_image.remote(prompt, 100 + k))
+                    f.write_bytes(draw(prompt, 100 + k))
                 except Exception as exc:
                     print(f"FALLBACK IMAGE FAILED '{prompt[:80]}': {str(exc)[:1500]}")
                     if "balance" in str(exc).lower() or "locked" in str(exc).lower():
@@ -602,7 +659,10 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
         CACHE.commit()
         nmp3 = work / "narration.mp3"
         run(["ffmpeg", "-y", "-i", str(nar), "-af", "loudnorm=I=-16:TP=-1.5", "-b:a", "96k", str(nmp3)])
+        board.append(f"NEW IMAGES planned: {sum(s.get('n_new', 0) for s in sections)} scenes + {ref_new[0]} new character sheets")
         return {"preview": sheet.read_bytes() if sheet.exists() else b"", "picks": "\n".join(lines), "board": "\n".join(board),
+                "refs": {n: f.read_bytes() for n, f in refs.items()},
+                "char_scenes": [(f"{n}_{i:02d}", f.read_bytes()) for i, (n, f) in enumerate(char_scenes)],
                 "narration": nmp3.read_bytes(), "pace": "\n".join(voice_lines),
                 "srt": "\n".join(f"{st:.2f}\t{en:.2f}\t{tx}" for st, en, tx in events)}
     for sec in sections:  # spread extra painted scenes between the moving shots
@@ -650,9 +710,14 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
     for si, sec in enumerate(sections):
         a = 0.0 if si == 0 else sections[si - 1]["end"]
         b = total if si == len(sections) - 1 else sec["end"]
-        clips = sec["clips"] or clip_files[:1]
+        clips = [(c[0], c[1], 0) for c in (sec["clips"] or clip_files[:1])]
+        mh = float(spec.get("max_hold", 0))
+        if mh and (b - a) / len(clips) > mh:
+            # never hold one picture too long: show the same on-topic pictures again, re-framed
+            n0, n_need = len(clips), math.ceil((b - a) / mh)
+            clips = [(clips[j % n0][0], clips[j % n0][1], j // n0) for j in range(n_need)]
         d_each = (b - a) / len(clips)
-        for kind, f in clips:
+        for kind, f, var in clips:
             D = round(d_each, 3)
             out = work / f"c{i:03d}.mp4"
             i += 1
@@ -682,12 +747,22 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
                      f"eq=contrast=1.03:saturation=1.05,{fade},format=yuv420p",
                      "-frames:v", str(fr), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(out)])
             elif kind == "video":
-                run(["ffmpeg", "-y", "-ss", "1", "-i", str(f), "-an", "-vf",
-                     f"setpts=1.15*PTS,tpad=stop_mode=clone:stop_duration=10,{base}", "-frames:v", str(fr),
+                ss = 1.0
+                if var:  # a later part of the clip, slightly closer
+                    try:
+                        ss = (1.0 + 6.0 * var) % max(1.0, dur(f) - D / 1.15 - 0.5)
+                    except Exception:
+                        ss = 1.0
+                vz = f"scale=iw*1.18:-2,crop=iw/1.18:ih/1.18," if var else ""
+                run(["ffmpeg", "-y", "-ss", f"{ss:.2f}", "-i", str(f), "-an", "-vf",
+                     f"setpts=1.15*PTS,tpad=stop_mode=clone:stop_duration=10,{vz}{base}", "-frames:v", str(fr),
                      "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(out)])
             else:
+                # a re-framed copy looks at a different part of the picture (left, right, centre)
+                rc = ["", "crop=iw*0.74:ih*0.74:0:ih*0.13,", "crop=iw*0.74:ih*0.74:iw*0.26:ih*0.13,",
+                      "crop=iw*0.7:ih*0.7:iw*0.15:ih*0.15,"][var % 4]
                 run(["ffmpeg", "-y", "-loop", "1", "-i", str(f), "-vf",
-                     f"scale=3840:2160,zoompan={kb(i, fr, float(spec.get('ken_burns', 0.08)))}:d={fr}:s={W}x{H}:fps={FPS},"
+                     f"{rc}scale=3840:2160,zoompan={kb(i, fr, float(spec.get('ken_burns', 0.08)))}:d={fr}:s={W}x{H}:fps={FPS},"
                      f"{fade},format=yuv420p",
                      "-frames:v", str(fr), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(out)])
             segs.append(out)
@@ -774,6 +849,10 @@ def main(spec: str):
         (out / "picks.txt").write_text(r["picks"])
         for k_, fn in (("narration", "narration.mp3"), ):
             if r.get(k_): (out / fn).write_bytes(r[k_])
+        for n_, b_ in (r.get("refs") or {}).items():
+            (out / f"char_{n_}.jpg").write_bytes(b_)
+        for n_, b_ in (r.get("char_scenes") or []):
+            (out / f"scene_{n_}.jpg").write_bytes(b_)
         for k_, fn in (("pace", "pace.txt"), ("srt", "timing.txt"), ("board", "storyboard.txt")):
             if r.get(k_): (out / fn).write_text(r[k_])
         print(f"SHORT OK id={s['id']} preview picks={r['picks'].count(chr(10)) + 1}")

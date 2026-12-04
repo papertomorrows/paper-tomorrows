@@ -829,6 +829,8 @@ def main(spec: str):
         a = spec_data["assets"]
         calls = {}
         for v in a.get("voices", []):
+            if v.get("skip"):  # keep the voice file already in outputs (assets mode has no cache)
+                continue
             if v["provider"] == "minimax":
                 calls[f"voice_{v['name']}.mp3"] = minimax_tts.spawn(v.get("text", a.get("text", "")), v["voice_id"],
                                                                      v.get("speed", 1.0), v.get("lang", "Korean"),

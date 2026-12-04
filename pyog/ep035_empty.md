@@ -47,7 +47,7 @@
 
 우리는 빈 시간을, 무언가로 서둘러 메워야 하는 구멍처럼 느끼며 살아요.
 
-<!-- section: mann | visuals: telephone book, old telephone directory | title: 지루함이 열어 준 문 | ai: @jo the young woman in the dark green wool coat with long wavy light brown hair, seen from the side, face not clearly visible, sitting calmly in the train while outside the window a faint glowing world of light slowly takes shape, painterly, cinematic -->
+<!-- section: mann | visuals: telephone book, old telephone directory | title: 지루함이 열어 준 문 | ai: @jo the young woman in the dark green wool coat with long wavy light brown hair, seen from the side, face not clearly visible, sitting calmly in the train, a faint glowing landscape of light slowly taking shape in the sky outside, no faces or people reflected in the window glass, painterly, cinematic -->
 하지만 롤링에게 그 4시간은, 메워야 할 구멍이 아니었어요. 오히려 한 세계가 태어난 시간이었죠. 그렇다면 빈 시간은, 정말 그냥 버려지는 시간일까요.
 
 영국의 심리학자 샌디 만은, 흔히 나쁜 감정으로만 여겨지는 지루함을 연구했어요. 그리고 이런 실험을 했어요.
@@ -88,7 +88,7 @@
 
 우리가 아무것도 하지 않는다고 느끼는 그 순간, 우리 안에서는 조용하지만 아주 중요한 일이 일어나고 있는 거예요. 기차 안의 롤링에게 그랬던 것처럼요.
 
-<!-- section: pen | stock: no | title: 펜이 없던 4시간 | ai: @jo the young woman in the dark green wool coat with long wavy light brown hair, seen from the side, face not clearly visible, in the crowded train with her eyes closed and a gentle smile, following her thoughts, no pen in her hands, painterly, cinematic -->
+<!-- section: pen | stock: no | title: 펜이 없던 4시간 | ai: @jo the young woman in the dark green wool coat with long wavy light brown hair, seen from the side, face not clearly visible, in the crowded train with her eyes closed and a gentle smile, hands resting empty on her lap, soft warm light, no sparkles, no symbols, no reflections of faces in the window, painterly, cinematic -->
 다시 그 기차 안으로 돌아가 볼게요.
 
 롤링은 펜이 없었던 게 가장 좋은 일이었다고 말해요. 어쩌면 펜이 있었다면, 떠오르는 생각을 따라가기보다 받아 적는 데 마음을 쏟았을지도 모르죠.
@@ -108,7 +108,7 @@
 
 이건 무언가를 더 잘 해내기 위한 숙제가 아니에요. 아무것도 해내지 않아도 괜찮은 시간을, 나에게 허락하는 거예요.
 
-<!-- section: way_b | visuals: bus stop waiting, people waiting bus | ai: @kw the Korean woman with the short black bob haircut in the beige trench coat, at a bus stop noticing her own hand reaching for her phone and pausing with a small knowing smile, painterly, cinematic -->
+<!-- section: way_b | visuals: bus stop waiting, people waiting bus | ai: @kw the Korean woman with the short black bob haircut in the beige trench coat, at a bus stop lowering the phone in her hand and looking up from it at the street with a small knowing smile, the phone screen dark, painterly, cinematic -->
 첫 번째는, 습관처럼 휴대폰으로 가는 손을 알아차리는 거예요.
 
 버스를 기다릴 때, 엘리베이터 앞에 섰을 때, 우리 손은 생각보다 먼저 휴대폰을 꺼내요. 그 순간을 한 번만 알아차려 보세요. 아, 내 손이 또 빈틈을 채우려 하는구나, 하고요.
@@ -144,7 +144,7 @@
 
 그리고 그렇게 맑아진 마음은, 평소라면 그냥 지나쳤을 것들을 알아봐요. 우연처럼 찾아온 생각 하나가, 때로는 삶의 방향을 바꾸기도 하고요. 붐비는 기차 안, 펜 하나 없던 그 4시간처럼요.
 
-<!-- section: end_c | stock: no | ai: @jo the young woman in the dark green wool coat with long wavy light brown hair, seen from the side, face not clearly visible, looking out of the train window at dusk with a soft smile, a quiet new story glowing faintly in the reflection, painterly, cinematic -->
+<!-- section: end_c | stock: no | ai: @jo the young woman in the dark green wool coat with long wavy light brown hair, seen from the side, face not clearly visible, looking out of the train window at a calm dusk sky with a soft smile, plain clear window glass with no reflections of faces, painterly, cinematic -->
 삶은 빈틈없이 채워야 하는 숙제가 아니라, 천천히 즐겨도 되는 하나의 놀이예요.
 
 오늘, 잠깐 비어 있는 시간이 찾아오면, 서둘러 채우지 말고 그냥 그 안에 머물러 보세요. 어쩌면 그 빈자리로, 당신만의 이야기가 조용히 걸어 들어올지도 몰라요.

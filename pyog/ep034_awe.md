@@ -8,7 +8,7 @@
 
 형은 훗날 이렇게 말해요. 내 삶에서 가장 깊이 마음이 열렸던 순간들은, 거의 다 동생과 함께였다고요. 동생은 내게, 세상의 경이로움으로 가는 길잡이였다고요.
 
-<!-- section: hook_c | visuals: rain window, empty bench | ai: @men the older man in the dark green fleece jacket, alone, sitting on the edge of a bed in a dim room, head bowed, grieving quietly, painterly, cinematic | paint: @men the older man in the dark green fleece jacket, alone, standing at a rainy window at night, lost in thought, anxious, painterly, cinematic -->
+<!-- section: hook_c | visuals: rain window, rainy night | ai: @men the older man in the dark green fleece jacket, alone, sitting on the edge of a bed in a dim room, head bowed, grieving quietly, painterly, cinematic | paint: @men the older man in the dark green fleece jacket, alone, standing at a rainy window at night, lost in thought, anxious, painterly, cinematic -->
 그리고 2019년, 동생이 대장암으로 세상을 떠나요.
 
 그 뒤로 형은 길을 잃었어요. 불안과 슬픔이 한꺼번에 몰려왔고, 이제 삶을 어떻게 이해해야 할지 알 수 없었어요.
@@ -47,7 +47,7 @@
 
 그는 당연히 그리움의 눈물이라고 생각했어요. 동생이 이제 없다는 걸 확인할 때마다 흐르는 눈물이요.
 
-<!-- section: tear_b | stock: no | ai: @men the older man in the dark green fleece jacket standing on a mountain trail, and beside him the younger brother appears as a faint warm translucent glowing figure, the older man smiling softly through tears, painterly, cinematic | paint: @men the older man in the dark green fleece jacket, alone, sitting still on a rock with tears, puzzled, looking at his own open hands, painterly, cinematic -->
+<!-- section: tear_b | stock: no | ai: @men only two men on a quiet mountain trail at sunset: the older man in the dark green fleece jacket standing with tears and a soft smile, and right beside him his younger brother in the blue flannel shirt shown as one faint warm translucent glowing figure, no other people, painterly, cinematic | paint: @men the older man in the dark green fleece jacket, alone, sitting still on a rock with tears, puzzled, looking at his own open hands, painterly, cinematic -->
 그런데 이상했어요. 눈물이 흐르는 그 순간, 그가 느낀 건 텅 빈 마음이 아니었어요. 오히려 반대였어요. 동생이 바로 옆에 와 있는 것 같았어요. 둘이 다시 하나로 이어지는 것처럼요.
 
 그는 이 눈물을 이해할 수 없었어요.
@@ -62,7 +62,7 @@
 
 연구팀은 26개 나라 사람들에게, 경외감을 느꼈던 순간을 이야기해 달라고 했어요. 그렇게 모은 이야기들을 하나하나 나눠 보니, 경외감이 찾아오는 곳은 크게 여덟 가지였어요. 연구팀은 이걸 삶의 여덟 가지 경이라고 불렀어요.
 
-<!-- section: won_b | visuals: helping hand, crowd festival, mountain landscape, cathedral interior, orchestra, meditation, galaxy, newborn baby | clip: 2.6 -->
+<!-- section: won_b | stock: no | ai: a painterly collage of eight small glowing vignettes arranged in a row: a kind helping hand, a crowd dancing together as one, a vast mountain, a soaring cathedral interior, an orchestra playing, a person meditating, a starry night sky, a newborn baby tiny hand, no text, painterly, cinematic -->
 다른 사람의 아름다운 마음. 여럿이 함께 하나로 움직이는 순간. 자연. 그림이나 건축 같은 눈에 보이는 아름다움. 음악. 영적인 경험. 세상을 새롭게 보게 하는 큰 생각. 그리고 생명이 태어나고 떠나는 순간이에요.
 
 <!-- section: won_c | visuals: helping hand kindness, volunteer | ai: a stranger kindly helping a fallen elderly man stand up on a city sidewalk, passers-by watching, moved, painterly, cinematic; @men the older man in the dark green fleece jacket holding the hand of his younger brother who lies in a bed by a window, the younger brother smiling with quiet courage, warm evening light, painterly, cinematic | paint: a tired night-shift worker quietly finishing work at dawn, dignified and steady, painterly, cinematic -->
@@ -110,7 +110,7 @@
 <!-- section: walk_d | visuals: clouds sky, clouds timelapse | paint: a person lying on grass watching slow clouds drift across a vast sky, relaxed and unhurried, painterly, cinematic -->
 경외감은 시간에 대한 느낌도 바꿔요. 스탠퍼드 대학교의 한 연구에서, 경외감을 느낀 사람들은 시간이 더 넉넉하다고 느꼈고, 덜 조급해졌어요. 큰 것 앞에 서면, 다음 일로 쫓기던 마음이 멈추고, 지금 이 순간 안으로 온전히 들어오기 때문이에요.
 
-<!-- section: night | stock: no | title: 롤프가 떠나던 밤 | ai: @men the older man in the dark green fleece jacket sitting beside his younger brother lying in bed at dusk, holding his hand, golden evening light through the window, peaceful, painterly, cinematic; @men the older man in the dark green fleece jacket, alone, with eyes closed, surrounded by a vast soft warm golden light, the edges of the room dissolving, serene, painterly, cinematic -->
+<!-- section: night | stock: no | title: 롤프가 떠나던 밤 | ai: close-up of two men hands gently clasped together on a white blanket, golden evening light through a window, peaceful, painterly, cinematic; @men the older man in the dark green fleece jacket, alone, with eyes closed, surrounded by a vast soft warm golden light, the edges of the room dissolving, serene, painterly, cinematic -->
 이렇게 경외감을 다시 찾아가던 켈트너는, 결국 모든 것이 시작된 그날로 돌아가요. 동생이 떠나던 날 저녁이에요.
 
 켈트너는 그 저녁을, 이 세상을 넘어선 것 같은 시간이었다고 기억해요. 그는 그때의 자신을 이렇게 썼어요. 나는 작아졌고, 고요했고, 겸손했고, 순수했다. 나와 바깥 세상을 가르던 경계가 흐려지고, 크고 따뜻한 무언가에 둘러싸인 느낌이었다고요.

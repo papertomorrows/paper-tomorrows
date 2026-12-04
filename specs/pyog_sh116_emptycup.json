@@ -1,0 +1,91 @@
+{
+ "id": "pyog_sh116_emptycup",
+ "status": "ready-ep035-shorts",
+ "hook": "비어 있어야|채워져요",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "컵에 물을 새로 담으려면, 먼저 컵이 비어 있어야 해요. 그런데 우리 마음은, 잠깐도 비어 있을 틈이 없어요.",
+    "caption": "컵에 물을 새로 담으려면, 먼저 컵이 비어 있어야 해요. 그런데 우리 마음은, 잠깐도 비어 있을 틈이 없어요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "엘리베이터를 기다리는 몇 초에도, 우리 손은 어느새 휴대폰을 꺼내요.",
+    "caption": "엘리베이터를 기다리는 몇 초에도, 우리 손은 어느새 휴대폰을 꺼내요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "영국의 한 실험에서, 십오 분 동안 전화번호부를 베껴 쓰며 지루함을 겪은 사람들이, 그 뒤 창의력 과제에서 더 많은 답을 찾아냈어요.",
+    "caption": "영국의 한 실험에서, 15분 동안 전화번호부를 베껴 쓰며 지루함을 겪은 사람들이, 그 뒤 창의력 과제에서 더 많은 답을 찾아냈어요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "비어 있을 때, 마음은 숨을 쉬고, 새로운 생각이 들어올 자리를 만들어요.",
+    "caption": "비어 있을 때, 마음은 숨을 쉬고, 새로운 생각이 들어올 자리를 만들어요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "오늘 하루, 단 몇 분이라도 마음을 비워 두세요. 그 빈자리로 무엇이 들어오는지, 가만히 지켜보면서요.",
+    "caption": "오늘 하루, 단 몇 분이라도 마음을 비워 두세요. 그 빈자리로 무엇이 들어오는지, 가만히 지켜보면서요."
+   }
+  ],
+  "images": [
+   "a Korean woman in her early thirties with a short bob haircut of black hair, wearing a light beige trench coat over a white blouse, holding an empty clear glass cup in both hands at a kitchen table, looking into it thoughtfully, soft light",
+   {
+    "prompt": "a Korean woman in her early thirties with a short bob haircut of black hair, wearing a light beige trench coat over a white blouse, standing in front of closed elevator doors in an office lobby, automatically pulling out her phone, tired face lit by the screen",
+    "ref": 0
+   },
+   "a long table where people are copying numbers from thick old telephone directories by hand, bored, under plain office light",
+   {
+    "prompt": "a Korean woman in her early thirties with a short bob haircut of black hair, wearing a light beige trench coat over a white blouse, sitting by a window with her eyes softly unfocused, daydreaming, a gentle stream of light and small glowing shapes drifting into the space around her",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her early thirties with a short bob haircut of black hair, wearing a light beige trench coat over a white blouse, at a kitchen table watching clear water being poured slowly into an empty glass cup, a quiet smile, warm morning light",
+    "ref": 0
+   }
+  ],
+  "animate": [
+   {
+    "image": 4,
+    "motion": "clear water pours slowly into the empty glass and morning light shimmers on its surface"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

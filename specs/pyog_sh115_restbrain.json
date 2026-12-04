@@ -1,0 +1,88 @@
+{
+ "id": "pyog_sh115_restbrain",
+ "status": "ready-ep035-shorts",
+ "hook": "쉬는 뇌는|쉬지 않아요",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "아무것도 하지 않을 때, 우리 뇌도 함께 쉬고 있을까요?",
+    "caption": "아무것도 하지 않을 때, 우리 뇌도 함께 쉬고 있을까요?"
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "천구백구십 년대, 미국의 신경과학자 마커스 레이클은 뇌를 찍다가 이상한 걸 발견했어요. 사람들이 과제를 멈추고 쉬기 시작하자, 오히려 깨어나는 영역들이 있었던 거예요.",
+    "caption": "1990년대, 미국의 신경과학자 마커스 레이클은 뇌를 찍다가 이상한 걸 발견했어요. 사람들이 과제를 멈추고 쉬기 시작하자, 오히려 깨어나는 영역들이 있었던 거예요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그는 이때의 뇌가, 어디에 무엇이 있는지, 어떤 연결이 중요한지를 다시 확인하는 것 같다고 말해요. 모두가 잠든 밤, 흩어진 물건을 제자리에 정리하는 사람처럼요.",
+    "caption": "그는 이때의 뇌가, 어디에 무엇이 있는지, 어떤 연결이 중요한지를 다시 확인하는 것 같다고 말해요. 모두가 잠든 밤, 흩어진 물건을 제자리에 정리하는 사람처럼요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그래서 쉬는 동안에도, 뇌는 무언가에 집중할 때와 거의 비슷한 에너지를 써요.",
+    "caption": "그래서 쉬는 동안에도, 뇌는 무언가에 집중할 때와 거의 비슷한 에너지를 써요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그러니 멍하니 있는 시간을 낭비라고 여기지 마세요. 그 시간에 당신의 마음은, 조용히 제자리를 찾고 있어요.",
+    "caption": "그러니 멍하니 있는 시간을 낭비라고 여기지 마세요. 그 시간에 당신의 마음은, 조용히 제자리를 찾고 있어요."
+   }
+  ],
+  "images": [
+   "a Korean man in his late thirties with short black hair and a calm face, wearing a soft gray knit sweater and dark trousers, lying on a sofa in a quiet living room staring at the ceiling, doing nothing, relaxed",
+   "a glowing translucent human brain floating in darkness, several regions softly lighting up in warm gold as if waking, painterly, no text",
+   "a quiet dim library at night where a single gentle figure with a lantern is putting scattered books and objects back onto shelves one by one, warm glow",
+   {
+    "prompt": "a Korean man in his late thirties with short black hair and a calm face, wearing a soft gray knit sweater and dark trousers, sitting on a park bench with eyes closed in soft afternoon light, a faint warm glow around his head, peaceful",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean man in his late thirties with short black hair and a calm face, wearing a soft gray knit sweater and dark trousers, standing by a window at dawn with a quiet contented smile, rested and clear",
+    "ref": 0
+   }
+  ],
+  "animate": [
+   {
+    "image": 1,
+    "motion": "warm golden regions of the glowing brain slowly light up one after another and soft threads of light connect them"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "id": "pyog_sh114_nopen",
+ "status": "ready-ep035-shorts",
+ "hook": "펜이 없던|4시간",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Painterly cinematic illustration, mystical and dramatic, deep violet and indigo night with radiant gold light, high contrast, vertical 9:16 composition with one clear subject in the center, no text, no letters, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "천구백구십 년, 맨체스터에서 런던으로 가는 붐비는 기차 안. 한 여성의 머릿속에, 갑자기 한 소년이 떠올랐어요.",
+    "caption": "1990년, 맨체스터에서 런던으로 가는 붐비는 기차 안. 한 여성의 머릿속에, 갑자기 한 소년이 떠올랐어요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "자기가 마법사라는 것도 모른 채, 마법 학교로 떠나게 되는 아이였어요. 그녀는 당장 적고 싶었지만, 펜이 없었어요.",
+    "caption": "자기가 마법사라는 것도 모른 채, 마법 학교로 떠나게 되는 아이였어요. 그녀는 당장 적고 싶었지만, 펜이 없었어요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "옆 사람에게 빌려 달라고 하기엔 너무 쑥스러웠고, 기차는 네 시간이나 늦어졌어요. 그녀는 그저 앉아서, 생각만 할 수 있었어요.",
+    "caption": "옆 사람에게 빌려 달라고 하기엔 너무 쑥스러웠고, 기차는 4시간이나 늦어졌어요. 그녀는 그저 앉아서, 생각만 할 수 있었어요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그녀의 이름은 조앤 롤링. 그날 떠오른 소년이, 해리 포터예요. 롤링은 말해요. 펜이 없었던 게 가장 좋은 일이었다고요.",
+    "caption": "그녀의 이름은 조앤 롤링. 그날 떠오른 소년이, 해리 포터예요. 롤링은 말해요. 펜이 없었던 게 가장 좋은 일이었다고요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "어쩌면 우리에게 필요한 건 더 좋은 펜이 아니라, 펜 없이 머물 수 있는 시간인지도 몰라요.",
+    "caption": "어쩌면 우리에게 필요한 건 더 좋은 펜이 아니라, 펜 없이 머물 수 있는 시간인지도 몰라요."
+   }
+  ],
+  "images": [
+   "a British woman in her mid twenties in 1990 with long wavy light brown hair, wearing a dark green wool coat over a cream sweater, seen mostly from the side or from behind, face not clearly visible, sitting by the window of a crowded old 1990s British train carriage, gazing into space, lost in thought",
+   {
+    "prompt": "a British woman in her mid twenties in 1990 with long wavy light brown hair, wearing a dark green wool coat over a cream sweater, seen mostly from the side or from behind, face not clearly visible, sitting in the crowded train with a sudden spark of wonder, soft golden sparks and a swirl of warm light rising around her head like a new idea being born, a faint distant castle silhouette glowing in the light",
+    "ref": 0
+   },
+   {
+    "prompt": "a British woman in her mid twenties in 1990 with long wavy light brown hair, wearing a dark green wool coat over a cream sweater, seen mostly from the side or from behind, face not clearly visible, in the crowded train searching her coat pockets and handbag for a pen and finding nothing, glancing shyly at the stranger beside her",
+    "ref": 0
+   },
+   {
+    "prompt": "a British woman in her mid twenties in 1990 with long wavy light brown hair, wearing a dark green wool coat over a cream sweater, seen mostly from the side or from behind, face not clearly visible, sitting still by the train window for hours as the light outside turns from afternoon to dusk, small glowing sparks of ideas floating around her, calm and absorbed",
+    "ref": 0
+   },
+   "a modern young woman at a city bus stop putting her phone back into her pocket and simply looking up at the evening sky, calm"
+  ],
+  "animate": [
+   {
+    "image": 3,
+    "motion": "the train window light slowly shifts toward dusk while tiny golden sparks drift gently around her"
+   }
+  ]
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4
+ ]
+}

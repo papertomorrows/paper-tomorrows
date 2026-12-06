@@ -1,0 +1,88 @@
+{
+ "id": "pyog_sh119_chosenday",
+ "status": "ready-ep036-shorts",
+ "hook": "영혼이|이 삶을 고른 날",
+ "hook_size": 100,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Ethereal cosmic fine-art painting, luminous pearl white, pale aqua and soft gold light in misty starry deep space, dreamy and serene, vertical 9:16 composition with one clear subject, no text, no letters, no numbers, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "당신이 태어나기 전, 아주 고요하고 환한 곳. 눈앞에 여러 삶이, 화면처럼 펼쳐져요.",
+    "caption": "당신이 태어나기 전, 아주 고요하고 환한 곳. 눈앞에 여러 삶이, 화면처럼 펼쳐져요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "부유한 집에서 시작되는 삶, 가난한 골목에서 시작되는 삶. 평탄한 삶, 굽이굽이 험한 삶.",
+    "caption": "부유한 집에서 시작되는 삶, 가난한 골목에서 시작되는 삶. 평탄한 삶, 굽이굽이 험한 삶."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "당신은 한 삶 앞에서 멈추고, 조용히 웃어요. 이번에는, 이 삶으로 해 볼게.",
+    "caption": "당신은 한 삶 앞에서 멈추고, 조용히 웃어요. 이번에는, 이 삶으로 해 볼게."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그 삶이 바로, 지금 당신이 살고 있는 이 삶이에요.",
+    "caption": "그 삶이 바로, 지금 당신이 살고 있는 이 삶이에요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "쉽지 않은 삶인 걸 알면서도 고른 이유. 이 삶에서만 볼 수 있는 풍경이, 이 삶에서만 만날 수 있는 사람들이 있었기 때문이에요.",
+    "caption": "쉽지 않은 삶인 걸 알면서도 고른 이유. 이 삶에서만 볼 수 있는 풍경이, 이 삶에서만 만날 수 있는 사람들이 있었기 때문이에요."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그러니 기억해요. 이건 내가 고른 게임이고, 다음 장면은, 지금의 내가 고를 수 있다는 걸.",
+    "caption": "그러니 기억해요. 이건 내가 고른 게임이고, 다음 장면은, 지금의 내가 고를 수 있다는 걸."
+   }
+  ],
+  "images": [
+   "a small glowing orb of soft white light floating in misty starry space before a vast curved arc of many floating luminous rectangular screens, like a cosmic theater",
+   "several floating luminous screens in starry mist, each showing a different painted scene: a grand mansion, a narrow poor alley at dusk, a calm flat meadow road, a steep winding mountain path",
+   "a small glowing orb of light pausing in front of one floating screen that begins to glow warm gold brighter than all the others, tender and quiet",
+   "a soft beam of golden light descending from the starry sky down into a sleeping city at dawn, a single apartment window glowing warmly",
+   "a person seen from behind standing on a green hill at sunrise, overlooking a wide beautiful valley with a winding river and tiny figures of people walking together, warm light",
+   "a person seen from behind standing in luminous mist before a single tall floating screen filled with bright soft dawn light, one hand gently raised toward it, a new scene about to begin"
+  ],
+  "animate": []
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ]
+}

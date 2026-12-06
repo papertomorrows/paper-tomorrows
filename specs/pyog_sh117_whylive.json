@@ -1,0 +1,110 @@
+{
+ "id": "pyog_sh117_whylive",
+ "status": "ready-ep036-shorts",
+ "hook": "왜 꼭 이렇게|살아야 하지?",
+ "hook_size": 96,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Cinematic photoreal film still, natural light, subtle film grain, shallow depth of field, vertical 9:16 composition with one clear subject, no text, no letters, no numbers, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "아침 여섯 시 반, 알람이 울려요. 양치를 하고, 샤워를 하고, 어제와 똑같은 지하철을 타요.",
+    "caption": "아침 6시 반, 알람이 울려요. 양치를 하고, 샤워를 하고, 어제와 똑같은 지하철을 타요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그러던 어느 아침, 칫솔을 문 채 거울을 보다가, 질문 하나가 떠올라요.",
+    "caption": "그러던 어느 아침, 칫솔을 문 채 거울을 보다가, 질문 하나가 떠올라요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "나는, 왜 이렇게 일찍 일어나지? 출근해야 하니까. 출근은 왜 하지? 돈을 벌어야 하니까.",
+    "caption": "나는, 왜 이렇게 일찍 일어나지? 출근해야 하니까. 출근은 왜 하지? 돈을 벌어야 하니까."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "돈은 왜 벌지? 먹고 살아야 하니까.",
+    "caption": "돈은 왜 벌지? 먹고 살아야 하니까."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그런데, 왜 꼭 이렇게 살아야 하지? 태어났다고 해서, 왜 다들 똑같이 돈을 벌고, 똑같이 먹고 살아야만 하는 거지?",
+    "caption": "그런데, 왜 꼭 이렇게 살아야 하지? 태어났다고 해서, 왜 다들 똑같이 돈을 벌고, 똑같이 먹고 살아야만 하는 거지?"
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "사람들이 정상이라고 말하는 길이 있다는 건 맞아요. 하지만 그 길이, 모든 사람에게 정답은 아니에요.",
+    "caption": "사람들이 정상이라고 말하는 길이 있다는 건 맞아요. 하지만 그 길이, 모든 사람에게 정답은 아니에요."
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "우리 모두에게는, 저마다를 위해 준비된 길이 있어요. 남들이 정해 준 길 옆에, 조용히 나 있는 나만의 길이요.",
+    "caption": "우리 모두에게는, 저마다를 위해 준비된 길이 있어요. 남들이 정해 준 길 옆에, 조용히 나 있는 나만의 길이요."
+   }
+  ],
+  "images": [
+   "a Korean man in his mid thirties with short neat black hair and a clean-shaven gentle face, wearing a navy blazer over a plain white shirt with no tie, sitting on the edge of his bed in a dim bedroom at dawn, cold blue morning light, holding a glowing smartphone alarm in one hand, sleepy tired face, looking at the camera side",
+   {
+    "prompt": "a Korean man in his mid thirties with short neat black hair and a clean-shaven gentle face, wearing a navy blazer over a plain white shirt with no tie without the blazer, in a white t-shirt, standing at a small bathroom sink with a toothbrush in his mouth, pausing and looking at himself in the mirror with a puzzled questioning expression, soft cool light",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean man in his mid thirties with short neat black hair and a clean-shaven gentle face, wearing a navy blazer over a plain white shirt with no tie, standing in a crowded Seoul subway car among commuters who all look down at their phones, he alone lifts his eyes and stares into the distance thoughtfully, cool grey-blue tones",
+    "ref": 0
+   },
+   {
+    "prompt": "wide shot of a huge crowd of office workers in dark coats all walking the same direction across a city crosswalk in the morning, and a Korean man in his mid thirties with short neat black hair and a clean-shaven gentle face, wearing a navy blazer over a plain white shirt with no tie standing completely still in the middle of them, looking up, cool desaturated tones",
+    "ref": 0
+   },
+   "a wide grey city road packed with people walking in one direction, and right beside it a small quiet footpath glowing with soft warm light leading into green trees and morning sun, cinematic",
+   {
+    "prompt": "a Korean man in his mid thirties with short neat black hair and a clean-shaven gentle face, wearing a navy blazer over a plain white shirt with no tie, seen from the side, stepping onto a quiet path through green trees bathed in warm golden sunrise light, peaceful gentle smile, the busy grey city blurred far behind him",
+    "ref": 0
+   }
+  ],
+  "animate": []
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  2,
+  3,
+  4,
+  5
+ ]
+}

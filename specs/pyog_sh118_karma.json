@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh118_karma",
- "status": "ready-ep036-shorts",
+ "status": "ready-ep036-sh118-fix1",
  "hook": "카르마는|벌이 아니에요",
  "hook_size": 104,
  "hook_hi": 1,
@@ -19,7 +19,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "카르마라고 하면, 착하게 살면 복을 받고, 나쁘게 살면 벌을 받는 걸 떠올리죠.",
-    "caption": "카르마라고 하면, 착하게 살면 복을 받고, 나쁘게 살면 벌을 받는 걸 떠올리죠."
+    "caption": "카르마라고 하면, 착하게 살면 복을 받고, 나쁘게 살면 벌을 받는 걸 떠올리죠.",
+    "skip": true
    },
    {
     "name": "l01",
@@ -28,7 +29,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그런데 카르마는, 상과 벌을 나눠 주는 장부가 아니에요.",
-    "caption": "그런데 카르마는, 상과 벌을 나눠 주는 장부가 아니에요."
+    "caption": "그런데 카르마는, 상과 벌을 나눠 주는 장부가 아니에요.",
+    "skip": true
    },
    {
     "name": "l02",
@@ -37,7 +39,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "카르마는, 수많은 자리에 서 보는 거예요. 생마다 무대도, 이야기도 다르지만, 그 밑에 흐르는 주제가 달마 있어요.",
-    "caption": "카르마는, 수많은 자리에 서 보는 거예요. 생마다 무대도, 이야기도 다르지만, 그 밑에 흐르는 주제가 닮아 있어요."
+    "caption": "카르마는, 수많은 자리에 서 보는 거예요. 생마다 무대도, 이야기도 다르지만, 그 밑에 흐르는 주제가 닮아 있어요.",
+    "skip": true
    },
    {
     "name": "l03",
@@ -46,7 +49,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "하나의 멜로디를, 어떤 날은 피아노로, 어떤 날은 바이올린으로 연주해 보는 것처럼요.",
-    "caption": "하나의 멜로디를, 어떤 날은 피아노로, 어떤 날은 바이올린으로 연주해 보는 것처럼요."
+    "caption": "하나의 멜로디를, 어떤 날은 피아노로, 어떤 날은 바이올린으로 연주해 보는 것처럼요.",
+    "skip": true
    },
    {
     "name": "l04",
@@ -55,7 +59,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그래서 지금 서 있는 자리가 힘들다고 해서, 그게 다른 생에서 지은 죄의 대가는 아니에요.",
-    "caption": "그래서 지금 서 있는 자리가 힘들다고 해서, 그게 다른 생에서 지은 죄의 대가는 아니에요."
+    "caption": "그래서 지금 서 있는 자리가 힘들다고 해서, 그게 다른 생에서 지은 죄의 대가는 아니에요.",
+    "skip": true
    },
    {
     "name": "l05",
@@ -64,16 +69,27 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "아직 서 보지 않았던 자리에, 이번에는 서 보기로 한 것뿐이에요.",
-    "caption": "아직 서 보지 않았던 자리에, 이번에는 서 보기로 한 것뿐이에요."
+    "caption": "아직 서 보지 않았던 자리에, 이번에는 서 보기로 한 것뿐이에요.",
+    "skip": true
    }
   ],
   "images": [
-   "an old brass balance scale standing alone in the center of an empty theater stage under a single spotlight, dust drifting in the beam",
-   "a heavy old leather ledger book lying closed on the stage floor in a spotlight, a feather quill set aside, the book gently being left behind",
-   "an empty theater stage seen from above with many separate circles of spotlight on the floor, a small lone silhouette of a person walking from one circle of light to another",
-   "a black grand piano and a violin resting on a stand side by side, each in its own warm spotlight on a dark stage, sheet music stand between them",
-   "a lone person sitting quietly on the edge of a dim stage in a faint pale spotlight, seen from a distance, head slightly lowered, calm not dramatic",
-   "a person seen from behind stepping gently into a new circle of warm golden spotlight in the center of the stage, the curtains glowing, hopeful and calm"
+   {
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   "a black grand piano on a dark stage in a warm spotlight, and right beside it a small violin with its bow resting on a wooden chair in its own spotlight, a small violin held under the chin size, definitely not a cello",
+   {
+    "skip": true
+   },
+   {
+    "skip": true
+   }
   ],
   "animate": []
  },

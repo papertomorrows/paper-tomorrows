@@ -136,7 +136,7 @@
 
 험난한 일을 많이 겪기로 하고 온 삶이, 어느 순간부터 술술 풀리기 시작해서, 넉넉하고 지혜로운 사람으로 살아가게 되기도 하는 거예요.
 
-<!-- section: flow_d | visuals: foggy city night, dark corridor | paint: a person walking alone down a narrowing grey corridor that grows darker, small and anxious, cinematic photoreal film still, natural light, subtle film grain, shallow depth of field -->
+<!-- section: flow_d | visuals: lonely man night street, rainy night street, dark corridor | paint: a person walking alone down a narrowing grey corridor that grows darker, small and anxious, cinematic photoreal film still, natural light, subtle film grain, shallow depth of field -->
 반대로 흘러가기도 해요. 원래는 평탄한 흐름을 계획하고 왔는데, 그 흐름을 타기보다, 점점 더 낮은 의식에서 결정을 내리게 되는 거예요.
 
 진짜 나를, 우리를 조금도 떠올리지 못한 채, 나는 그저 몸을 가진 한 사람일 뿐이라고, 의식이 점점 좁아지는 거죠. 그렇게 좁아진 의식으로 살아가다 보면, 두려움과 결핍에서 나온 선택, 주파수가 낮은 선택을 하게 돼요. 그런 선택이 쌓일수록, 처음 계획보다 훨씬 더 험한 현실을 겪게 되기도 해요.
@@ -211,7 +211,7 @@
 <!-- section: dest_b | visuals: sunrise window, dawn light -->
 중요한 건, 흐름은 언제든 다시 바뀐다는 거예요. 지금 어디에 있든, 이 순간 다시 기억하기 시작하면, 삶은 바로 그 순간부터 다른 쪽으로 흐르기 시작해요. 그리고 그 울림은, 이어진 다른 생들에도 함께 닿아요.
 
-<!-- section: dest_c | visuals: earth from space, planet earth | ai: a radiant soul of light rising gently above the earth, free and serene, ethereal cosmic fine-art painting, luminous pearl white, pale aqua and soft gold light, misty starry space -->
+<!-- section: dest_c | visuals: light rays clouds, sunrise above clouds | ai: a radiant soul of light rising gently above the earth, free and serene, ethereal cosmic fine-art painting, luminous pearl white, pale aqua and soft gold light, misty starry space -->
 이 모든 흐름이 결국 향하는 방향도 있어요. 육체를 입고 지구에서 살아가는 우리가, 조금씩 더, 진짜 내가 누구인지, 우리가 누구인지를 기억해 가는 거예요.
 
 기억할수록 우리는, 떠밀리듯 사는 대신, 존재하는 모든 것으로서 이 지구에서의 삶을 스스로 창조하고, 선택해서 경험하게 돼요. 그렇게 기억이 깊어지고 깊어지면, 언젠가는 부처가 그랬다고 전해지듯, 더 이상 지구에 다시 태어나지 않아도 되는 자리에까지 이르러요.
@@ -282,7 +282,7 @@
 
 억지로 용서하거나 이해할 필요는 없어요. 거리를 두는 게 필요하다면, 그것도 나의 선택이에요. 다만 이렇게 한 번 자리를 바꿔 보면, 그 사람이 남이 아니라 나의 또 다른 모습으로 보이기 시작해요. 그때부터 마음에 묶여 있던 매듭이 조금씩 풀리고, 그 관계 앞에서 내가 어떻게 할지도 훨씬 분명해져요.
 
-<!-- section: play5 | visuals: night lamp bedroom, woman bed night | ai: a woman lying in bed at night under a warm lamp, eyes closed, her day replaying as small glowing film frames floating above her, painterly, cinematic, warm soft light -->
+<!-- section: play5 | visuals: night lamp bedroom, bedside lamp night | ai: a woman lying in bed at night under a warm lamp, eyes closed, her day replaying as small glowing film frames floating above her, painterly, cinematic, warm soft light -->
 다섯 번째 놀이는, 잠들기 전 '오늘의 명장면 찾기'예요.
 
 하루를 마치고 누웠을 때, 오늘을 한 편의 영화처럼 다시 돌려 보세요. 그리고 두 장면만 찾아보는 거예요.

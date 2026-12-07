@@ -69,7 +69,7 @@
 
 그런데 이 문은, 여섯 개 가운데 가장 조심해서 열어야 하는 문이에요.
 
-<!-- section: d4_b | stock: no | ai: two office coworkers whispering to each other by a pantry coffee machine, glancing sideways toward someone out of frame, cinematic photoreal film still, natural light, subtle film grain, shallow depth of field -->
+<!-- section: d4_b | stock: no | ai: two Korean female office workers standing side by side at an office pantry gossiping, one whispering behind her hand while the other listens with raised eyebrows, both glancing sideways, a polite distance between them, not touching, cinematic photoreal film still, natural light, subtle film grain, shallow depth of field -->
 내 사정을 들은 사람이 모두 내 편은 아니에요. 어떤 사람은 그 이야기를 다른 자리로 가볍게 옮기고, 어떤 사람은 내 약한 곳을 조용히 기억해 둬요. 힘들 때 꺼낸 속내가, 언젠가 나를 겨누는 말이 되어 돌아오기도 해요.
 
 <!-- section: d4_c | visuals: woman talking phone night | ai: @woman the woman with shoulder-length straight black hair and soft bangs in a cream knit cardigan, on a long phone call at night pacing her living room, retelling the same painful story, tired drained face, cinematic photoreal film still, natural light, subtle film grain, shallow depth of field -->

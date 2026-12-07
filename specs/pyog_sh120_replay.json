@@ -1,0 +1,111 @@
+{
+ "id": "pyog_sh120_replay",
+ "status": "ready-ep038-shorts",
+ "hook": "그 사람은 한 번 말했는데|나는 100번 듣고 있어요",
+ "hook_size": 84,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Cinematic photoreal film still, quiet Korean city life, cool blue night tones mixed with small warm practical lamps, subtle film grain, shallow depth of field, vertical 9:16 composition with one clear subject, no text, no letters, no numbers, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "낮에 누가 무심코 던진 말 한마디.",
+    "caption": "낮에 누가 무심코 던진 말 한마디."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그 사람은 벌써 잊었는데, 나는 밤새 그 말을 꺼내 들어요. 왜 그렇게 말했을까. 나를 무시한 걸까.",
+    "caption": "그 사람은 벌써 잊었는데, 나는 밤새 그 말을 꺼내 들어요. 왜 그렇게 말했을까. 나를 무시한 걸까."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그 사람은 한 번 던졌어요. 그런데 나는 그 말을, 백 번 나에게 다시 던지고 있어요.",
+    "caption": "그 사람은 한 번 던졌어요. 그런데 나는 그 말을, 100번 나에게 다시 던지고 있어요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "사람은 누구나 자기 의식 수준만큼 말하고, 그날의 기분에 따라 움직여요. 그 말이 반드시 나에 대한 평가는 아니에요.",
+    "caption": "사람은 누구나 자기 의식 수준만큼 말하고, 그날의 기분에 따라 움직여요. 그 말이 반드시 나에 대한 평가는 아니에요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "설령 평가라 해도, 그건 그 사람의 눈으로 본 나일 뿐, 나의 전부가 아니에요.",
+    "caption": "설령 평가라 해도, 그건 그 사람의 눈으로 본 나일 뿐, 나의 전부가 아니에요."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그 말을 한 사람은, 지금쯤 아무렇지 않게 자고 있어요. 그 장면을 밤새 다시 재생하는 건, 나 하나예요.",
+    "caption": "그 말을 한 사람은, 지금쯤 아무렇지 않게 자고 있어요. 그 장면을 밤새 다시 재생하는 건, 나 하나예요."
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "재생 버튼을 누르는 손도, 내 손이고요. 내 감정은, 내 거예요.",
+    "caption": "재생 버튼을 누르는 손도, 내 손이고요. 내 감정은, 내 거예요."
+   }
+  ],
+  "images": [
+   "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, sitting at a long table in a bright office meeting room during the day, a male coworker beside her is talking casually without looking at her, her polite smile is just fading and her eyes look quietly hurt, medium close-up",
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, now in a soft grey sleep shirt, lying awake in bed in a dark bedroom late at night, eyes wide open staring at the ceiling, troubled restless expression, cool blue moonlight from the window",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, now in a soft grey sleep shirt, sitting up in bed hugging her knees in the dark at 3am, frowning and lost in thought, her face faintly lit by a small bedside lamp, the rest of the room in deep blue shadow",
+    "ref": 0
+   },
+   "a tired Korean office worker man in his forties with loosened tie rubbing his forehead at a cluttered desk, phone ringing, stressed and distracted, harsh afternoon fluorescent light, documentary feel",
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, now in a soft grey sleep shirt, standing in front of a dark bedroom mirror at night, looking at her own reflection calmly and steadily, half her face lit by warm lamp light",
+    "ref": 0
+   },
+   "a Korean man in his forties sleeping soundly and peacefully in his own bed at night with his mouth slightly open, completely relaxed, a phone dark on the nightstand, gentle humorous mood, soft blue night light",
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, now in a soft grey sleep shirt, lying on her side in bed with eyes gently closed and a calm relieved face, finally falling asleep, a warm lamp just switched off, peaceful deep blue night",
+    "ref": 0
+   }
+  ],
+  "animate": []
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6
+ ]
+}

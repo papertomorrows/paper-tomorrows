@@ -1,0 +1,106 @@
+{
+ "id": "pyog_sh122_goodperson",
+ "status": "ready-ep038-shorts",
+ "hook": "착하다는 말|자주 듣는 사람에게",
+ "hook_size": 96,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Cinematic photoreal film still, intimate Korean evening life, warm tungsten restaurant light and quiet apartment shadows, handheld documentary feel, subtle film grain, shallow depth of field, vertical 9:16 composition with one clear subject, no text, no letters, no numbers, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "착하다는 말, 자주 듣죠. 부탁은 거의 다 들어주고, 분위기 깨기 싫어서 웃어넘기고.",
+    "caption": "착하다는 말, 자주 듣죠. 부탁은 거의 다 들어주고, 분위기 깨기 싫어서 웃어넘기고."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그런데 집에 오면, 이상하게 텅 빈 느낌이에요.",
+    "caption": "그런데 집에 오면, 이상하게 텅 빈 느낌이에요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "원하지 않는데도 들어주다 보면, 상대는 그걸 당연하게 여기고, 내 안엔 말 못 한 서운함이 쌓여요.",
+    "caption": "원하지 않는데도 들어주다 보면, 상대는 그걸 당연하게 여기고, 내 안엔 말 못 한 서운함이 쌓여요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "열 번 도와줘도, 한 번 거절이 더 크게 남고요.",
+    "caption": "10번 도와줘도, 한 번 거절이 더 크게 남고요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "착한 게 문제가 아니에요. 거절이 무서워서 하는 착함이 문제예요.",
+    "caption": "착한 게 문제가 아니에요. 거절이 무서워서 하는 착함이 문제예요."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "내 시간과 마음에도 갑씨 있어요. 그걸 내가 먼저 지켜야, 진짜 기쁘게 줄 수 있어요.",
+    "caption": "내 시간과 마음에도 값이 있어요. 그걸 내가 먼저 지켜야, 진짜 기쁘게 줄 수 있어요."
+   }
+  ],
+  "images": [
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, at a lively Korean restaurant dinner with friends, she is the one grilling meat and filling everyone's plates while laughing along, her smile slightly strained, warm tungsten light",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh120_replay/img_00.jpg"
+   },
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, opening the front door of her dark empty apartment late at night, the hallway light behind her, shoulders slumped, an empty hollow look on her face",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh120_replay/img_00.jpg"
+   },
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, sitting on the floor of her dim living room leaning against the sofa, a phone on the floor glowing with many unread notifications, staring at it wearily",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh120_replay/img_00.jpg"
+   },
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, holding her phone to her ear in a quiet kitchen at night, hesitant and anxious, biting her lip, about to say no",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh120_replay/img_00.jpg"
+   },
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, standing at her apartment window at night looking out at the city lights, calm and steady, a quiet decision on her face",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh120_replay/img_00.jpg"
+   },
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, in a bright cafe by the window in the daytime, handing a small wrapped gift to a friend with a genuine warm open smile",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh120_replay/img_00.jpg"
+   }
+  ],
+  "animate": []
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ]
+}

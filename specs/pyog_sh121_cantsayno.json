@@ -1,0 +1,115 @@
+{
+ "id": "pyog_sh121_cantsayno",
+ "status": "ready-ep038-shorts",
+ "hook": "10번 도와줘도|한 번 거절이 더 크게 남아요",
+ "hook_size": 88,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Cinematic photoreal film still, everyday Korean office life, warm natural daylight and soft window light, honest documentary feel, subtle film grain, shallow depth of field, vertical 9:16 composition with one clear subject, no text, no letters, no numbers, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "부탁을 받으면, 생각보다 입이 먼저 대답하죠. 네, 괜찮아요.",
+    "caption": "부탁을 받으면, 생각보다 입이 먼저 대답하죠. 네, 괜찮아요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "안 괜찮은데요.",
+    "caption": "안 괜찮은데요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "원하지 않는데도 자꾸 들어주다 보면, 상대는 그걸 당연하게 여기고, 내 안에는 서운함이 고여요.",
+    "caption": "원하지 않는데도 자꾸 들어주다 보면, 상대는 그걸 당연하게 여기고, 내 안에는 서운함이 고여요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그러다 딱 한 번 멈추면, 그동안 해 준 열 번보다, 그 한 번이 더 크게 남아요.",
+    "caption": "그러다 딱 한 번 멈추면, 그동안 해 준 10번보다, 그 한 번이 더 크게 남아요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그러니 바로 네, 하지 마세요. 생각해 보고 말해 줄게, 하고 숨 한 번 고르세요.",
+    "caption": "그러니 바로 네, 하지 마세요. 생각해 보고 말해 줄게, 하고 숨 한 번 고르세요."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그 사이 내 마음이 가벼우면 기쁘게 돕고, 무거우면 정중하게 거절하세요.",
+    "caption": "그 사이 내 마음이 가벼우면 기쁘게 돕고, 무거우면 정중하게 거절하세요."
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "내 시간과 마음에도 갑씨 있어요. 내가 먼저 지키지 않으면, 아무도 대신 지켜 주지 않아요.",
+    "caption": "내 시간과 마음에도 값이 있어요. 내가 먼저 지키지 않으면, 아무도 대신 지켜 주지 않아요."
+   }
+  ],
+  "images": [
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, sitting at her office desk while a male coworker leans over holding out a thick folder asking a favor, she nods quickly with a polite automatic smile, bright daytime office",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh120_replay/img_00.jpg"
+   },
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, alone at her office desk right after the coworker walked away, her smile dropped, looking down at a new stack of folders with a quietly exhausted face, close-up",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh120_replay/img_00.jpg"
+   },
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, working late alone in an empty dark office under a single desk lamp, surrounded by piles of other people's documents, rubbing her tired eyes, lonely mood",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh120_replay/img_00.jpg"
+   },
+   {
+    "prompt": "a Korean male coworker in his thirties in a white shirt frowning with surprised disappointment, standing by an office desk, looking down at someone who just said no, daytime office, medium close-up"
+   },
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, sitting at her desk with one hand gently on her chest, eyes closed, taking a slow deep breath before answering, a phone face down beside her, calm soft daylight",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh120_replay/img_00.jpg"
+   },
+   {
+    "prompt": "a Korean woman in her early thirties with shoulder-length straight black hair and soft see-through bangs, natural light makeup, gentle oval face, wearing a cream knit cardigan over a plain white t-shirt, walking out through an open office building glass door into warm golden sunset light, holding her bag, light relaxed step and a small free smile",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh120_replay/img_00.jpg"
+   }
+  ],
+  "animate": []
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  4,
+  5
+ ]
+}

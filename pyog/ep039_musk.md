@@ -4,7 +4,7 @@
 <!-- section: hook_b | stock: no | ai: @man the young man with short messy black hair in an oversized charcoal hoodie, lying in bed at 2am scrolling his phone in the dark, face lit blue, avoiding something, cinematic photoreal film still, young Seoul life, natural light, subtle film grain, shallow depth of field -->
 돈을 더 벌고 싶은데, 뭐부터 해야 할지 모르겠어요. 하고 싶은 건 있는데, 자꾸 내일로 미뤄요. 막상 하려고 하면, 겁부터 나요.
 
-<!-- section: hook_c | visuals: rocket launch, rocket liftoff -->
+<!-- section: hook_c | visuals: rocket launch, rocket liftoff | ai: @man the young man with short messy black hair in an oversized charcoal hoodie, sitting in his dim room holding a game controller with a confident grin, teal and pink neon glow on the wall, cinematic photoreal film still, young Seoul life, natural light, subtle film grain, shallow depth of field -->
 오늘 이 영상이 끝날 때쯤, 그 일을 바로 시작할 수 있는 방법 세 가지를 손에 쥐고 있을 거예요.
 
 이 방법들은, 세상에서 가장 무모한 도전을 해 온 사람, 일론 머스크가 실제로 써 온 방식이에요. 그를 좋아하든 싫어하든 상관없어요. 잘하는 플레이어의 공략법은, 가져다 쓰면 되니까요. 특히 세 번째 방법은, 겁이 많은 사람일수록 효과가 커요.

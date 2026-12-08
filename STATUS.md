@@ -230,3 +230,8 @@ Write the first draft this way so fewer revision rounds are needed:
 - 목소리: MiniMax Korean_PlayboyCharmer, speed 1.1, pitch 0(톤 낮추지 말 것), voice_modify {"intensity": 50}. 샘플 L3.
 - 말끝이 날리지 않게: "~고," 나열 대신 "~요."로 짧게 끊기, 긴 문장은 둘로, 질문은 하나씩 끊기, 소제목 뒤 짧은 멈춤.
 - pyog.py: spec "voice_modify" 지원 추가, 문장 속 MiniMax 멈춤 <#0.3#> 지원(읽기에만 쓰이고 자막에서는 빠짐).
+
+## EP039 (머스크식 인생 공략법, 7:29) 완성 2026-12-08
+- 새 내레이션(매력남 1.1, intensity 50) 첫 적용. 12분 분량 대본이 7분 29초로 나옴(목소리가 빠름) → 다음부터 길이 예상은 대본 글자수/6.3자초 기준.
+- 쇼츠 123(돈 질문)·124(머스크도 무서웠다), 같은 청년(@man = sh123 img_00, 124는 ref_url). ref_url 편집은 원본 배경(사무실)이 따라오는 경향 → 다른 장소가 필요하면 배경을 프롬프트에 강하게 쓰거나 ref 없이 그릴 것.
+- 비용 약 2,700원(샘플 목소리 약 1,300원 별도).

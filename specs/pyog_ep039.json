@@ -933,7 +933,7 @@
  "id": "pyog_ep039",
  "script": "pyog/ep039_musk.md",
  "seed": 339,
- "status": "hold-ep039",
+ "status": "ready-ep039-preview",
  "preview": true,
  "preview_chars": true,
  "max_ai_fallbacks": 6,

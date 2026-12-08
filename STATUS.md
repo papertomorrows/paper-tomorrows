@@ -225,3 +225,8 @@ Write the first draft this way so fewer revision rounds are needed:
 - 인물 배경·생애·연대기는 최소화(특히 앞부분 금지). 시청자가 원하는 건 "그래서 내 삶이 어떻게 달라지나".
 - 젊은 층을 특히 겨냥: 신선하고 흥미진진하게, 억지 힙 말고, 올드한 표현 금지. 게임 비유(공략법, 0.1 버전, 보스전 음악) 같은 요즘 말.
 - 참고 게시물을 바탕으로 쓸 땐 구성·표현을 원글과 다르게(베끼기 금지).
+
+## 젊은층 타깃 내레이션 (2026-12-08 사용자 확정, EP039부터)
+- 목소리: MiniMax Korean_PlayboyCharmer, speed 1.1, pitch 0(톤 낮추지 말 것), voice_modify {"intensity": 50}. 샘플 L3.
+- 말끝이 날리지 않게: "~고," 나열 대신 "~요."로 짧게 끊기, 긴 문장은 둘로, 질문은 하나씩 끊기, 소제목 뒤 짧은 멈춤.
+- pyog.py: spec "voice_modify" 지원 추가, 문장 속 MiniMax 멈춤 <#0.3#> 지원(읽기에만 쓰이고 자막에서는 빠짐).

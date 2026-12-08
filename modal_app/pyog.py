@@ -37,13 +37,15 @@ def key(t: str) -> str:
 
 
 @app.function(image=image, timeout=600, secrets=[KEYS], max_containers=8)
-def tts(text: str, voice_id: str, speed: float, lang: str = "Korean") -> bytes:
+def tts(text: str, voice_id: str, speed: float, lang: str = "Korean", voice_modify: dict | None = None) -> bytes:
     import fal_client
     import requests
 
-    res = fal_client.subscribe("fal-ai/minimax/speech-2.8-hd", arguments={
-        "prompt": text, "language_boost": lang, "output_format": "url",
-        "voice_setting": {"voice_id": voice_id, "speed": speed, "vol": 1, "pitch": 0}})
+    args = {"prompt": text, "language_boost": lang, "output_format": "url",
+            "voice_setting": {"voice_id": voice_id, "speed": speed, "vol": 1, "pitch": 0}}
+    if voice_modify:
+        args["voice_modify"] = voice_modify  # e.g. {"intensity": 50}: firmer, crisper sentence endings
+    res = fal_client.subscribe("fal-ai/minimax/speech-2.8-hd", arguments=args)
     return requests.get(res["audio"]["url"], timeout=120).content
 
 
@@ -116,13 +118,15 @@ def parse_script(md: str):
                 holds = [float(x) for x in re.findall(r"\{pause:([\d.]+)\}", s)]
                 lead = re.match(r"^\s*\{pause:([\d.]+)\}", s)
                 s = re.sub(r"\s*\{pause:[\d.]+\}\s*", " ", s).strip()
+                raw = s  # may hold MiniMax in-sentence pause marks <#0.3#>: spoken only, never captioned
+                s = re.sub(r"\s*<#[\d.]+#>\s*", " ", s).strip()
                 if lead and sents:
                     sents[-1]["hold"] = sents[-1].get("hold", 0) + float(lead.group(1)); holds = holds[1:]
                 if not s:
                     if sents and holds: sents[-1]["hold"] = sents[-1].get("hold", 0) + sum(holds)
                     if sents and si == len(parts) - 1: sents[-1]["para_end"] = True
                     continue
-                sents.append({"text": s, "para_end": si == len(parts) - 1, "hold": sum(holds)})
+                sents.append({"text": s, "raw": raw, "para_end": si == len(parts) - 1, "hold": sum(holds)})
         sections.append({"name": name.strip(), "visuals": [v.strip() for v in vis.split(",") if v.strip()],
                          "title": fields.get("title", ""),
                          "ai": [x.strip() for x in fields.get("ai", "").split(";") if x.strip()],
@@ -198,12 +202,14 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
     # person speaking (no intonation reset every sentence); captions are split back per sentence.
     unit = spec.get("tts_unit", "sentence")
     say_map = spec.get("say", {})  # spoken-only replacements; captions keep original text
-    tag = voice + str(speed) + (json.dumps(spec.get("voice_settings", {}), sort_keys=True) if provider == "eleven" else "")
+    vmod = spec.get("voice_modify")
+    tag = voice + str(speed) + (json.dumps(spec.get("voice_settings", {}), sort_keys=True) if provider == "eleven" else "") \
+        + (json.dumps(vmod, sort_keys=True) if vmod else "")
     chunks = []
     for sec in sections:
         sec["chunks"], cur = [], []
         for s in sec["sentences"]:
-            sp = s["text"]
+            sp = s.get("raw", s["text"])
             for a_, b_ in sorted(say_map.items(), key=lambda kv: -len(kv[0])):  # longest first
                 # never touch a number inside a bigger number ("2년" must not hit "2012년")
                 pat = (r"(?<![0-9])" if a_[:1].isdigit() else "") + re.escape(a_)
@@ -220,7 +226,7 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
                                          "use_speaker_boost": True, "speed": 0.94})
         audios = tts_eleven.starmap([(c["say"], voice, vs) for c in todo])
     else:
-        audios = tts.starmap([(c["say"], voice, speed, lang) for c in todo], return_exceptions=True)
+        audios = tts.starmap([(c["say"], voice, speed, lang, vmod) for c in todo], return_exceptions=True)
     failed = []
     for c, audio in zip(todo, audios):
         if isinstance(audio, Exception):
@@ -250,7 +256,7 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
         c["sil"] = silences(c["file"])
         real = silences(c["file"], 0.25)  # real pauses only; tiny dips between syllables are not pauses
         speech = max(0.5, c["d"] - sum(y - x for x, y in real))
-        c["chars"] = len(re.sub(r"\s", "", c["say"]))
+        c["chars"] = len(re.sub(r"\s|<#[\d.]+#>", "", c["say"]))
         c["rate"] = c["chars"] / speech
     rates = sorted(c["rate"] for c in chunks if c["chars"] >= 12)
     med = rates[len(rates) // 2] if rates else 0
@@ -271,7 +277,7 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
         n, d = len(c["sents"]), c["d"]
         if n == 1:
             return [(0.0, d)]
-        w = [len(re.sub(r"\s", "", x["say"])) + 3 for x in c["sents"]]
+        w = [len(re.sub(r"\s|<#[\d.]+#>", "", x["say"])) + 3 for x in c["sents"]]
         tot, cum, bounds = sum(w), 0, []
         mids = [((x + y) / 2, x, y) for x, y in c["sil"] if 0.2 < x and y < d - 0.2]
         last = 0.0

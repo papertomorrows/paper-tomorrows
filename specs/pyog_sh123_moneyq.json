@@ -1,0 +1,126 @@
+{
+ "id": "pyog_sh123_moneyq",
+ "status": "ready-ep039-shorts",
+ "hook": "돈을 더 벌고 싶다면|질문부터 바꾸세요",
+ "hook_size": 90,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Cinematic photoreal film still, young Seoul life, cool teal night tones with small warm neon accents, subtle film grain, shallow depth of field, vertical 9:16 composition with one clear subject, no text, no letters, no numbers, no logos, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_PlayboyCharmer",
+    "speed": 1.1,
+    "pitch": 0,
+    "voice_modify": {
+     "intensity": 50
+    },
+    "lang": "Korean",
+    "text": "돈은 월급으로 버는 거다. <#0.3#> 더 벌려면, 더 오래 일해야 한다.",
+    "caption": "돈은 월급으로 버는 거다. 더 벌려면, 더 오래 일해야 한다."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_PlayboyCharmer",
+    "speed": 1.1,
+    "pitch": 0,
+    "voice_modify": {
+     "intensity": 50
+    },
+    "lang": "Korean",
+    "text": "이 말, <#0.2#> 바닥까지 쪼개 보면 달라져요.",
+    "caption": "이 말, 바닥까지 쪼개 보면 달라져요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_PlayboyCharmer",
+    "speed": 1.1,
+    "pitch": 0,
+    "voice_modify": {
+     "intensity": 50
+    },
+    "lang": "Korean",
+    "text": "회사는 왜 나한테 돈을 줄까요? <#0.4#> 회사가 풀어야 할 문제를, 내가 대신 풀어 주니까요.",
+    "caption": "회사는 왜 나한테 돈을 줄까요? 회사가 풀어야 할 문제를, 내가 대신 풀어 주니까요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_PlayboyCharmer",
+    "speed": 1.1,
+    "pitch": 0,
+    "voice_modify": {
+     "intensity": 50
+    },
+    "lang": "Korean",
+    "text": "그럼 돈은, 누군가의 문제를 해결해 준 대가예요. <#0.4#> 그럼 질문이 바뀌죠. 내가 해결해 줄 수 있는 문제는 뭘까?",
+    "caption": "그럼 돈은, 누군가의 문제를 해결해 준 대가예요. 그럼 질문이 바뀌죠. 내가 해결해 줄 수 있는 문제는 뭘까?"
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_PlayboyCharmer",
+    "speed": 1.1,
+    "pitch": 0,
+    "voice_modify": {
+     "intensity": 50
+    },
+    "lang": "Korean",
+    "text": "종이에 세 줄만 적어 보세요. <#0.3#> 친구들이 자꾸 나한테 물어보는 것. <#0.2#> 남들보다 내가 조금 더 아는 것. <#0.2#> 내가 직접 겪고 이겨 낸 것.",
+    "caption": "종이에 세 줄만 적어 보세요. 친구들이 자꾸 나한테 물어보는 것. 남들보다 내가 조금 더 아는 것. 내가 직접 겪고 이겨 낸 것."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_PlayboyCharmer",
+    "speed": 1.1,
+    "pitch": 0,
+    "voice_modify": {
+     "intensity": 50
+    },
+    "lang": "Korean",
+    "text": "이 세 줄 안에, <#0.2#> 월급 말고 다른 길의 입구가 숨어 있어요.",
+    "caption": "이 세 줄 안에, 월급 말고 다른 길의 입구가 숨어 있어요."
+   }
+  ],
+  "images": [
+   "a Korean man in his mid twenties with short slightly messy black hair, clean-shaven, friendly sharp eyes, wearing an oversized charcoal grey hoodie, sitting alone at his office desk late at night under a cold monitor glow, chin resting on his hand, tired and stuck, empty office behind him",
+   {
+    "prompt": "a Korean man in his mid twenties with short slightly messy black hair, clean-shaven, friendly sharp eyes, wearing an oversized charcoal grey hoodie, sitting on the edge of his bed in a small studio apartment at night, frowning thoughtfully at his phone, a question forming in his eyes",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean man in his mid twenties with short slightly messy black hair, clean-shaven, friendly sharp eyes, wearing an oversized charcoal grey hoodie, in a bright modern office during the day, leaning over a colleague's laptop and pointing at the screen, solving a problem for her, she looks relieved",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean man in his mid twenties with short slightly messy black hair, clean-shaven, friendly sharp eyes, wearing an oversized charcoal grey hoodie, at a cafe window table with an open notebook and pen, tapping the pen on his chin, a sudden spark of realization on his face",
+    "ref": 0
+   },
+   {
+    "prompt": "close-up from above of an open paper notebook on a wooden cafe table with three short handwritten lines in illegible scribbles, a pen beside it, warm window light, a coffee cup at the edge"
+   },
+   {
+    "prompt": "a Korean man in his mid twenties with short slightly messy black hair, clean-shaven, friendly sharp eyes, wearing an oversized charcoal grey hoodie, walking out onto a city street at golden hour holding his notebook, a confident small smile, looking ahead, light and free",
+    "ref": 0
+   }
+  ],
+  "animate": []
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ]
+}

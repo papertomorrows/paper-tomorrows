@@ -1,0 +1,128 @@
+{
+ "id": "pyog_sh124_fearmusk",
+ "status": "hold-ep039",
+ "hook": "일론 머스크도|두려움을 아주 강하게 느낀대요",
+ "hook_size": 90,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Cinematic photoreal film still, young Seoul life, cool teal night tones with small warm neon accents, subtle film grain, shallow depth of field, vertical 9:16 composition with one clear subject, no text, no letters, no numbers, no logos, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_PlayboyCharmer",
+    "speed": 1.1,
+    "pitch": 0,
+    "voice_modify": {
+     "intensity": 50
+    },
+    "lang": "Korean",
+    "text": "두려움이 없어야, 시작할 수 있다고 생각하죠.",
+    "caption": "두려움이 없어야, 시작할 수 있다고 생각하죠."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_PlayboyCharmer",
+    "speed": 1.1,
+    "pitch": 0,
+    "voice_modify": {
+     "intensity": 50
+    },
+    "lang": "Korean",
+    "text": "그런데 일론 머스크는 인터뷰에서, <#0.2#> 자기는 두려움을 아주 강하게 느낀다고 했어요.",
+    "caption": "그런데 일론 머스크는 인터뷰에서, 자기는 두려움을 아주 강하게 느낀다고 했어요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_PlayboyCharmer",
+    "speed": 1.1,
+    "pitch": 0,
+    "voice_modify": {
+     "intensity": 50
+    },
+    "lang": "Korean",
+    "text": "그래도 충분히 중요한 일이라면, <#0.2#> 그냥 한다고요.",
+    "caption": "그래도 충분히 중요한 일이라면, 그냥 한다고요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_PlayboyCharmer",
+    "speed": 1.1,
+    "pitch": 0,
+    "voice_modify": {
+     "intensity": 50
+    },
+    "lang": "Korean",
+    "text": "잘하는 사람들은 두려움이 없는 게 아니에요. <#0.4#> 두려운 채로 들어가는 거예요.",
+    "caption": "잘하는 사람들은 두려움이 없는 게 아니에요. 두려운 채로 들어가는 거예요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_PlayboyCharmer",
+    "speed": 1.1,
+    "pitch": 0,
+    "voice_modify": {
+     "intensity": 50
+    },
+    "lang": "Korean",
+    "text": "그러니 두려움이 사라질 때까지 기다리지 마세요. <#0.3#> 그 순간은 안 와요.",
+    "caption": "그러니 두려움이 사라질 때까지 기다리지 마세요. 그 순간은 안 와요."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_PlayboyCharmer",
+    "speed": 1.1,
+    "pitch": 0,
+    "voice_modify": {
+     "intensity": 50
+    },
+    "lang": "Korean",
+    "text": "미뤄 둔 그 일, <#0.2#> 딱 첫 일 분만 입장해 보세요.",
+    "caption": "미뤄 둔 그 일, 딱 첫 1분만 입장해 보세요."
+   }
+  ],
+  "images": [
+   {
+    "prompt": "a Korean man in his mid twenties with short slightly messy black hair, clean-shaven, friendly sharp eyes, wearing an oversized charcoal grey hoodie, standing frozen in front of a closed office door in a quiet corridor, hand hovering near the handle, nervous tight face",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh123_moneyq/img_00.jpg"
+   },
+   {
+    "prompt": "a tall white rocket standing on a coastal launch pad at dawn, venting white vapor, tiny service tower lights, vast pink and blue sky, no logos, no text"
+   },
+   {
+    "prompt": "a white rocket lifting off at dawn with a brilliant orange flame and huge billowing clouds of exhaust, dramatic low angle, no logos, no text"
+   },
+   {
+    "prompt": "a Korean man in his mid twenties with short slightly messy black hair, clean-shaven, friendly sharp eyes, wearing an oversized charcoal grey hoodie, taking one deep breath and stepping through an open door into bright warm light, still a little nervous but moving forward",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh123_moneyq/img_00.jpg"
+   },
+   {
+    "prompt": "a Korean man in his mid twenties with short slightly messy black hair, clean-shaven, friendly sharp eyes, wearing an oversized charcoal grey hoodie, sitting at his desk at night, finger hovering over the laptop trackpad about to press send, lips pressed, anxious but determined",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh123_moneyq/img_00.jpg"
+   },
+   {
+    "prompt": "a Korean man in his mid twenties with short slightly messy black hair, clean-shaven, friendly sharp eyes, wearing an oversized charcoal grey hoodie, lacing up running shoes on the front step of his apartment building in the early morning, a small brave grin, ready to start",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh123_moneyq/img_00.jpg"
+   }
+  ],
+  "animate": []
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5
+ ]
+}

@@ -1,0 +1,191 @@
+{
+ "id": "pyog_ep039_voices",
+ "status": "ready-ep039-voices",
+ "assets": {
+  "text": "해야 하는 건 아는데, 이상하게 시작이 안 되는 일. 지금 하나쯤 떠오르죠? 돈을 더 벌고 싶은데 뭐부터 해야 할지 모르겠고, 하고 싶은 건 있는데 자꾸 내일로 미루고, 막상 하려고 하면 겁부터 나는 그런 일이요. 오늘 이 영상이 끝날 때쯤, 그 일을 바로 시작할 수 있는 방법 세 가지를 손에 쥐고 있을 거예요. 특히 세 번째 방법은, 겁이 많은 사람일수록 효과가 커요.",
+  "voices": [
+   {
+    "name": "01_now_115_IntellectualMan",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean"
+   },
+   {
+    "name": "02_now_125_IntellectualMan",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.25,
+    "lang": "Korean"
+   },
+   {
+    "name": "03_ReliableYouth",
+    "provider": "minimax",
+    "voice_id": "Korean_ReliableYouth",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "04_OptimisticYouth",
+    "provider": "minimax",
+    "voice_id": "Korean_OptimisticYouth",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "05_CheerfulBoyfriend",
+    "provider": "minimax",
+    "voice_id": "Korean_CheerfulBoyfriend",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "06_BraveYouth",
+    "provider": "minimax",
+    "voice_id": "Korean_BraveYouth",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "07_CheerfulCoolJunior",
+    "provider": "minimax",
+    "voice_id": "Korean_CheerfulCoolJunior",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "08_AthleticStudent",
+    "provider": "minimax",
+    "voice_id": "Korean_AthleticStudent",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "09_EnthusiasticTeen",
+    "provider": "minimax",
+    "voice_id": "Korean_EnthusiasticTeen",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "10_CalmGentleman",
+    "provider": "minimax",
+    "voice_id": "Korean_CalmGentleman",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "11_GentleBoss",
+    "provider": "minimax",
+    "voice_id": "Korean_GentleBoss",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "12_ColdYoungMan",
+    "provider": "minimax",
+    "voice_id": "Korean_ColdYoungMan",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "13_CockyGuy",
+    "provider": "minimax",
+    "voice_id": "Korean_CockyGuy",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "14_PlayboyCharmer",
+    "provider": "minimax",
+    "voice_id": "Korean_PlayboyCharmer",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "15_SweetGirl",
+    "provider": "minimax",
+    "voice_id": "Korean_SweetGirl",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "16_ReliableSister",
+    "provider": "minimax",
+    "voice_id": "Korean_ReliableSister",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "17_CharmingSister",
+    "provider": "minimax",
+    "voice_id": "Korean_CharmingSister",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "18_EnchantingSister",
+    "provider": "minimax",
+    "voice_id": "Korean_EnchantingSister",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "19_CheerfulLittleSister",
+    "provider": "minimax",
+    "voice_id": "Korean_CheerfulLittleSister",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "20_AthleticGirl",
+    "provider": "minimax",
+    "voice_id": "Korean_AthleticGirl",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "21_QuirkyGirl",
+    "provider": "minimax",
+    "voice_id": "Korean_QuirkyGirl",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "22_ChildhoodFriendGirl",
+    "provider": "minimax",
+    "voice_id": "Korean_ChildhoodFriendGirl",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "23_SassyGirl",
+    "provider": "minimax",
+    "voice_id": "Korean_SassyGirl",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "24_CalmLady",
+    "provider": "minimax",
+    "voice_id": "Korean_CalmLady",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "25_GentleWoman",
+    "provider": "minimax",
+    "voice_id": "Korean_GentleWoman",
+    "speed": 1.2,
+    "lang": "Korean"
+   },
+   {
+    "name": "26_CaringWoman",
+    "provider": "minimax",
+    "voice_id": "Korean_CaringWoman",
+    "speed": 1.2,
+    "lang": "Korean"
+   }
+  ]
+ }
+}

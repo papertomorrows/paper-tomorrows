@@ -936,7 +936,7 @@
  "id": "pyog_ep041",
  "script": "pyog/ep041_purify.md",
  "seed": 341,
- "status": "ready-ep041-full",
+ "status": "ready-ep041-full2",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -1007,6 +1007,7 @@
    "outputs/shorts/pyog_sh127_letitout/img_06.jpg"
   ],
   "d1": [
+   "outputs/shorts/pyog_sh126_checking/img_00.jpg",
    "outputs/gfx/ep041_sns.mp4"
   ],
   "d3": [

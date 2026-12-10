@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh127_letitout",
- "status": "ready-ep041-shorts",
+ "status": "ready-ep041-fix1",
  "hook": "'이런 감정 느끼면 안 돼'|라고 생각한다면",
  "hook_size": 92,
  "hook_hi": 1,
@@ -19,7 +19,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "이런 감정은 나쁜 거야. <#0.3#>느끼면 안 돼.",
-    "caption": "이런 감정은 나쁜 거야. 느끼면 안 돼."
+    "caption": "이런 감정은 나쁜 거야. 느끼면 안 돼.",
+    "skip": true
    },
    {
     "name": "l01",
@@ -28,7 +29,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "혹시 이렇게, 감정을 눌러 두고 있나요?",
-    "caption": "혹시 이렇게, 감정을 눌러 두고 있나요?"
+    "caption": "혹시 이렇게, 감정을 눌러 두고 있나요?",
+    "skip": true
    },
    {
     "name": "l02",
@@ -37,7 +39,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그게 잘못이라서가 아니에요. 그렇게 피한 감정은 안에 그대로 남아서, 내가 원하는 살믈 만드는 데 걸림돌이 되기 쉬워요.",
-    "caption": "그게 잘못이라서가 아니에요. 그렇게 피한 감정은 안에 그대로 남아서, 내가 원하는 삶을 만드는 데 걸림돌이 되기 쉬워요."
+    "caption": "그게 잘못이라서가 아니에요. 그렇게 피한 감정은 안에 그대로 남아서, 내가 원하는 삶을 만드는 데 걸림돌이 되기 쉬워요.",
+    "skip": true
    },
    {
     "name": "l03",
@@ -46,7 +49,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그러니까 느끼는 동안 올라오는 반응도, 억지로 참지 않아도 돼요. 눈물이 나면, 울어도 돼요.",
-    "caption": "그러니까 느끼는 동안 올라오는 반응도, 억지로 참지 않아도 돼요. 눈물이 나면, 울어도 돼요."
+    "caption": "그러니까 느끼는 동안 올라오는 반응도, 억지로 참지 않아도 돼요. 눈물이 나면, 울어도 돼요.",
+    "skip": true
    },
    {
     "name": "l04",
@@ -55,7 +59,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "화를 내야 풀리는 순간도, 소리라도 질러야 숨이 쉬어지는 날도 있어요.",
-    "caption": "화를 내야 풀리는 순간도, 소리라도 질러야 숨이 쉬어지는 날도 있어요."
+    "caption": "화를 내야 풀리는 순간도, 소리라도 질러야 숨이 쉬어지는 날도 있어요.",
+    "skip": true
    },
    {
     "name": "l05",
@@ -64,7 +69,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "물론 아무 데서나 쏟아 낼 수는 없죠. 그럴 땐 혼자 있는 방에서, 차 안에서, 베개에 얼굴을 묻고 소리 질러도 돼요.",
-    "caption": "물론 아무 데서나 쏟아 낼 수는 없죠. 그럴 땐 혼자 있는 방에서, 차 안에서, 베개에 얼굴을 묻고 소리 질러도 돼요."
+    "caption": "물론 아무 데서나 쏟아 낼 수는 없죠. 그럴 땐 혼자 있는 방에서, 차 안에서, 베개에 얼굴을 묻고 소리 질러도 돼요.",
+    "skip": true
    },
    {
     "name": "l06",
@@ -73,7 +79,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "중요한 건, 먼저 나한테만큼은 솔직한 거예요.",
-    "caption": "중요한 건, 먼저 나한테만큼은 솔직한 거예요."
+    "caption": "중요한 건, 먼저 나한테만큼은 솔직한 거예요.",
+    "skip": true
    },
    {
     "name": "l07",
@@ -82,41 +89,36 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "이런 감정 느껴도 괜찮아. <#0.3#>이것도 나야.",
-    "caption": "이런 감정 느껴도 괜찮아. 이것도 나야."
+    "caption": "이런 감정 느껴도 괜찮아. 이것도 나야.",
+    "skip": true
    }
   ],
   "images": [
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, standing in front of a public restroom mirror under cold fluorescent light, pressing her lips together hard, holding back tears, blinking them away",
+    "skip": true
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, at a bright restaurant table with friends, she forces a wide polite smile for them but her eyes are clearly sad, glassy and tired, a fake smile hiding pain, the friends blurred",
     "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
    },
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, at a bright restaurant table with friends, smiling widely for them while her eyes look sad and empty, the friends blurred",
+    "skip": true
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, sitting on the wooden floor of her bedroom with her back against the side of the bed, knees pulled up, crying openly with tears streaming down her cheeks and mouth trembling, hands wiping her face, warm lamp light, no laptop, no phone",
     "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
    },
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, sitting stuck at her desk at night with an open planner of goals she has not started, chin on her hand, heavy and blocked",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
+    "skip": true
    },
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, sitting on the floor of her bedroom leaning against the bed, crying openly with tears running down her cheeks, letting it all out, soft lamp light",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
+    "skip": true
    },
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, alone in the driver seat of a small parked car in an empty outdoor parking lot at dusk, shouting out loud with her eyes shut, both hands on the steering wheel, releasing anger",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
+    "skip": true
    },
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, lying on her bed with her face pressed into a big white pillow, gripping the pillow, screaming into it, messy hair, afternoon light",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
-   },
-   {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, looking at her own reflection in a bedroom mirror calmly and honestly, puffy eyes but a steady clear gaze, soft evening light",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
-   },
-   {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, sitting on her bed in soft morning light with one hand on her heart and a small gentle smile, eyes calm, at peace",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
+    "skip": true
    }
   ],
   "animate": []

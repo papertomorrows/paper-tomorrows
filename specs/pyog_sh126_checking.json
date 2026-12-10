@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh126_checking",
- "status": "ready-ep041-shorts",
+ "status": "ready-ep041-fix1",
  "hook": "원하는 걸|5분마다 확인하고 있다면",
  "hook_size": 92,
  "hook_hi": 1,
@@ -19,7 +19,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "원하는 게 생기면, 자꾸 확인하게 돼요.",
-    "caption": "원하는 게 생기면, 자꾸 확인하게 돼요."
+    "caption": "원하는 게 생기면, 자꾸 확인하게 돼요.",
+    "skip": true
    },
    {
     "name": "l01",
@@ -28,7 +29,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "왔나? <#0.3#>아직인가? <#0.3#>왜 나만 안 되지?",
-    "caption": "왔나? 아직인가? 왜 나만 안 되지?"
+    "caption": "왔나? 아직인가? 왜 나만 안 되지?",
+    "skip": true
    },
    {
     "name": "l02",
@@ -37,7 +39,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그때 내 마음을 들여다보면, 설렘보다 조급함이 더 클 때가 많아요.",
-    "caption": "그때 내 마음을 들여다보면, 설렘보다 조급함이 더 클 때가 많아요."
+    "caption": "그때 내 마음을 들여다보면, 설렘보다 조급함이 더 클 때가 많아요.",
+    "skip": true
    },
    {
     "name": "l03",
@@ -46,7 +49,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그 밑에는, 안 되면 어떡하지, 하는 두려움이 숨어 있기도 해요.",
-    "caption": "그 밑에는, 안 되면 어떡하지, 하는 두려움이 숨어 있기도 해요."
+    "caption": "그 밑에는, 안 되면 어떡하지, 하는 두려움이 숨어 있기도 해요.",
+    "skip": true
    },
    {
     "name": "l04",
@@ -55,7 +59,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "감정은 주파수예요. 확인할 때마다, 사실은 아직 없다는 주파수에 다이얼을 맞추는 셈이에요.",
-    "caption": "감정은 주파수예요. 확인할 때마다, 사실은 아직 없다는 주파수에 다이얼을 맞추는 셈이에요."
+    "caption": "감정은 주파수예요. 확인할 때마다, 사실은 아직 없다는 주파수에 다이얼을 맞추는 셈이에요.",
+    "skip": true
    },
    {
     "name": "l05",
@@ -64,7 +69,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그러니까 원하는 장면을 분명하게 그려요. 그 기분도 충분히 느껴요.",
-    "caption": "그러니까 원하는 장면을 분명하게 그려요. 그 기분도 충분히 느껴요."
+    "caption": "그러니까 원하는 장면을 분명하게 그려요. 그 기분도 충분히 느껴요.",
+    "skip": true
    },
    {
     "name": "l06",
@@ -73,7 +79,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그다음엔, 손을 펴요.",
-    "caption": "그다음엔, 손을 펴요."
+    "caption": "그다음엔, 손을 펴요.",
+    "skip": true
    },
    {
     "name": "l07",
@@ -82,7 +89,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "이건 이미 내 거라는 걸, 때가 되면 가장 알맞은 모습으로 온다는 걸 알고 있는 거예요. 그리고 오늘 하루를, 최선을 다해 사는 거예요.",
-    "caption": "이건 이미 내 거라는 걸, 때가 되면 가장 알맞은 모습으로 온다는 걸 알고 있는 거예요. 그리고 오늘 하루를, 최선을 다해 사는 거예요."
+    "caption": "이건 이미 내 거라는 걸, 때가 되면 가장 알맞은 모습으로 온다는 걸 알고 있는 거예요. 그리고 오늘 하루를, 최선을 다해 사는 거예요.",
+    "skip": true
    },
    {
     "name": "l08",
@@ -91,45 +99,39 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "흐르게 둔다는 건 포기가 아니에요. 믿고 맡기는 거예요.",
-    "caption": "흐르게 둔다는 건 포기가 아니에요. 믿고 맡기는 거예요."
+    "caption": "흐르게 둔다는 건 포기가 아니에요. 믿고 맡기는 거예요.",
+    "skip": true
    }
   ],
   "images": [
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, lying in bed in a dark bedroom at night, holding her phone above her face, the screen light on her face, checking it again with restless eyes",
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, lying on her back in bed under a duvet in a completely dark bedroom at night, holding a smartphone up above her face with both hands, the phone screen light the only light on her face, restless worried eyes, no laptop anywhere",
     "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
    },
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, standing in a crowded Seoul subway car in the daytime holding the overhead handle, staring at her phone and refreshing it with her thumb, frowning, impatient",
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, close-up from above of a wooden table: her smartphone lying face down, and her hand resting beside it with the palm open and facing up, fingers relaxed and spread, soft daylight, calm letting go, no laptop",
     "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
    },
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, sitting alone at a cafe table by the window in the afternoon, phone in front of her, jiggling her leg and biting her thumbnail, anxious and restless",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
+    "skip": true
    },
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, standing alone on a small apartment balcony at night with city lights far behind her, arms crossed tightly, a worried fearful look",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
-   },
-   {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, close-up of her fingers slowly turning the tuning dial of an old wooden vintage radio on a desk, warm lamp light, the radio's glowing dial window",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
-   },
-   {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, sitting by a sunny window in the morning with her eyes closed and a soft happy smile, sunlight on her face, imagining something wonderful",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
-   },
-   {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, close-up of her relaxed open palm resting on a wooden table next to her phone lying face down, soft daylight, letting go",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
-   },
-   {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, focused and calm at a bright desk in the daytime working on a plain notebook and a plain silver laptop with no logo, relaxed shoulders",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
-   },
-   {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, walking along a riverside path in Seoul at golden sunset with light easy steps, a peaceful smile, the river glowing behind her",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
+    "skip": true
    }
   ],
   "animate": []

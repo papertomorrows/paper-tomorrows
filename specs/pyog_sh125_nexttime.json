@@ -1,0 +1,133 @@
+{
+ "id": "pyog_sh125_nexttime",
+ "status": "ready-ep041-shorts",
+ "hook": "기회 앞에서|'다음에 하자'가 나온다면",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "assets": {
+  "style": "Cinematic photoreal film still, intimate everyday Korean life of a young woman, natural window light and warm night lamps, handheld documentary feel, subtle film grain, shallow depth of field, vertical 9:16 composition with one clear subject, no text, no letters, no numbers, no watermark.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "하고 싶던 기회가 왔어요. 그런데 입에서 먼저, 이 말이 나와요.",
+    "caption": "하고 싶던 기회가 왔어요. 그런데 입에서 먼저, 이 말이 나와요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "아직 준비가 덜 됐어. <#0.3#>다음에 하자.",
+    "caption": "아직 준비가 덜 됐어. 다음에 하자."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "물론 정말 준비가 필요한 때도 있어요. 그런데 매번 비슷한 순간에 멈춘다면, 다른 이유가 있을 수 있어요.",
+    "caption": "물론 정말 준비가 필요한 때도 있어요. 그런데 매번 비슷한 순간에 멈춘다면, 다른 이유가 있을 수 있어요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "예전에 실패했거나 거절당했을 때, 덮어 둔 두려움과 부끄러움이요.",
+    "caption": "예전에 실패했거나 거절당했을 때, 덮어 둔 두려움과 부끄러움이요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그 감정이, 다시는 그렇게 아프지 않게 나를 지키려고, 브레이크를 거는 거예요.",
+    "caption": "그 감정이, 다시는 그렇게 아프지 않게 나를 지키려고, 브레이크를 거는 거예요."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그래서 액셀만 더 세게 밟는다고 풀리지 않아요. 그 감정을 피하지 말고, 그대로 느끼고 바라봐 주세요.",
+    "caption": "그래서 액셀만 더 세게 밟는다고 풀리지 않아요. 그 감정을 피하지 말고, 그대로 느끼고 바라봐 주세요."
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "아, 나 그때 많이 무서웠구나.",
+    "caption": "아, 나 그때 많이 무서웠구나."
+   },
+   {
+    "name": "l07",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "감정을 만나 주는 만큼, 브레이크도 조금씩 풀려요.",
+    "caption": "감정을 만나 주는 만큼, 브레이크도 조금씩 풀려요."
+   }
+  ],
+  "images": [
+   {
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, sitting cross-legged on her bed in a small cozy studio apartment at night, laptop open on her knees showing an email, her face lit by the screen, a flash of excitement mixed with hesitation"
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, in the same small studio apartment at night, slowly closing the laptop lid halfway and looking away to the side, avoiding it, a guarded uneasy expression",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, standing alone in front of the glass entrance doors of a modern office building in the daytime, holding a portfolio folder against her chest, she has stopped one step before the door, hesitant",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, a muted desaturated memory scene in a small meeting room, sitting across a table from two blurred interviewers, holding printed papers, her cheeks flushed with embarrassment as she is being turned down",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, sitting in the driver seat of a small parked car at night in an underground parking lot, her right hand tightly gripping the handbrake lever, tense jaw, close medium shot",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, sitting on the edge of her bed in a softly lit bedroom at dusk, eyes closed, one hand resting on her chest, breathing slowly, quietly feeling",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, close-up portrait by a rainy window in soft evening light, tears welling in her eyes but a gentle accepting look, as if saying it's okay",
+    "ref": 0
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, bright morning sunlight in her studio apartment, sitting at a small desk typing on her laptop with a small confident smile, coffee mug beside her",
+    "ref": 0
+   }
+  ],
+  "animate": []
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ]
+}

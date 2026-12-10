@@ -33,6 +33,7 @@
   408,
   420,
   569,
+  846,
   995,
   1019,
   1059,
@@ -128,6 +129,7 @@
   19412,
   19530,
   19685,
+  20112,
   20259,
   20260,
   20261,
@@ -934,7 +936,7 @@
  "id": "pyog_ep041",
  "script": "pyog/ep041_purify.md",
  "seed": 341,
- "status": "ready-ep041-preview",
+ "status": "ready-ep041-preview2",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": true,
@@ -1026,17 +1028,39 @@
    "outputs/shorts/pyog_sh126_checking/img_03.jpg"
   ],
   "f3": [
-   "outputs/gfx/ep041_radio_dial.mp4"
+   "outputs/gfx/ep041_radio_dial.mp4",
+   "outputs/shorts/pyog_sh126_checking/img_04.jpg",
+   "outputs/shorts/pyog_sh125_nexttime/img_00.jpg"
   ],
   "f5": [
-   "outputs/shorts/pyog_sh126_checking/img_05.jpg"
+   "outputs/shorts/pyog_sh126_checking/img_05.jpg",
+   "outputs/shorts/pyog_sh127_letitout/img_07.jpg"
   ],
   "f6": [
-   "outputs/shorts/pyog_sh126_checking/img_06.jpg"
+   "outputs/shorts/pyog_sh126_checking/img_06.jpg",
+   "outputs/shorts/pyog_sh126_checking/img_00.jpg"
   ],
   "f7": [
    "outputs/shorts/pyog_sh126_checking/img_07.jpg",
    "outputs/shorts/pyog_sh126_checking/img_08.jpg"
+  ],
+  "a3": [
+   "outputs/shorts/pyog_sh127_letitout/img_00.jpg"
+  ],
+  "b3": [
+   "outputs/shorts/pyog_sh126_checking/img_03.jpg"
+  ],
+  "d2": [
+   "outputs/shorts/pyog_sh125_nexttime/img_05.jpg"
+  ],
+  "d4": [
+   "outputs/shorts/pyog_sh126_checking/img_07.jpg"
+  ],
+  "f8": [
+   "outputs/shorts/pyog_sh125_nexttime/img_07.jpg"
+  ],
+  "g1": [
+   "outputs/shorts/pyog_sh125_nexttime/img_05.jpg"
   ]
  },
  "say": {

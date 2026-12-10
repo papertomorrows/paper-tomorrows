@@ -12,7 +12,7 @@
 
 그리고 마지막엔, 원하는 걸 진짜로 끌어당기는 방식까지 알려 드릴게요.
 
-<!-- section: a1 | stock: no | title: 덮은 감정은 사라지지 않아요 | ai: @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, slumped on her sofa at night scrolling her phone quickly with blank tired eyes, TV glowing in the background, avoiding her feelings, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field; @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, at a lively Korean pub table with friends laughing, she laughs along but her eyes are distant and sad, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
+<!-- section: a1 | stock: no | title: 덮은 감정은 사라지지 않아요 | ai: @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, slumped on her sofa at night scrolling her phone quickly with blank tired eyes, TV glowing in the background, avoiding her feelings, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field; @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, at a bright cafe table with friends laughing over coffee and desserts, she laughs along but her eyes are distant and sad, no alcohol, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
 힘든 일이 생기면, 우리는 보통 폰을 열어요. 친구를 만나거나, 일부러 더 바쁘게 지내요. 그러면서 말하죠. 괜찮아, 이 정도는 다들 겪어.
 
 이게 잘못된 건 아니에요. 그 순간을 버티기 위해 필요한 방법 중에 하나일 수 있어요. 다만 거기서 끝내 버리면, 그 감정은 갈 곳을 잃어요.
@@ -71,7 +71,7 @@
 
 여기서 사라진다는 건, 감정이 아예 없어진다는 뜻이 아니에요. 그 감정이 내 하루를 흔들고, 내 선택을 끌고 가던 힘이 점점 줄어든다는 뜻이에요.
 
-<!-- section: c4 | stock: no | ai: @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, pushing hard against a heavy closed wooden door with both hands in a dim hallway, straining, exhausted, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
+<!-- section: c4 | stock: no | ai: @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, pushing hard against a heavy closed wooden door with both hands in a dim hallway, straining, exhausted, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field; @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, sitting on the floor with her back against the closed wooden door, no longer pushing, eyes closed, letting the sadness be, soft light, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
 불편한 감정이 오면, 우리는 빨리 없애려고 해요. 극복해야지. 이겨 내야지. 그런데 감정은, 밀어낼수록 더 단단하게 버텨요. 없애려고 애쓰는 그 힘이, 오히려 감정을 붙잡아 두는 거예요.
 
 그러니까 고치려 하지 말고, 그냥 알아봐 주세요. 아, 나 지금 슬프구나. 서운하구나. 많이 아프구나.
@@ -95,7 +95,7 @@
 
 반대로 도움이 안 되는 건, 감정을 피하는 거예요. 이런 감정은 나쁜 거야, 느끼면 안 돼, 하면서 억누르고 외면하는 거요. 그게 잘못이라서, 하면 안 되는 거라서가 아니에요. 그렇게 피한 감정은 안에 그대로 남아서, 내가 원하는 삶을 만들고, 이 지구에서 나답게 살아가는 데 걸림돌이 되기 쉬워서예요.
 
-<!-- section: c8 | stock: no | ai: @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, writing slowly in a journal at her desk under a warm lamp late at night, pen pausing, a thoughtful curious look, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
+<!-- section: c8 | stock: no | ai: @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, writing slowly in a journal at her desk under a warm lamp late at night, pen pausing, a thoughtful curious look, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field; @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, at night looking at her own faint reflection in a dark window, chin resting on her hand, curious and thoughtful, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
 네 번째, 나를 궁금해하기.
 
 감정이 조금 가라앉으면, 나한테 물어봐 주세요. 왜 하필 이 장면에서, 이렇게까지 마음이 움직였을까? 이 감정 밑에, 내가 진짜 바랐던 건 뭐였을까?
@@ -131,7 +131,7 @@
 
 감정을 덮은 채로 고르는 것과, 감정을 만나고 나서 고르는 건 완전히 달라요. 이번엔 감정이 아니라, 내가 고른 거니까요.
 
-<!-- section: e1 | stock: no | title: 정화하면, 이렇게 달라져요 | ai: @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, sitting on the floor of her room surrounded by boxes and clothes pulled out of an open closet, messy, sorting through them, tired but determined, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
+<!-- section: e1 | stock: no | title: 정화하면, 이렇게 달라져요 | ai: @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, sitting on the floor of her room surrounded by boxes and clothes pulled out of an open closet, messy, sorting through them, tired but determined, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field; @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, opening the window of her half-tidied room in the morning, taking a deep breath of fresh air, boxes stacked neatly behind her, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
 이렇게 감정을 만나기 시작하면, 사람마다 속도는 다르지만 보통 이런 흐름을 지나요.
 
 처음엔, 오히려 더 힘들게 느껴질 수 있어요. 오랫동안 눌러 둔 감정이 한꺼번에 올라오니까요. 옷장 깊숙이 넣어 둔 짐을 처음 꺼내면, 방이 더 어질러져 보이는 것처럼요. 잘못되고 있는 게 아니라, 정리가 시작된 거예요. 여기서 다시 문을 닫지만 않으면 돼요.
@@ -165,7 +165,7 @@
 
 그럼 원하는 걸 포기해야 할까요? 아니에요. 원하는 마음은 정말 소중해요. 내 영혼이 이번 게임에서 해 보고 싶은 게 뭔지, 알려 주는 신호니까요. 바꿔야 할 건 원하는 마음이 아니라, 원하는 방식이에요.
 
-<!-- section: f4 | stock: no | ai: @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, working happily in her own small bright studio workspace with plants and shelves, focused and smiling, daytime, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field; @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, at a warm cozy restaurant treating her parents to dinner, she pours them drinks and laughs, everyone smiling, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
+<!-- section: f4 | stock: no | ai: @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, working happily in her own small bright studio workspace with plants and shelves, focused and smiling, daytime, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field; @woman the young woman with a low dark brown ponytail and small silver hoop earrings in an oversized sage green sweatshirt, at a warm cozy Korean restaurant treating her mother and father to dinner, she serves them food from a shared plate, everyone smiling, only water and tea on the table, no alcohol, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
 먼저, 내가 뭘 원하는지 분명하게 알아야 해요.
 
 그렇잖아요. 뭘 원하는지도 모르는데, 그걸 어떻게 창조할 수 있겠어요. 돈 많이 벌었으면, 잘 살았으면, 이 정도로는 너무 흐릿해요. 통장 숫자보다, 장면을 떠올려 보세요. 내가 좋아하는 일로 돈을 벌고 있는 하루. 그 돈으로 소중한 사람에게 맛있는 저녁을 사는 순간.

@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh126_checking",
- "status": "ready-ep041-fix1",
+ "status": "built-ep041",
  "hook": "원하는 걸|5분마다 확인하고 있다면",
  "hook_size": 92,
  "hook_hi": 1,

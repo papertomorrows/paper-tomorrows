@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh125_nexttime",
- "status": "ready-ep041-sh125-fix2",
+ "status": "built-ep041",
  "hook": "기회 앞에서|'다음에 하자'가 나온다면",
  "hook_size": 92,
  "hook_hi": 1,
@@ -126,8 +126,8 @@
  },
  "line_vis": [
   0,
-  1,
   2,
+  1,
   3,
   4,
   5,

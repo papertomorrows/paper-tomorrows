@@ -706,8 +706,20 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
     print(f"STEP visuals: {len(clip_files)} clips ({fallbacks} AI fallbacks)")
 
     def kb(n, fr, z):
-        # vary the still-image motion: push in, pull out, drift left, drift right
-        mode = n % 4
+        # vary the still-image motion: push in, pull out, drift left, drift right (+ diagonal / slow drifts)
+        if spec.get("kb_variety"):
+            mode = (n * 7 + 3) % 7
+            z2 = z * (0.7 + 0.6 * ((n * 37) % 10) / 10)  # different strength per shot
+            if mode == 4:
+                return f"z='1+{z2}*on/{fr}':x='(iw-iw/zoom)*on/{fr}':y='(ih-ih/zoom)*on/{fr}'"
+            if mode == 5:
+                return f"z='{1 + z2}-{z2}*on/{fr}':x='(iw-iw/zoom)*(1-on/{fr})':y='(ih-ih/zoom)*0.5'"
+            if mode == 6:
+                return f"z='{1 + z2}':x='iw/2-(iw/zoom/2)':y='(ih-ih/zoom)*(1-on/{fr})'"
+            z = z2
+        else:
+            mode = n % 4
+        mode = mode % 4
         if mode == 0:
             return f"z='1+{z}*on/{fr}':x='iw/2-(iw/zoom/2)':y='ih/2-(ih/zoom/2)'"
         if mode == 1:
@@ -793,11 +805,21 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
            "3,3,5,160,160,0,1",
            "Style: Kick,Noto Sans CJK KR,30,&H003CC8FF,&H003CC8FF,&H00000000,&H64000000,1,0,0,0,100,100,8,0,1,"
            "1.5,1,5,160,160,150,1",
+           "Style: KeyL,Noto Sans CJK KR,70,&H00FFFFFF,&H00FFFFFF,&H00141414,&H96000000,1,0,0,0,100,100,1,0,1,"
+           "4,4,5,160,160,0,1",
            "Style: Mark,Noto Sans CJK KR,26,&HB4FFFFFF,&HB4FFFFFF,&HB4000000,&HFF000000,0,0,0,0,100,100,3,0,1,"
            "1,0,9,50,50,40,1", "", "[Events]",
            "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
     for st, en, tx in events:
         ass.append(f"Dialogue: 0,{ass_time(st)},{ass_time(en + 0.15)},Cap,,0,0,0,,{{\\fad(150,150)}}{wrap(tx, wrap_w)}")
+    for kl in spec.get("key_lines", []):  # a key sentence shown big in the middle while it is spoken
+        hit = [(st, en) for st, en, tx in events if kl["at"] in tx]
+        if hit:
+            st, en = hit[0]
+            ass.append(f"Dialogue: 1,{ass_time(st)},{ass_time(en + float(kl.get('hold', 1.2)))},KeyL,,0,0,0,,"
+                       f"{{\\pos({W // 2},{int(H * 0.42)})\\fad(400,500)}}{kl['text']}")
+        else:
+            print(f"KEY LINE NOT FOUND: {kl['at']}")
     for si, sec in enumerate(sections):
         if sec["title"]:
             a0 = 0.0 if si == 0 else sections[si - 1]["end"]
@@ -826,7 +848,7 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
     caps = f"subtitles={work / 'cap.ass'}:fontsdir=/usr/share/fonts/opentype/noto," if spec.get("captions", True) else ""
     run(["ffmpeg", "-y", "-i", str(work / "joined.mp4"), "-i", str(nar), "-i", str(work / "music.mp3"),
          "-filter_complex",
-         f"[0:v]{caps}vignette=PI/6[v];"
+         f"[0:v]{spec.get('finish', '')}{caps}vignette=PI/6[v];"
          f"[1:a]asplit=2[vo][key];"
          f"[2:a]aloop=loop=-1:size=2e9,atrim=0:{total:.2f},volume=0.20,afade=t=in:d=3,"
          f"afade=t=out:st={total - 4:.2f}:d=4[mu];"

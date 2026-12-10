@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh127_letitout",
- "status": "ready-ep041-fix1",
+ "status": "built-ep041",
  "hook": "'이런 감정 느끼면 안 돼'|라고 생각한다면",
  "hook_size": 92,
  "hook_hi": 1,
@@ -125,7 +125,7 @@
  },
  "line_vis": [
   0,
-  1,
+  0,
   2,
   3,
   4,

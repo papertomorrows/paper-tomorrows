@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh125_nexttime",
- "status": "ready-ep041-shorts",
+ "status": "ready-ep041-sh125-fix1",
  "hook": "기회 앞에서|'다음에 하자'가 나온다면",
  "hook_size": 92,
  "hook_hi": 1,
@@ -63,7 +63,7 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "그래서 액셀만 더 세게 밟는다고 풀리지 않아요. 그 감정을 피하지 말고, 그대로 느끼고 바라봐 주세요.",
+    "text": "그래서 액셀만 더 세게 밤는다고 풀리지 않아요. 그 감정을 피하지 말고, 그대로 느끼고 바라봐 주세요.",
     "caption": "그래서 액셀만 더 세게 밟는다고 풀리지 않아요. 그 감정을 피하지 말고, 그대로 느끼고 바라봐 주세요."
    },
    {
@@ -87,34 +87,30 @@
   ],
   "images": [
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, sitting cross-legged on her bed in a small cozy studio apartment at night, laptop open on her knees showing an email, her face lit by the screen, a flash of excitement mixed with hesitation"
+    "skip": true
    },
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, in the same small studio apartment at night, slowly closing the laptop lid halfway and looking away to the side, avoiding it, a guarded uneasy expression",
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, in her small studio apartment at night, she has just shut the laptop lid and pushed the closed laptop away on the bed, turning her face away from it toward the dark window, avoiding it, a guarded uneasy expression, the closed laptop clearly visible",
     "ref": 0
    },
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, standing alone in front of the glass entrance doors of a modern office building in the daytime, holding a portfolio folder against her chest, she has stopped one step before the door, hesitant",
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, sitting in the passenger-side view of a small parked car in a dim underground parking lot at night, close shot of her right hand tightly pulling up the handbrake lever between the front seats, her face tense and anxious, the car is not moving",
     "ref": 0
    },
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, a muted desaturated memory scene in a small meeting room, sitting across a table from two blurred interviewers, holding printed papers, her cheeks flushed with embarrassment as she is being turned down",
-    "ref": 0
+    "skip": true
    },
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, sitting in the driver seat of a small parked car at night in an underground parking lot, her right hand tightly gripping the handbrake lever, tense jaw, close medium shot",
-    "ref": 0
+    "skip": true
    },
    {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, sitting on the edge of her bed in a softly lit bedroom at dusk, eyes closed, one hand resting on her chest, breathing slowly, quietly feeling",
-    "ref": 0
-   },
-   {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, close-up portrait by a rainy window in soft evening light, tears welling in her eyes but a gentle accepting look, as if saying it's okay",
-    "ref": 0
-   },
-   {
-    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, bright morning sunlight in her studio apartment, sitting at a small desk typing on her laptop with a small confident smile, coffee mug beside her",
+    "prompt": "a Korean woman in her late twenties with dark brown hair tied in a low loose ponytail, no bangs, small silver hoop earrings, natural makeup, wearing an oversized sage green sweatshirt, bright morning sunlight in her studio apartment, sitting at a small wooden desk typing on a plain silver laptop with no logo on the lid, a small confident smile, a coffee mug beside her",
     "ref": 0
    }
   ],

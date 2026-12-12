@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh128_crossbow",
- "status": "built-ep042",
+ "status": "ready-ep042-voicefix",
  "hook": "세상이 끝나는데|'석궁 살래?'",
  "hook_size": 92,
  "hook_hi": 1,
@@ -18,8 +18,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "세상이 곧 끝난대요. 그런데 이 사람이 하는 말은, 딱 하나예요.",
-    "caption": "세상이 곧 끝난대요. 그런데 이 사람이 하는 말은, 딱 하나예요."
+    "text": "세상이 곧 끝난대요. 그런데 이 사람이 하는 말은 딱 하나예요.",
+    "caption": "세상이 곧 끝난대요. 그런데 이 사람이 하는 말은 딱 하나예요."
    },
    {
     "name": "l01",
@@ -27,7 +27,7 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "<#0.3#>석궁 살래?",
+    "text": "<#0.3#>석궁살래?",
     "caption": "석궁 살래?"
    },
    {
@@ -36,8 +36,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "일론 머스크가 한 비유예요. 게임 속 엔피씨, 정해진 대사만 반복하는 캐릭터요.",
-    "caption": "일론 머스크가 한 비유예요. 게임 속 NPC, 정해진 대사만 반복하는 캐릭터요."
+    "text": "일론 머스크가 한 비유예요. 정해진 대사만 반복하는 게임 속 엔피씨 같다고요.",
+    "caption": "일론 머스크가 한 비유예요. 정해진 대사만 반복하는 게임 속 NPC 같다고요."
    },
    {
     "name": "l03",
@@ -45,8 +45,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "장사는 보통 돈 벌려고 하잖아요. 그런데 세상이 끝나면, 돈도 더는 의미가 없어요.",
-    "caption": "장사는 보통 돈 벌려고 하잖아요. 그런데 세상이 끝나면, 돈도 더는 의미가 없어요."
+    "text": "장사는 보통 돈 벌려고 하잖아요. 그런데 세상이 끝나면 돈도 더는 의미가 없어요.",
+    "caption": "장사는 보통 돈 벌려고 하잖아요. 그런데 세상이 끝나면 돈도 더는 의미가 없어요."
    },
    {
     "name": "l04",
@@ -54,8 +54,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "그런데도 계속 석궁을 팔아요. 문제는 석궁이 아니에요. 이걸 왜 하는지, 다시 묻지 않는다는 거예요.",
-    "caption": "그런데도 계속 석궁을 팔아요. 문제는 석궁이 아니에요. 이걸 왜 하는지, 다시 묻지 않는다는 거예요."
+    "text": "그런데도 계속 석궁을 팔아요. 문제는 석궁이 아니에요. 이걸 왜 하는지 다시 묻지 않는다는 거예요.",
+    "caption": "그런데도 계속 석궁을 팔아요. 문제는 석궁이 아니에요. 이걸 왜 하는지 다시 묻지 않는다는 거예요."
    },
    {
     "name": "l05",
@@ -63,8 +63,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "그리고 이 석궁, 꼭 석궁만은 아니에요. 매일 하는 일일 수도, 몇 시간씩 붙잡고 있는 에스엔에스일 수도 있어요.",
-    "caption": "그리고 이 석궁, 꼭 석궁만은 아니에요. 매일 하는 일일 수도, 몇 시간씩 붙잡고 있는 SNS일 수도 있어요."
+    "text": "그리고 이 석궁이 꼭 석궁만은 아니에요. 매일 하는 일일 수도 있고 몇 시간씩 붙잡고 있는 에스엔에스일 수도 있어요.",
+    "caption": "그리고 이 석궁이 꼭 석궁만은 아니에요. 매일 하는 일일 수도 있고 몇 시간씩 붙잡고 있는 SNS일 수도 있어요."
    },
    {
     "name": "l06",
@@ -72,8 +72,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "그래서 오늘 한 번만 물어보세요. <#0.3#>나 이거, 왜 하고 있지?",
-    "caption": "그래서 오늘 한 번만 물어보세요. 나 이거, 왜 하고 있지?"
+    "text": "그래서 오늘 한 번만 물어보세요. <#0.3#>나 이거 왜 하고 있지?",
+    "caption": "그래서 오늘 한 번만 물어보세요. 나 이거 왜 하고 있지?"
    },
    {
     "name": "l07",
@@ -81,40 +81,34 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "당신이 매일 팔고 있는 석궁은, 뭐예요?",
-    "caption": "당신이 매일 팔고 있는 석궁은, 뭐예요?"
+    "text": "당신이 매일 팔고 있는 석궁은 뭐예요?",
+    "caption": "당신이 매일 팔고 있는 석궁은 뭐예요?"
    }
   ],
   "images": [
    {
-    "prompt": "a middle-aged bearded man with a weathered face and tied-back greying hair, wearing a brown leather apron over a cream linen shirt, standing behind a wooden counter in a rustic medieval-style crossbow shop, many wooden crossbows hanging on the wall behind him, through the window the sky glows deep red and orange with smoke as if the world is ending, he smiles blankly and cheerfully and holds up a crossbow toward the viewer"
+    "skip": true
    },
    {
-    "prompt": "close-up of a middle-aged bearded man with a weathered face and tied-back greying hair, wearing a brown leather apron over a cream linen shirt, leaning over the wooden counter offering a crossbow to the viewer with the exact same blank cheerful smile, empty eyes, red apocalyptic light on his face",
-    "ref": 0
+    "skip": true
    },
    {
-    "prompt": "a middle-aged bearded man with a weathered face and tied-back greying hair, wearing a brown leather apron over a cream linen shirt, standing perfectly still behind his counter smiling blankly, through the open shop door behind him villagers are running away in panic carrying bundles under a burning red sky, he does not react at all",
-    "ref": 0
+    "skip": true
    },
    {
-    "prompt": "close-up of old copper and silver coins scattered on a worn wooden shop counter beside a crossbow, red apocalyptic light falling through a window, ash floating in the air"
+    "skip": true
    },
    {
-    "prompt": "a middle-aged bearded man with a weathered face and tied-back greying hair, wearing a brown leather apron over a cream linen shirt, mechanically polishing a crossbow with a cloth behind his counter, eyes empty and unseeing, the red glowing sky through the window behind him",
-    "ref": 0
+    "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, lying in bed at night scrolling his phone, cold screen light on his face, blank tired expression, the room dark around him",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, sitting up in bed at night, lowering his phone onto the blanket and pausing, looking up thoughtfully as if asking himself why he is doing this",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
    },
    {
-    "prompt": "close-up of a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, looking straight into the camera with a gentle curious questioning half smile, soft warm lamp light",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
    }
   ],
   "animate": []

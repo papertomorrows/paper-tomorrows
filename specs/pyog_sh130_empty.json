@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh130_empty",
- "status": "built-ep042",
+ "status": "ready-ep042-voicefix",
  "hook": "다 이뤘는데|왜 허전할까",
  "hook_size": 92,
  "hook_hi": 1,
@@ -18,9 +18,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "목표를 이뤘어요. 그런데 왜, 금방 허전할까요?",
-    "caption": "목표를 이뤘어요. 그런데 왜, 금방 허전할까요?",
-    "skip": true
+    "text": "목표를 이뤘어요. 그런데 왜 금방 허전할까요?",
+    "caption": "목표를 이뤘어요. 그런데 왜 금방 허전할까요?"
    },
    {
     "name": "l01",
@@ -58,9 +57,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "돈도 그래요. 돈 자체보다, 그 돈으로 살고 싶은 삶이 있잖아요.",
-    "caption": "돈도 그래요. 돈 자체보다, 그 돈으로 살고 싶은 삶이 있잖아요.",
-    "skip": true
+    "text": "돈도 그래요. 돈 자체보다 그 돈으로 살고 싶은 삶이 있잖아요.",
+    "caption": "돈도 그래요. 돈 자체보다 그 돈으로 살고 싶은 삶이 있잖아요."
    },
    {
     "name": "l05",
@@ -68,9 +66,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "그래서 다음 목표 전에, 이걸 먼저 물어보세요. <#0.3#>나 이걸로, 어떤 삶을 살고 싶지?",
-    "caption": "그래서 다음 목표 전에, 이걸 먼저 물어보세요. 나 이걸로, 어떤 삶을 살고 싶지?",
-    "skip": true
+    "text": "그래서 다음 목표 전에 이걸 먼저 물어보세요. <#0.3#>나 이걸로 어떤 삶을 살고 싶지?",
+    "caption": "그래서 다음 목표 전에 이걸 먼저 물어보세요. 나 이걸로 어떤 삶을 살고 싶지?"
    },
    {
     "name": "l06",
@@ -78,9 +75,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "그 답을 알면, 같은 목표도 다르게 보여요. 가는 방법도 달라질 수 있어요.",
-    "caption": "그 답을 알면, 같은 목표도 다르게 보여요. 가는 방법도 달라질 수 있어요.",
-    "skip": true
+    "text": "그 답을 알면 같은 목표도 다르게 보여요. 가는 방법도 달라질 수 있어요.",
+    "caption": "그 답을 알면 같은 목표도 다르게 보여요. 가는 방법도 달라질 수 있어요."
    },
    {
     "name": "l07",
@@ -88,9 +84,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "지금 쫓는 목표, 그걸로 진짜 살고 싶은 삶은 어떤 삶이에요?",
-    "caption": "지금 쫓는 목표, 그걸로 진짜 살고 싶은 삶은 어떤 삶이에요?",
-    "skip": true
+    "text": "지금 쫓는 목표로 진짜 살고 싶은 삶은 어떤 삶이에요?",
+    "caption": "지금 쫓는 목표로 진짜 살고 싶은 삶은 어떤 삶이에요?"
    }
   ],
   "images": [
@@ -98,8 +93,7 @@
     "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, in a bright room raising both fists in joyful celebration in front of a plain matte grey laptop with a completely blank lid, no logo, no apple, no brand mark anywhere, big happy smile, a moment of achievement",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
    },
    {
     "skip": true

@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh129_whythree",
- "status": "ready-ep042-fix3",
+ "status": "ready-ep042-voicefix",
  "hook": "늘 맞춰 주는 사람이라면|'왜?'를 세 번",
  "hook_size": 92,
  "hook_hi": 1,
@@ -48,9 +48,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "이 관계가 왜 그렇게 소중한데? <#0.3#>누군가랑 편하게 연결돼 있다는 느낌, 그게 좋아서.",
-    "caption": "이 관계가 왜 그렇게 소중한데? 누군가랑 편하게 연결돼 있다는 느낌, 그게 좋아서.",
-    "skip": true
+    "text": "이 관계가 왜 그렇게 소중한데? <#0.3#>누군가랑 편하게 연결돼 있다는 느낌이 좋아서.",
+    "caption": "이 관계가 왜 그렇게 소중한데? 누군가랑 편하게 연결돼 있다는 느낌이 좋아서."
    },
    {
     "name": "l04",
@@ -58,9 +57,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "보이죠? 첫 대답은 보통 겉에 있는 이유예요. 세 번 내려가니까, 진짜 원하는 게 나왔어요.",
-    "caption": "보이죠? 첫 대답은 보통 겉에 있는 이유예요. 세 번 내려가니까, 진짜 원하는 게 나왔어요.",
-    "skip": true
+    "text": "보이죠? 첫 대답은 보통 겉에 있는 이유예요. 세 번 내려가니까 진짜 원하는 게 나왔어요.",
+    "caption": "보이죠? 첫 대답은 보통 겉에 있는 이유예요. 세 번 내려가니까 진짜 원하는 게 나왔어요."
    },
    {
     "name": "l05",
@@ -68,9 +66,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "그런데 맞춰 줄수록, 속으로는 더 멀어지는 느낌이라면요? 방식이 원하는 거랑 반대로 가고 있는 거예요.",
-    "caption": "그런데 맞춰 줄수록, 속으로는 더 멀어지는 느낌이라면요? 방식이 원하는 거랑 반대로 가고 있는 거예요.",
-    "skip": true
+    "text": "그런데 맞춰 줄수록 속으로는 더 멀어지는 느낌이라면요? 방식이 원하는 거랑 반대로 가고 있는 거예요.",
+    "caption": "그런데 맞춰 줄수록 속으로는 더 멀어지는 느낌이라면요? 방식이 원하는 거랑 반대로 가고 있는 거예요."
    },
    {
     "name": "l06",
@@ -78,9 +75,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "그럴 땐, 가끔은 내 마음도 솔직하게 말해 보는 거예요.",
-    "caption": "그럴 땐, 가끔은 내 마음도 솔직하게 말해 보는 거예요.",
-    "skip": true
+    "text": "그럴 땐 가끔은 내 마음도 솔직하게 말해 보는 거예요.",
+    "caption": "그럴 땐 가끔은 내 마음도 솔직하게 말해 보는 거예요."
    },
    {
     "name": "l07",
@@ -88,9 +84,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "지금 내가 제일 많은 시간을 쓰는 일에도, 한번 물어보세요. 그건 왜?",
-    "caption": "지금 내가 제일 많은 시간을 쓰는 일에도, 한번 물어보세요. 그건 왜?",
-    "skip": true
+    "text": "지금 내가 제일 많은 시간을 쓰는 일에도 한번 물어보세요. 그건 왜?",
+    "caption": "지금 내가 제일 많은 시간을 쓰는 일에도 한번 물어보세요. 그건 왜?"
    }
   ],
   "images": [
@@ -101,8 +96,7 @@
     "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, sitting alone on a bench at a quiet bus stop at night, seen from a little distance, his head and shoulders in the middle-lower part of the frame with plenty of dark street and streetlights above him, looking down at his clasped hands, a worried anxious face as if afraid of losing someone",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
    },
    {
     "skip": true

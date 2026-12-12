@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh130_empty",
- "status": "ready-ep042",
+ "status": "ready-ep042-fix1",
  "hook": "다 이뤘는데|왜 허전할까",
  "hook_size": 92,
  "hook_hi": 1,
@@ -19,7 +19,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "목표를 이뤘어요. 그런데 왜, 금방 허전할까요?",
-    "caption": "목표를 이뤘어요. 그런데 왜, 금방 허전할까요?"
+    "caption": "목표를 이뤘어요. 그런데 왜, 금방 허전할까요?",
+    "skip": true
    },
    {
     "name": "l01",
@@ -28,7 +29,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "열심히 해서 이뤘어요. 돈이든, 목표든, 누군가의 인정이든요.",
-    "caption": "열심히 해서 이뤘어요. 돈이든, 목표든, 누군가의 인정이든요."
+    "caption": "열심히 해서 이뤘어요. 돈이든, 목표든, 누군가의 인정이든요.",
+    "skip": true
    },
    {
     "name": "l02",
@@ -37,7 +39,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "막상 기쁨은 잠깐이에요. 그러면 또 다음 목표로 달려요.",
-    "caption": "막상 기쁨은 잠깐이에요. 그러면 또 다음 목표로 달려요."
+    "caption": "막상 기쁨은 잠깐이에요. 그러면 또 다음 목표로 달려요.",
+    "skip": true
    },
    {
     "name": "l03",
@@ -46,7 +49,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "이루는 것 자체가 이유가 되면요, 다 이뤄도 마음이 안 채워질 때가 많아요.",
-    "caption": "이루는 것 자체가 이유가 되면요, 다 이뤄도 마음이 안 채워질 때가 많아요."
+    "caption": "이루는 것 자체가 이유가 되면요, 다 이뤄도 마음이 안 채워질 때가 많아요.",
+    "skip": true
    },
    {
     "name": "l04",
@@ -55,7 +59,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "돈도 그래요. 돈 자체보다, 그 돈으로 살고 싶은 삶이 있잖아요.",
-    "caption": "돈도 그래요. 돈 자체보다, 그 돈으로 살고 싶은 삶이 있잖아요."
+    "caption": "돈도 그래요. 돈 자체보다, 그 돈으로 살고 싶은 삶이 있잖아요.",
+    "skip": true
    },
    {
     "name": "l05",
@@ -64,7 +69,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그래서 다음 목표 전에, 이걸 먼저 물어보세요. <#0.3#>나 이걸로, 어떤 삶을 살고 싶지?",
-    "caption": "그래서 다음 목표 전에, 이걸 먼저 물어보세요. 나 이걸로, 어떤 삶을 살고 싶지?"
+    "caption": "그래서 다음 목표 전에, 이걸 먼저 물어보세요. 나 이걸로, 어떤 삶을 살고 싶지?",
+    "skip": true
    },
    {
     "name": "l06",
@@ -73,7 +79,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그 답을 알면, 같은 목표도 다르게 보여요. 가는 방법도 달라질 수 있어요.",
-    "caption": "그 답을 알면, 같은 목표도 다르게 보여요. 가는 방법도 달라질 수 있어요."
+    "caption": "그 답을 알면, 같은 목표도 다르게 보여요. 가는 방법도 달라질 수 있어요.",
+    "skip": true
    },
    {
     "name": "l07",
@@ -82,41 +89,35 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "지금 쫓는 목표, 그걸로 진짜 살고 싶은 삶은 어떤 삶이에요?",
-    "caption": "지금 쫓는 목표, 그걸로 진짜 살고 싶은 삶은 어떤 삶이에요?"
+    "caption": "지금 쫓는 목표, 그걸로 진짜 살고 싶은 삶은 어떤 삶이에요?",
+    "skip": true
    }
   ],
   "images": [
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, sitting alone on a sofa in a dim tidy apartment at night, a small framed award certificate face-down beside him, staring blankly into space, a hollow empty feeling after success",
+    "skip": true
+   },
+   {
+    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, in a bright room raising both fists in joyful celebration in front of a plain matte grey laptop with a completely blank lid, no logo, no apple, no brand mark anywhere, big happy smile, a moment of achievement",
     "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, in a bright room raising both fists in joyful celebration in front of a plain silver laptop with no logo, big happy smile, a moment of achievement",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, in running clothes jogging fast along a riverside path in Seoul at dawn, determined serious face, already chasing the next goal",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, lying on his bed staring at the ceiling at night, phone face-down on his chest, a hollow unfulfilled expression",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, sitting on a small sunny balcony with a cup of coffee and an open book, plants around him, a peaceful content smile, the life he really wants",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, sitting at a cafe window seat writing in a small notebook, pen paused, thinking deeply about what life he wants",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, walking down a quiet morning street with light relaxed steps, a small calm smile, soft golden light",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
-   },
-   {
-    "prompt": "close-up of a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, looking straight into the camera with a warm sincere questioning look, soft daylight",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
    }
   ],
   "animate": []

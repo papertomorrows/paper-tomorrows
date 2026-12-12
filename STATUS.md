@@ -285,3 +285,5 @@ Write the first draft this way so fewer revision rounds are needed:
 - 업로드 정리는 앞으로 파일 하나에 롱폼+쇼츠 전부: 롱폼 제목/설명란(소개+챕터+출처+해시태그를 한 블록으로 복사 가능)/태그/고정댓글, 쇼츠마다 제목/설명(출처 포함)/태그. 출처=Pixabay는 "영상 일부: Pixabay" 한 줄만(링크 나열 X), 인용 기사 URL, AI 이미지·음악 표기
 - [다음 편부터 필수] 나레이션: 따옴표·불필요한 쉼표 때문에 TTS가 끊겨 읽음("그냥"). 자막엔 그대로 두고 읽는 글(say map/raw)에서는 따옴표 빼고 숨 쉬는 곳에만 쉼표. 사람처럼 끊김 없이.
 - [다음 편부터 필수] 장면: 시작 1분 30초에 서로 다른 장면 충분히(10장+), max_hold 6초 정도, 같은 사진을 구도만 바꿔 연달아 쓰지 않기, 비슷한 구도 이미지 두 장 연속 금지.
+- [필수] 음성 검사: 롱폼 spec에 "spoken_clean": true, "voice_check": true. 먼저 "voice_only": true로 음성만 만들어 voice_check.txt(deliveries) 확인 → tools/vc_filter.py로 실제 문제만 보기 → 고친 뒤 full render. 쇼츠는 specs/asr_*.json(shorts 목록)으로 modal_app/asr_check.py 실행 → outputs/shorts/asr_*/voice_check.txt. 잘못 들린 단어는 다른 말로 바꾸기(예: 이뤘어요→잃었어요로 들림, 석궁은→석품/석훈, 다예요→다 해요, 짤 때→자일 때). 발음 보정(say map)으로 글자 바꿔 넣기 금지(삶은→살믄 등이 "살게"로 들림). 그런데 뒤 0.45초 쉼은 자연스러운 편.
+- 롱폼 그래픽 영상은 한 장면(max_hold) 안에 끝나게 짧게 자르기. 넘치면 처음부터 다시 재생됨.

@@ -10,7 +10,7 @@
  "section_gap": 1.0,
  "sentence_pause": 0.4,
  "clip_seconds": 8,
- "max_hold": 9.5,
+ "max_hold": 6.0,
  "near_dupe": 25,
  "spread_special": true,
  "tag_match": 2,
@@ -930,13 +930,17 @@
   388488,
   388506,
   388543,
-  389512
+  389512,
+  305660,
+  144202,
+  321794,
+  310576
  ],
  "ai_style": "no text, no letters, no numbers, no watermark",
  "id": "pyog_ep042",
  "script": "pyog/ep042_npc.md",
  "seed": 342,
- "status": "ready-ep042-voicecheck1",
+ "status": "ready-ep042-voicecheck2",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -947,6 +951,9 @@
  "chars": {
   "man": {
    "image": "outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+  },
+  "keeper": {
+   "image": "outputs/shorts/pyog_sh128_crossbow/img_00.jpg"
   }
  },
  "key_lines": [
@@ -991,8 +998,7 @@
  ],
  "short_media": {
   "hook_b": [
-   "outputs/shorts/pyog_sh128_crossbow/img_00.jpg",
-   "outputs/shorts/pyog_sh128_crossbow/img_01.jpg"
+   "outputs/shorts/pyog_sh128_crossbow/img_00.jpg"
   ],
   "hook_c": [
    "outputs/shorts/pyog_sh128_crossbow/img_02.jpg",
@@ -1098,7 +1104,10 @@
   "3초": "삼 초",
   "NPC": "엔피씨",
   "SNS": "에스엔에스",
-  "왜?를": "왜를"
+  "왜?를": "왜를",
+  "석궁 살래? 이 말만": "석궁살래 이 말만",
+  "석궁 살래? 하고": "석궁살래 하고",
+  "석궁 살래?": "석궁살래"
  },
  "short_crop_y": 0.2,
  "short_pan": 0.2,

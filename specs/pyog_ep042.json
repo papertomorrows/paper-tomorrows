@@ -940,7 +940,7 @@
  "id": "pyog_ep042",
  "script": "pyog/ep042_npc.md",
  "seed": 342,
- "status": "ready-ep042-full3",
+ "status": "ready-ep042-full4",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -1064,7 +1064,7 @@
    "outputs/shorts/pyog_sh129_whythree/img_04.jpg"
   ],
   "i4": [
-   "outputs/gfx/ep042_compare_full.mp4"
+   "outputs/gfx/ep042_compare_b.mp4"
   ],
   "i5": [
    "outputs/shorts/pyog_sh130_empty/img_05.jpg"

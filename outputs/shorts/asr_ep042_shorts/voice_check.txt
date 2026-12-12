@@ -1,4 +1,4 @@
-voice check: 10/24 lines flagged
+voice check: 9/24 lines flagged
 
 !! pyog_sh128_crossbow l00 match=1.000
   SAY: 세상이 곧 끝난대요. 그런데 이 사람이 하는 말은 딱 하나예요.
@@ -20,12 +20,9 @@ ok pyog_sh128_crossbow l01 match=1.000
   HEARD: 장사는 보통 돈 벌려고 하잖아요. 그런데 세상이 끝나면 돈도 더는 의미가 없어요.
   PAUSE 0.43s between [그런데] and [끝나면]
 
-!! pyog_sh128_crossbow l04 match=0.000
+ok pyog_sh128_crossbow l04 match=1.000
   SAY: 그런데도 계속 석궁을 팔아요. 문제는 석궁이 아니에요. 이걸 왜 하는지 다시 묻지 않는다는 거예요.
-  HEARD: ASR_FAILED [{'loc': ['body', 'prompt'], 'msg': 'The content could not be processed because it was flagged by the model provider.', 'type': 'content_policy_violat
-  DIFF replace: [|그런데도계속석궁을팔아요문제는석궁이아니에요이걸왜하는지다시묻지않는다는거예요|] -> [ASRFAILEDlocbodypromptmsgThecontentcouldnotbeprocessedbecauseitwasflaggedbythemodelprovidertypecontentpolicyviolat]
-  PAUSE 0.52s between [] and []
-  PAUSE 0.57s between [] and []
+  HEARD: 그런데도 계속 석궁을 팔아요. 문제는 석궁이 아니에요. 이걸 왜 하는지 다시 묻지 않는다는 거예요.
 
 !! pyog_sh128_crossbow l05 match=0.911
   SAY: 그리고 이 석궁이 꼭 석궁만은 아니에요. 매일 하는 일일 수도 있고 몇 시간씩 붙잡고 있는 에스엔에스일 수도 있어요.
@@ -76,11 +73,10 @@ ok pyog_sh129_whythree l07 match=1.000
   SAY: 지금 내가 제일 많은 시간을 쓰는 일에도 한번 물어보세요. 그건 왜?
   HEARD: 지금 내가 제일 많은 시간을 쓰는 일에도 한번 물어보세요. 그건 왜?
 
-!! pyog_sh130_empty l00 match=0.889
-  SAY: 목표를 이뤘어요. 그런데 왜 금방 허전할까요?
-  HEARD: 목표를 잃었어요. 그런데 왜 금방 허전할까요?
-  DIFF replace: [목표를|이뤘|어요그런] -> [잃었]
-  PAUSE 0.56s between [그런데] and [금방]
+!! pyog_sh130_empty l00 match=1.000
+  SAY: 드디어 목표를 해냈어요. 그런데 왜 금방 허전할까요?
+  HEARD: 드디어 목표를 해냈어요. 그런데 왜 금방 허전할까요?
+  PAUSE 0.46s between [그런데] and [금방]
 
 ok pyog_sh130_empty l01 match=1.000
   SAY: 열심히 해서 이뤘어요. 돈이든, 목표든, 누군가의 인정이든요.

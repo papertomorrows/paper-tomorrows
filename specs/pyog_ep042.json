@@ -940,7 +940,7 @@
  "id": "pyog_ep042",
  "script": "pyog/ep042_npc.md",
  "seed": 342,
- "status": "ready-ep042-full4",
+ "status": "ready-ep042-full5",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -986,10 +986,6 @@
   {
    "at": "두 번째, 시간이랑 에너지를",
    "text": "2. \"왜?\" 세 번 묻기"
-  },
-  {
-   "at": "세 번째, 영혼의 기분을",
-   "text": "3. 영혼의 기분 보기"
   },
   {
    "at": "네 번째, 방법을 점검해요",

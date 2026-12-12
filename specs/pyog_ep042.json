@@ -940,7 +940,7 @@
  "id": "pyog_ep042",
  "script": "pyog/ep042_npc.md",
  "seed": 342,
- "status": "ready-ep042-voicecheck3",
+ "status": "ready-ep042-full3",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -1113,5 +1113,5 @@
  "short_pan": 0.2,
  "spoken_clean": true,
  "voice_check": true,
- "voice_only": true
+ "voice_only": false
 }

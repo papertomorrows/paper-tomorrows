@@ -133,7 +133,7 @@ NPC 아시죠? 게임에서 정해진 대사만 반복하는 캐릭터요.
 하나. 가벼운 거랑 편한 건 달라요. 익숙해서 편한 일 있잖아요. 편하긴 한데 지루하고 갑갑하다면요? 하루가 그냥 흐릿하게 지나간다면요? 그건 영혼에게는 무거운 쪽일 수 있어요.
 
 <!-- section: f5 | stock: no | ai: @man the young Korean man with a neat black two-block haircut, clean-shaven, in a heather grey crewneck sweatshirt over a white t-shirt, standing at the glass door of a bright small studio about to start something new for the first time, nervous but excited, taking a deep breath with a small brave smile, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
-둘. 무거운 거랑 두려운 것도 달라요. 새로운 걸 시작할 땐 누구나 떨릴 수 있어요. 그 두려움 밑에 그래도 해 보고 싶다는 마음이 있다면요? 그건 가벼운 쪽일 때가 많아요. 반대로 두렵지도 않은데 하기 싫고 기운만 빠진다면, 그건 무거운 쪽일 때가 많아요.
+둘. 무거운 거랑 두려운 것도 달라요. 새로운 걸 시작할 땐 누구나 떨릴 수 있어요. 그 두려움 밑에 그래도 해 보고 싶다는 마음이 있다면요? 그건 가벼운 쪽일 때가 많아요. 반대로 겁나지도 않고 그냥 하기 싫기만 하다면, 그건 무거운 쪽일 때가 많아요.
 
 <!-- section: f6 | visuals: clouds timelapse sky, sunlight changing light -->
 그리고 이건 정답표가 아니에요. 같은 일도 시기나 상황에 따라 다르게 느껴질 수 있어요. 그래서 한 번 정하고 끝이 아니라, 결정할 때마다 그때그때 살펴보는 거예요.
@@ -145,7 +145,7 @@ NPC 아시죠? 게임에서 정해진 대사만 반복하는 캐릭터요.
 아까 예로 볼게요. 편하게 연결된 관계를 원해서 계속 맞춰 줬어요. 그런데 맞춰 줄수록 오히려 속으로는 더 멀어지는 느낌이라면요? 방식이 내가 원하는 거랑 반대로 가고 있는 거예요. 그럼 방법을 바꿔 볼 때예요. 예를 들면, 가끔은 내 마음도 솔직하게 말해 보는 거죠.
 
 <!-- section: g2 | stock: no | ai: @man the young Korean man with a neat black two-block haircut, clean-shaven, in a heather grey crewneck sweatshirt over a white t-shirt, late at night on his bed exhausted after a long work day, ordering lots of things on a shopping app on his phone, delivery boxes piled by the door, stressed tired face, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field; @man the young Korean man with a neat black two-block haircut, clean-shaven, in a heather grey crewneck sweatshirt over a white t-shirt, at a sunny cafe table rearranging his weekly schedule in a planner, crossing things out, a calmer relieved face, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
-일이나 돈도 똑같아요. 돈을 모으고 싶어서 일을 늘렸어요. 그런데 너무 지쳐서 스트레스 풀려고 쓰는 돈이 더 늘었다면요? 이것도 방식이 원하는 거랑 반대로 가고 있는 거예요. 그럼 일을 더 늘리기보다, 덜 지치는 방식부터 찾아보는 거죠.
+일이나 돈도 똑같아요. 돈을 모으고 싶어서 일을 늘렸어요. 그런데 지친 만큼 스트레스 푸는 데 쓰는 돈이 더 늘었다면요? 이것도 방식이 원하는 거랑 반대로 가고 있는 거예요. 그럼 일을 더 늘리기보다, 덜 지치는 방식부터 찾아보는 거죠.
 
 <!-- section: g3 | visuals: path through green meadow, country road sunrise | ai: @man the young Korean man with a neat black two-block haircut, clean-shaven, in a heather grey crewneck sweatshirt over a white t-shirt, working happily at his desk in warm morning light, smiling as he works, fully engaged and enjoying it, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
 그리고 하나 더 물어요. 지금 상황에서도 이 방식이 맞아?
@@ -187,4 +187,4 @@ NPC 아시죠? 게임에서 정해진 대사만 반복하는 캐릭터요.
 
 <!-- section: i6 | stock: no -->
 오늘은 첫 번째, 3초 멈추기부터 해 보세요. 그게 시작이에요. 하나가 익숙해지면 나머지도 생각보다 쉽게 따라와요.
-그리고 댓글로 알려 주세요. 지금 내가 매일 팔고 있는 석궁은 뭐예요? 그걸로 진짜 살고 싶은 삶은 어떤 삶이에요?
+그리고 댓글로 알려 주세요. 지금 내가 매일 팔고 있는 석궁이 뭐예요? 그걸로 진짜 살고 싶은 삶은 어떤 삶이에요?

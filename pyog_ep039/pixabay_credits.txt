@@ -1,0 +1,28 @@
+hook: 
+hook_b: 
+hook_c: https://pixabay.com/videos/id-229/
+k1: https://pixabay.com/videos/id-27498/, https://pixabay.com/videos/id-34717/
+k1_b: 
+k1_c: 
+k1_d: 
+k1_e: 
+k1_f: https://pixabay.com/videos/id-23881/
+k2: 
+k2_b: 
+k2_c: https://pixabay.com/videos/id-120450/, https://pixabay.com/videos/id-120679/, https://pixabay.com/videos/id-15748/
+k2_d: https://pixabay.com/videos/id-306155/
+k2_e: 
+k2_f: https://pixabay.com/videos/id-190002/
+k2_g: https://pixabay.com/videos/id-180777/, https://pixabay.com/videos/id-42694/
+k3: 
+k3_b: 
+k3_c: 
+k3_d: 
+k3_e: 
+k3_f: 
+g: https://pixabay.com/videos/id-16802/, https://pixabay.com/videos/id-30128/
+g_b: https://pixabay.com/videos/id-74540/, https://pixabay.com/videos/id-4736/
+q: 
+q_b: 
+e: https://pixabay.com/videos/id-243075/
+e_b: 

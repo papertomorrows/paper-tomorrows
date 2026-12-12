@@ -1,139 +1,113 @@
-voice check: 22/24 lines flagged
+voice check: 10/24 lines flagged
 
 !! pyog_sh128_crossbow l00 match=1.000
-  SAY: 세상이 곧 끝난대요. 그런데 이 사람이 하는 말은, 딱 하나예요.
+  SAY: 세상이 곧 끝난대요. 그런데 이 사람이 하는 말은 딱 하나예요.
   HEARD: 세상이 곧 끝난대요. 그런데 이 사람이 하는 말은 딱 하나예요.
-  PAUSE 0.76s at 1.2s
-  PAUSE 0.69s at 2.4s
-  PAUSE 0.47s at 3.9s
+  PAUSE 0.48s between [그런데] and [사람이]
 
 ok pyog_sh128_crossbow l01 match=1.000
-  SAY: <#0.3#>석궁 살래?
-  HEARD: 석궁살래?
+  SAY: <#0.3#>석궁살래?
+  HEARD: 석궁 살래?
 
 !! pyog_sh128_crossbow l02 match=0.903
-  SAY: 일론 머스크가 한 비유예요. 게임 속 엔피씨, 정해진 대사만 반복하는 캐릭터요.
-  HEARD: 일론 머스크가 한 비유예요. 게임 속 NPC, 정해진 대사만 반복하는 캐릭터요.
-  DIFF replace: [요게임속|엔피씨|정해진대] -> [NPC]
-  PAUSE 0.73s at 1.7s
-  PAUSE 0.55s at 3.5s
+  SAY: 일론 머스크가 한 비유예요. 정해진 대사만 반복하는 게임 속 엔피씨 같다고요.
+  HEARD: 일론 머스크가 한 비유예요. 정해진 대사만 반복하는 게임 속 NPC 같다고요.
+  DIFF replace: [는게임속|엔피씨|같다고요] -> [NPC]
+  PAUSE 0.45s between [반복하는] and [속]
 
 !! pyog_sh128_crossbow l03 match=1.000
-  SAY: 장사는 보통 돈 벌려고 하잖아요. 그런데 세상이 끝나면, 돈도 더는 의미가 없어요.
+  SAY: 장사는 보통 돈 벌려고 하잖아요. 그런데 세상이 끝나면 돈도 더는 의미가 없어요.
   HEARD: 장사는 보통 돈 벌려고 하잖아요. 그런데 세상이 끝나면 돈도 더는 의미가 없어요.
-  PAUSE 0.74s at 2.0s
-  PAUSE 0.51s at 3.0s
-  PAUSE 0.45s at 4.3s
+  PAUSE 0.43s between [그런데] and [끝나면]
 
-!! pyog_sh128_crossbow l04 match=1.000
-  SAY: 그런데도 계속 석궁을 팔아요. 문제는 석궁이 아니에요. 이걸 왜 하는지, 다시 묻지 않는다는 거예요.
-  HEARD: 그런데도 계속 석궁을 팔아요. 문제는 석궁이 아니에요. 이걸 왜 하는지 다시 묻지 않는다는 거예요.
-  PAUSE 0.68s at 1.5s
-  PAUSE 0.78s at 3.2s
-  PAUSE 0.48s at 4.7s
+!! pyog_sh128_crossbow l04 match=0.000
+  SAY: 그런데도 계속 석궁을 팔아요. 문제는 석궁이 아니에요. 이걸 왜 하는지 다시 묻지 않는다는 거예요.
+  HEARD: ASR_FAILED [{'loc': ['body', 'prompt'], 'msg': 'The content could not be processed because it was flagged by the model provider.', 'type': 'content_policy_violat
+  DIFF replace: [|그런데도계속석궁을팔아요문제는석궁이아니에요이걸왜하는지다시묻지않는다는거예요|] -> [ASRFAILEDlocbodypromptmsgThecontentcouldnotbeprocessedbecauseitwasflaggedbythemodelprovidertypecontentpolicyviolat]
+  PAUSE 0.52s between [] and []
+  PAUSE 0.57s between [] and []
 
-!! pyog_sh128_crossbow l05 match=0.905
-  SAY: 그리고 이 석궁, 꼭 석궁만은 아니에요. 매일 하는 일일 수도, 몇 시간씩 붙잡고 있는 에스엔에스일 수도 있어요.
-  HEARD: 그리고 이 석궁, 꼭 석궁만은 아니에요. 매일 하는 일일 수도 몇 시간씩 붙잡고 있는 SNS일 수도 있어요.
+!! pyog_sh128_crossbow l05 match=0.911
+  SAY: 그리고 이 석궁이 꼭 석궁만은 아니에요. 매일 하는 일일 수도 있고 몇 시간씩 붙잡고 있는 에스엔에스일 수도 있어요.
+  HEARD: 그리고 이 석궁이 꼭 석궁만은 아니에요. 매일 하는 일일 수도 있고 몇 시간씩 붙잡고 있는 SNS일 수도 있어요.
   DIFF replace: [잡고있는|에스엔에스|일수도있] -> [SNS]
-  PAUSE 0.52s at 2.7s
-  PAUSE 0.48s at 4.2s
+  PAUSE 0.60s between [있고] and [시간씩]
 
-!! pyog_sh128_crossbow l06 match=1.000
-  SAY: 그래서 오늘 한 번만 물어보세요. <#0.3#>나 이거, 왜 하고 있지?
+ok pyog_sh128_crossbow l06 match=1.000
+  SAY: 그래서 오늘 한 번만 물어보세요. <#0.3#>나 이거 왜 하고 있지?
   HEARD: 그래서 오늘 한 번만 물어보세요. 나 이거 왜 하고 있지?
-  PAUSE 0.82s at 0.4s
-  PAUSE 0.60s at 2.7s
 
-!! pyog_sh128_crossbow l07 match=0.933
-  SAY: 당신이 매일 팔고 있는 석궁은, 뭐예요?
-  HEARD: 당신이 매일 팔고 있는 석품은 뭐예요?
-  DIFF replace: [고있는석|궁|은뭐예요] -> [품]
-  PAUSE 0.46s at 1.6s
+ok pyog_sh128_crossbow l07 match=1.000
+  SAY: 당신이 매일 팔고 있는 석궁은 뭐예요?
+  HEARD: 당신이 매일 팔고 있는 석궁은 뭐예요?
 
-!! pyog_sh129_whythree l00 match=1.000
+ok pyog_sh129_whythree l00 match=1.000
   SAY: 늘 맞춰 주는 사람 있어요? 그럼 이렇게 한번 물어보세요.
   HEARD: 늘 맞춰주는 사람 있어요? 그럼 이렇게 한번 물어보세요.
-  PAUSE 0.83s at 1.3s
 
-!! pyog_sh129_whythree l01 match=1.000
+ok pyog_sh129_whythree l01 match=1.000
   SAY: 나 왜 이 사람한테 늘 맞춰 주지? <#0.3#>싸우기 싫어서.
   HEARD: 나 왜 이 사람한테 늘 맞춰주지? 싸우기 싫어서
-  PAUSE 0.62s at 2.7s
 
 !! pyog_sh129_whythree l02 match=1.000
   SAY: 싸우는 게 왜 싫은데? <#0.3#>이 관계 잃을까 봐.
   HEARD: 싸우는 게 왜 싫은데 이 관계 잃을까 봐.
-  PAUSE 0.68s at 0.7s
-  PAUSE 0.64s at 2.1s
+  PAUSE 0.68s between [게] and [싫은데]
+  PAUSE 0.51s between [관계] and [봐.]
 
-!! pyog_sh129_whythree l03 match=1.000
-  SAY: 이 관계가 왜 그렇게 소중한데? <#0.3#>누군가랑 편하게 연결돼 있다는 느낌, 그게 좋아서.
-  HEARD: 이 관계가 왜 그렇게 소중한데? 누군가랑 편하게 연결돼 있다는 느낌, 그게 좋아서.
-  PAUSE 0.63s at 1.9s
+ok pyog_sh129_whythree l03 match=1.000
+  SAY: 이 관계가 왜 그렇게 소중한데? <#0.3#>누군가랑 편하게 연결돼 있다는 느낌이 좋아서.
+  HEARD: 이 관계가 왜 그렇게 소중한데? 누군가랑 편하게 연결돼 있다는 느낌이 좋아서.
 
 !! pyog_sh129_whythree l04 match=1.000
-  SAY: 보이죠? 첫 대답은 보통 겉에 있는 이유예요. 세 번 내려가니까, 진짜 원하는 게 나왔어요.
+  SAY: 보이죠? 첫 대답은 보통 겉에 있는 이유예요. 세 번 내려가니까 진짜 원하는 게 나왔어요.
   HEARD: 보이죠? 첫 대답은 보통 겉에 있는 이유예요. 세 번 내려가니까 진짜 원하는 게 나왔어요.
-  PAUSE 0.49s at 0.4s
-  PAUSE 0.42s at 1.8s
-  PAUSE 0.50s at 3.3s
-  PAUSE 0.45s at 5.0s
+  PAUSE 0.50s between [내려가니까] and [원하는]
 
-!! pyog_sh129_whythree l05 match=1.000
-  SAY: 그런데 맞춰 줄수록, 속으로는 더 멀어지는 느낌이라면요? 방식이 원하는 거랑 반대로 가고 있는 거예요.
-  HEARD: 그런데 맞춰줄수록 속으로는 더 멀어지는 느낌이라면요? 방식이 원하는 거랑 반대로 가고 있는 거예요.
-  PAUSE 0.47s at 1.6s
-  PAUSE 0.84s at 3.8s
-  PAUSE 0.45s at 5.6s
+ok pyog_sh129_whythree l05 match=1.000
+  SAY: 그런데 맞춰 줄수록 속으로는 더 멀어지는 느낌이라면요? 방식이 원하는 거랑 반대로 가고 있는 거예요.
+  HEARD: 그런데 맞춰줄수록 속으로는 더 멀어지는 느낌이라면요. 방식이 원하는 거랑 반대로 가고 있는 거예요.
 
 ok pyog_sh129_whythree l06 match=1.000
-  SAY: 그럴 땐, 가끔은 내 마음도 솔직하게 말해 보는 거예요.
+  SAY: 그럴 땐 가끔은 내 마음도 솔직하게 말해 보는 거예요.
   HEARD: 그럴 땐 가끔은 내 마음도 솔직하게 말해보는 거예요.
 
-!! pyog_sh129_whythree l07 match=1.000
-  SAY: 지금 내가 제일 많은 시간을 쓰는 일에도, 한번 물어보세요. 그건 왜?
-  HEARD: 지금 내가 제일 많은 시간을 쓰는 일에도 한번 물어보세요 그건 왜?
-  PAUSE 0.50s at 2.8s
+ok pyog_sh129_whythree l07 match=1.000
+  SAY: 지금 내가 제일 많은 시간을 쓰는 일에도 한번 물어보세요. 그건 왜?
+  HEARD: 지금 내가 제일 많은 시간을 쓰는 일에도 한번 물어보세요. 그건 왜?
 
-!! pyog_sh130_empty l00 match=1.000
-  SAY: 목표를 이뤘어요. 그런데 왜, 금방 허전할까요?
-  HEARD: 목표를 이뤘어요. 그런데 왜 금방 허전할까요?
-  PAUSE 0.69s at 1.0s
-  PAUSE 0.51s at 2.0s
-  PAUSE 0.50s at 2.7s
+!! pyog_sh130_empty l00 match=0.889
+  SAY: 목표를 이뤘어요. 그런데 왜 금방 허전할까요?
+  HEARD: 목표를 잃었어요. 그런데 왜 금방 허전할까요?
+  DIFF replace: [목표를|이뤘|어요그런] -> [잃었]
+  PAUSE 0.56s between [그런데] and [금방]
 
-!! pyog_sh130_empty l01 match=1.000
+ok pyog_sh130_empty l01 match=1.000
   SAY: 열심히 해서 이뤘어요. 돈이든, 목표든, 누군가의 인정이든요.
   HEARD: 열심히 해서 이뤘어요. 돈이든 목표든 누군가의 인정이든요.
-  PAUSE 0.88s at 1.2s
 
-!! pyog_sh130_empty l02 match=1.000
+ok pyog_sh130_empty l02 match=1.000
   SAY: 막상 기쁨은 잠깐이에요. 그러면 또 다음 목표로 달려요.
   HEARD: 막상 기쁨은 잠깐이에요. 그러면 또 다음 목표로 달려요.
-  PAUSE 0.61s at 1.4s
 
 !! pyog_sh130_empty l03 match=1.000
   SAY: 이루는 것 자체가 이유가 되면요, 다 이뤄도 마음이 안 채워질 때가 많아요.
   HEARD: 이루는 것 자체가 이유가 되면요. 다 이뤄도 마음이 안 채워질 때가 많아요.
-  PAUSE 0.45s at 2.5s
+  PAUSE 0.45s between [이뤄도] and [안]
 
-!! pyog_sh130_empty l04 match=1.000
-  SAY: 돈도 그래요. 돈 자체보다, 그 돈으로 살고 싶은 삶이 있잖아요.
+ok pyog_sh130_empty l04 match=1.000
+  SAY: 돈도 그래요. 돈 자체보다 그 돈으로 살고 싶은 삶이 있잖아요.
   HEARD: 돈도 그래요. 돈 자체보다 그 돈으로 살고 싶은 삶이 있잖아요.
-  PAUSE 0.57s at 0.7s
 
-!! pyog_sh130_empty l05 match=1.000
-  SAY: 그래서 다음 목표 전에, 이걸 먼저 물어보세요. <#0.3#>나 이걸로, 어떤 삶을 살고 싶지?
+ok pyog_sh130_empty l05 match=1.000
+  SAY: 그래서 다음 목표 전에 이걸 먼저 물어보세요. <#0.3#>나 이걸로 어떤 삶을 살고 싶지?
   HEARD: 그래서 다음 목표 전에 이걸 먼저 물어보세요. 나 이걸로 어떤 삶을 살고 싶지?
-  PAUSE 0.63s at 3.0s
 
 !! pyog_sh130_empty l06 match=1.000
-  SAY: 그 답을 알면, 같은 목표도 다르게 보여요. 가는 방법도 달라질 수 있어요.
+  SAY: 그 답을 알면 같은 목표도 다르게 보여요. 가는 방법도 달라질 수 있어요.
   HEARD: 그 답을 알면 같은 목표도 다르게 보여요. 가는 방법도 달라질 수 있어요.
-  PAUSE 0.53s at 2.7s
+  PAUSE 0.48s between [알면] and [목표도]
 
-!! pyog_sh130_empty l07 match=1.000
-  SAY: 지금 쫓는 목표, 그걸로 진짜 살고 싶은 삶은 어떤 삶이에요?
-  HEARD: 지금 쫓는 목표 그걸로 진짜 살고 싶은 삶은 어떤 삶이에요?
-  PAUSE 0.49s at 1.1s
+ok pyog_sh130_empty l07 match=1.000
+  SAY: 지금 쫓는 목표로 진짜 살고 싶은 삶은 어떤 삶이에요?
+  HEARD: 지금 쫓는 목표로 진짜 살고 싶은 삶은 어떤 삶이에요?

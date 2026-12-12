@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh128_crossbow",
- "status": "ready-ep042",
+ "status": "built-ep042",
  "hook": "세상이 끝나는데|'석궁 살래?'",
  "hook_size": 92,
  "hook_hi": 1,
@@ -118,5 +118,15 @@
    }
   ],
   "animate": []
- }
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ]
 }

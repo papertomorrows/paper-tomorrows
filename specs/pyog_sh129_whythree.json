@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh129_whythree",
- "status": "ready-ep042-fix2",
+ "status": "ready-ep042-fix3",
  "hook": "늘 맞춰 주는 사람이라면|'왜?'를 세 번",
  "hook_size": 92,
  "hook_hi": 1,
@@ -101,17 +101,17 @@
     "skip": true
    },
    {
-    "skip": true
-   },
-   {
-    "skip": true
-   },
-   {
-    "skip": true
-   },
-   {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, at a dinner table with a friend who is laughing, he is NOT smiling at all, mouth closed and flat, he is turned slightly away gazing out the dark window with heavy lonely sad eyes, emotionally far away from the friend, only water glasses and food on the table, no alcohol",
+    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, sitting alone on a bench at a quiet bus stop at night, seen from a little distance, his head and shoulders in the middle-lower part of the frame with plenty of dark street and streetlights above him, looking down at his clasped hands, a worried anxious face as if afraid of losing someone",
     "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+   },
+   {
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "skip": true
    },
    {
     "skip": true
@@ -121,5 +121,15 @@
    }
   ],
   "animate": []
- }
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ]
 }

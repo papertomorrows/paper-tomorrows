@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh130_empty",
- "status": "ready-ep042-fix1",
+ "status": "built-ep042",
  "hook": "다 이뤘는데|왜 허전할까",
  "hook_size": 92,
  "hook_hi": 1,
@@ -121,5 +121,15 @@
    }
   ],
   "animate": []
- }
+ },
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ]
 }

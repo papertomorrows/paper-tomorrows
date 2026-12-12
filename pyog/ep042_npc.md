@@ -1,6 +1,8 @@
 <!-- section: hook | stock: no | ai: @man the young Korean man with a neat black two-block haircut, clean-shaven, in a heather grey crewneck sweatshirt over a white t-shirt, rushing through a crowded subway station transfer corridor in the evening, tired face, bag on shoulder, everyone hurrying around him, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
 열심히 사는데, 왜 제자리 같을까요?
-하루 종일 바빠요. 근데 밤에 누우면, 오늘 나 뭐 했지? 싶을 때 있잖아요.
+하루 종일 바빠요. 
+<!-- section: hook_a2 | stock: no -->
+근데 밤에 누우면, 오늘 나 뭐 했지? 싶을 때 있잖아요.
 그럴 때 누가 딱 이렇게 물어보면요. 그거, 왜 하는 거야?
 음… 말문이 막혀요.
 
@@ -13,7 +15,7 @@ NPC, 아시죠? 게임에서 정해진 대사만 반복하는 캐릭터요.
 물론 이 말, 사람을 깎아내린다고 비판도 많이 받았어요. 그래서 오늘은 남을 NPC라고 부르자는 게 아니에요. 이 비유 안에 숨은 질문 하나만 꺼내 볼 거예요.
 나는 지금 이걸, 왜 하고 있지?
 
-<!-- section: hook_d | visuals: sunrise city skyline, morning light window | ai: @man the young Korean man with a neat black two-block haircut, clean-shaven, in a heather grey crewneck sweatshirt over a white t-shirt, opening the window of his small apartment at sunrise, soft golden light on his face, a hopeful clear look, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
+<!-- section: hook_d | stock: no| ai: @man the young Korean man with a neat black two-block haircut, clean-shaven, in a heather grey crewneck sweatshirt over a white t-shirt, opening the window of his small apartment at sunrise, soft golden light on his face, a hopeful clear look, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
 일 얘기만이 아니에요. 아무 생각 없이 폰 여는 순간부터, 몇 년씩 매달려 온 큰일까지 다예요.
 이 질문에 답할 수 있으면요, 쓸데없이 새던 시간이랑 에너지가 줄어요. 내가 진짜 원하는 쪽으로 방향이 잡히기 시작해요. 그게 NPC가 아니라, 내 게임의 플레이어로 사는 거예요.
 오늘은 이걸 내 삶에 바로 넣는 법을 알려 드릴게요. 특히 영혼의 기분 살피는 법은, 어떤 선택 앞에서든 바로 써먹을 수 있어요.
@@ -34,7 +36,7 @@ NPC, 아시죠? 게임에서 정해진 대사만 반복하는 캐릭터요.
 <!-- section: b1 | visuals: morning commute street walking, crosswalk people walking | title: 혹시 나도 석궁을 팔고 있진 않을까 | ai: @man the young Korean man with a neat black two-block haircut, clean-shaven, in a heather grey crewneck sweatshirt over a white t-shirt, brushing his teeth half asleep in a small bright bathroom in the morning, hair messy, eyes half closed, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
 아, 그 전에 하나만 짚고 갈게요. 우리 다 많은 걸 자동으로 하잖아요. 양치할 때 생각 안 해요. 늘 가던 길도 그냥 걸어요. 그건 자연스러운 거예요. 모든 걸 하나하나 따지면서 살 순 없으니까요.
 
-<!-- section: b2 | visuals: subway train night city, city lights timelapse | ai: @man the young Korean man with a neat black two-block haircut, clean-shaven, in a heather grey crewneck sweatshirt over a white t-shirt, sitting on a subway seat late at night, head leaning on the window, eyes closed, exhausted, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
+<!-- section: b2 | stock: no| ai: @man the young Korean man with a neat black two-block haircut, clean-shaven, in a heather grey crewneck sweatshirt over a white t-shirt, sitting on a subway seat late at night, head leaning on the window, eyes closed, exhausted, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
 이유를 잊고 사는 것도, 게을러서가 아닐 때가 많아요. 너무 바빠서, 너무 지쳐서, 오늘 하루 버티는 것만으로도 벅찰 때 있잖아요. 그럴 땐 마음이 에너지를 아끼려고, 알아서 자동 모드를 켜 두기도 해요.
 다만요, 아무리 작은 일이라도 한 번쯤은 왜 하는지 봐 줄 필요가 있어요. 시간이랑 에너지를 많이 쓰는 일이면 더더욱요. 자동 모드가 너무 길어지면, 이유가 점점 흐려지거든요.
 그럼 내가 지금 자동 모드인지, 어떻게 알 수 있을까요? 신호가 세 가지 있어요. 하나씩 들으면서, 나는 어떤지 한번 체크해 보세요.
@@ -43,7 +45,7 @@ NPC, 아시죠? 게임에서 정해진 대사만 반복하는 캐릭터요.
 첫 번째. 왜 하냐고 물으면, "그냥"이 먼저 나와요.
 원래 하던 거니까. 다들 하니까. 해야 하니까. 진짜 이유보다 이런 말이 먼저 튀어나와요.
 
-<!-- section: b4 | visuals: city timelapse day to night, clouds timelapse | ai: @man the young Korean man with a neat black two-block haircut, clean-shaven, in a heather grey crewneck sweatshirt over a white t-shirt, sitting at his desk staring at a plain silver laptop with no logo, rubbing his forehead in frustration, the same thing not working again, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
+<!-- section: b4 | stock: no| ai: @man the young Korean man with a neat black two-block haircut, clean-shaven, in a heather grey crewneck sweatshirt over a white t-shirt, sitting at his desk staring at a plain silver laptop with no logo, rubbing his forehead in frustration, the same thing not working again, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->
 두 번째. 상황은 바뀌었는데, 방식은 그대로예요.
 세상도 바뀌어요. 내 주변도, 나 자신도 계속 바뀌어요. 예전엔 통하던 방식이, 지금은 안 통할 수도 있어요. 그런데도 몇 년째 같은 방식 그대로예요. 잘 안 되는데도, 왜 안 되는지는 안 들여다본 채로요.
 
@@ -65,7 +67,7 @@ NPC, 아시죠? 게임에서 정해진 대사만 반복하는 캐릭터요.
 셋째, 이걸 통해서 뭘 경험하고 싶은지.
 넷째, 지금 상황이 어떤지.
 
-<!-- section: c2 | visuals: galaxy stars night sky, sunlight through trees -->
+<!-- section: c2 | stock: no -->
 셋째가 좀 낯설 수 있어요. 이 채널에서 늘 하는 얘기가 있잖아요. 이 삶은, 내 영혼이 직접 고른 게임이라고요. 영혼은 뭔가를 경험해 보고 싶어서 이 게임을 골랐어요. 그러니까 일을 하는 것도, 사람을 만나는 것도, 결국은 뭔가를 경험하려고 하는 거예요. 돈 버는 것도 마찬가지예요. 돈 자체보다, 그 돈으로 살고 싶은 삶이 있잖아요. 그게 경험이에요.
 
 <!-- section: c3 | visuals: road fork aerial, changing seasons | ai: @man the young Korean man with a neat black two-block haircut, clean-shaven, in a heather grey crewneck sweatshirt over a white t-shirt, standing at a fork in a park path in autumn, looking calmly at the two directions, choosing a different way, cinematic photoreal film still, young Korean life, natural light, subtle film grain, shallow depth of field -->

@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh129_whythree",
- "status": "ready-ep042",
+ "status": "ready-ep042-fix1",
  "hook": "늘 맞춰 주는 사람이라면|'왜?'를 세 번",
  "hook_size": 92,
  "hook_hi": 1,
@@ -19,7 +19,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "늘 맞춰 주는 사람 있어요? 그럼 이렇게 한번 물어보세요.",
-    "caption": "늘 맞춰 주는 사람 있어요? 그럼 이렇게 한번 물어보세요."
+    "caption": "늘 맞춰 주는 사람 있어요? 그럼 이렇게 한번 물어보세요.",
+    "skip": true
    },
    {
     "name": "l01",
@@ -28,7 +29,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "나 왜 이 사람한테 늘 맞춰 주지? <#0.3#>싸우기 싫어서.",
-    "caption": "나 왜 이 사람한테 늘 맞춰 주지? 싸우기 싫어서."
+    "caption": "나 왜 이 사람한테 늘 맞춰 주지? 싸우기 싫어서.",
+    "skip": true
    },
    {
     "name": "l02",
@@ -37,7 +39,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "싸우는 게 왜 싫은데? <#0.3#>이 관계 잃을까 봐.",
-    "caption": "싸우는 게 왜 싫은데? 이 관계 잃을까 봐."
+    "caption": "싸우는 게 왜 싫은데? 이 관계 잃을까 봐.",
+    "skip": true
    },
    {
     "name": "l03",
@@ -46,7 +49,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "이 관계가 왜 그렇게 소중한데? <#0.3#>누군가랑 편하게 연결돼 있다는 느낌, 그게 좋아서.",
-    "caption": "이 관계가 왜 그렇게 소중한데? 누군가랑 편하게 연결돼 있다는 느낌, 그게 좋아서."
+    "caption": "이 관계가 왜 그렇게 소중한데? 누군가랑 편하게 연결돼 있다는 느낌, 그게 좋아서.",
+    "skip": true
    },
    {
     "name": "l04",
@@ -55,7 +59,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "보이죠? 첫 대답은 보통 겉에 있는 이유예요. 세 번 내려가니까, 진짜 원하는 게 나왔어요.",
-    "caption": "보이죠? 첫 대답은 보통 겉에 있는 이유예요. 세 번 내려가니까, 진짜 원하는 게 나왔어요."
+    "caption": "보이죠? 첫 대답은 보통 겉에 있는 이유예요. 세 번 내려가니까, 진짜 원하는 게 나왔어요.",
+    "skip": true
    },
    {
     "name": "l05",
@@ -64,7 +69,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그런데 맞춰 줄수록, 속으로는 더 멀어지는 느낌이라면요? 방식이 원하는 거랑 반대로 가고 있는 거예요.",
-    "caption": "그런데 맞춰 줄수록, 속으로는 더 멀어지는 느낌이라면요? 방식이 원하는 거랑 반대로 가고 있는 거예요."
+    "caption": "그런데 맞춰 줄수록, 속으로는 더 멀어지는 느낌이라면요? 방식이 원하는 거랑 반대로 가고 있는 거예요.",
+    "skip": true
    },
    {
     "name": "l06",
@@ -73,7 +79,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그럴 땐, 가끔은 내 마음도 솔직하게 말해 보는 거예요.",
-    "caption": "그럴 땐, 가끔은 내 마음도 솔직하게 말해 보는 거예요."
+    "caption": "그럴 땐, 가끔은 내 마음도 솔직하게 말해 보는 거예요.",
+    "skip": true
    },
    {
     "name": "l07",
@@ -82,40 +89,35 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "지금 내가 제일 많은 시간을 쓰는 일에도, 한번 물어보세요. 그건 왜?",
-    "caption": "지금 내가 제일 많은 시간을 쓰는 일에도, 한번 물어보세요. 그건 왜?"
+    "caption": "지금 내가 제일 많은 시간을 쓰는 일에도, 한번 물어보세요. 그건 왜?",
+    "skip": true
    }
   ],
   "images": [
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, sitting at a small cafe table across from a friend whose back is to the camera and out of focus, he forces a polite agreeable smile and nods, his own coffee untouched, his shoulders slightly tense, his face clearly visible"
+    "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, sitting on the edge of his bed at night holding his phone, thumb hovering over the screen, tired resigned face, deciding to just go along to avoid an argument",
-    "ref": 0
+    "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, walking alone on a quiet city street at night under streetlights, hands in pockets, looking down, a worried anxious face as if afraid of losing someone",
-    "ref": 0
+    "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, laughing comfortably and genuinely with a friend on a park bench in warm afternoon sunlight, relaxed shoulders, a feeling of easy closeness",
-    "ref": 0
+    "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, sitting at his desk by the window writing in a small notebook, pen paused near his lips, a quiet look of realization",
-    "ref": 0
+    "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, at a casual dinner table with a friend who is talking cheerfully, he smiles politely but his eyes are distant and lonely, a subtle emotional gap between them, only water glasses and food on the table, no alcohol",
-    "ref": 0
+    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, at a casual dinner table with a friend who is laughing and talking, he is not smiling, he looks down at his plate with a faint forced half smile and sad lonely distant eyes, feeling far away from the friend even though they sit together, only water glasses and food on the table, no alcohol",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, sitting across from a friend in a bright cafe, speaking honestly with an open hand gesture, calm sincere face, the friend leaning in and listening attentively",
-    "ref": 0
+    "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, at his desk in the early evening with a plain silver laptop with no logo, he lifts his hands off the keyboard and pauses, looking up thoughtfully as if asking himself why",
-    "ref": 0
+    "skip": true
    }
   ],
   "animate": []

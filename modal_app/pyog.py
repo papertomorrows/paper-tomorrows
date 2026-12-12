@@ -51,14 +51,15 @@ def tts(text: str, voice_id: str, speed: float, lang: str = "Korean", voice_modi
 
 @app.function(image=image, timeout=600, secrets=[KEYS], max_containers=8)
 def transcribe(audio: bytes, lang: str = "ko") -> str:
-    """Speech-to-text of one narration clip, to check what the voice actually said."""
+    """Speech-to-text of one narration clip with word times (JSON), to check what the voice actually said."""
     import fal_client
     url = fal_client.upload(audio, "audio/mpeg")
     last = None
-    for model in ("fal-ai/whisper", "fal-ai/wizper"):
+    for model, extra in (("fal-ai/whisper", {"chunk_level": "word"}), ("fal-ai/whisper", {}), ("fal-ai/wizper", {})):
         try:
-            res = fal_client.subscribe(model, arguments={"audio_url": url, "task": "transcribe", "language": lang})
-            return (res.get("text") or "").strip()
+            res = fal_client.subscribe(model, arguments={"audio_url": url, "task": "transcribe", "language": lang, **extra})
+            words = [(c.get("timestamp") or [None, None], c.get("text", "")) for c in (res.get("chunks") or [])]
+            return json.dumps({"text": (res.get("text") or "").strip(), "words": words}, ensure_ascii=False)
         except Exception as exc:
             last = exc
     return f"ASR_FAILED {str(last)[:200]}"
@@ -77,17 +78,23 @@ def voice_check_report(chunks, sec_names, transcripts, silences_fn):
         for op, a0, a1, b0, b1 in sm.get_opcodes():
             if op != "equal":
                 diffs.append(f"{op}: [{exp[max(0,a0-4):a0]}|{exp[a0:a1]}|{exp[a1:a1+4]}] -> [{g[b0:b1]}]")
-        # pauses: long silences that do not sit on a sentence end
-        ends, pos = [], 0
-        for x in c["sents"]:
-            pos += len(norm(x["say"])); ends.append(pos)
-        n = max(1, len(exp)); bad_p = []
+        # pauses: long silences; which words sit on each side (from word times), and is there punctuation there
+        bad_p = []
+        words = c.get("_words") or []
         for x, y in silences_fn(c["file"], 0.42):
             if x < 0.3 or y > c["d"] - 0.3:
                 continue
-            at = int(n * ((x + y) / 2) / c["d"])
-            if all(abs(at - e) > max(4, n * 0.04) for e in ends):
-                bad_p.append(f"{y - x:.2f}s pause near [{exp[max(0, at - 8):at]}|{exp[at:at + 8]}]")
+            before = [w for (t, w) in words if t and t[1] is not None and t[1] <= x + 0.15]
+            after = [w for (t, w) in words if t and t[0] is not None and t[0] >= y - 0.15]
+            b_w = before[-1].strip() if before else ""; a_w = after[0].strip() if after else ""
+            bw = re.sub(r"[^0-9A-Za-z가-힣]", "", b_w)
+            ok_p = bool(re.search(r"[,.?!…]$", b_w))
+            if not ok_p and bw:
+                # punctuation in the written line right after that word?
+                m = re.search(re.escape(bw[-2:]) + r"[^0-9A-Za-z가-힣\s]*[,.?!…]", c["say"])
+                ok_p = bool(m)
+            if not ok_p or y - x > 0.9:
+                bad_p.append(f"{y - x:.2f}s between [{b_w}] and [{a_w}]")
         flag = ratio < 0.97 or bad_p
         flagged += bool(flag)
         out.append(f"{'!!' if flag else 'ok'} [{sec_names[i]}] match={ratio:.3f}\n  SAY: {c['say']}\n  HEARD: {got}"
@@ -320,15 +327,21 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
     print(f"STEP pace: median {med:.2f} chars/s, adjusted {sum(1 for c in chunks if c['tempo'] != 1.0)}/{len(chunks)}")
     vcheck = ""
     if spec.get("voice_check"):
-        (cache / "asr").mkdir(parents=True, exist_ok=True)
-        need = [c for c in chunks if not (cache / "asr" / (c["file"].stem + ".txt")).exists()]
+        (cache / "asr2").mkdir(parents=True, exist_ok=True)
+        need = [c for c in chunks if not (cache / "asr2" / (c["file"].stem + ".txt")).exists()]
         for c, txt in zip(need, transcribe.map([c["file"].read_bytes() for c in need])):
             if not txt.startswith("ASR_FAILED"):
-                (cache / "asr" / (c["file"].stem + ".txt")).write_text(txt)
+                (cache / "asr2" / (c["file"].stem + ".txt")).write_text(txt)
             else:
                 c["_asr"] = txt
         CACHE.commit()
-        trs = [c.get("_asr") or (cache / "asr" / (c["file"].stem + ".txt")).read_text() for c in chunks]
+        trs = []
+        for c in chunks:
+            raw = c.get("_asr") or (cache / "asr2" / (c["file"].stem + ".txt")).read_text()
+            try:
+                j = json.loads(raw); c["_words"] = j.get("words") or []; trs.append(j.get("text", ""))
+            except Exception:
+                trs.append(raw)
         names = [sec["name"] for sec in sections for _ in sec["chunks"]]
         vcheck = voice_check_report(chunks, names, trs, silences)
         print("STEP " + vcheck.split("\n")[0])

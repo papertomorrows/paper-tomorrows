@@ -14,9 +14,12 @@ def check(audio: bytes, text: str) -> dict:
     import fal_client, tempfile, os
     url = fal_client.upload(audio, "audio/mpeg")
     heard = ""
-    for model in ("fal-ai/whisper", "fal-ai/wizper"):
+    words = []
+    for model, extra in (("fal-ai/whisper", {"chunk_level": "word"}), ("fal-ai/whisper", {}), ("fal-ai/wizper", {})):
         try:
-            heard = (fal_client.subscribe(model, arguments={"audio_url": url, "task": "transcribe", "language": "ko"}).get("text") or "").strip()
+            res = fal_client.subscribe(model, arguments={"audio_url": url, "task": "transcribe", "language": "ko", **extra})
+            heard = (res.get("text") or "").strip()
+            words = [(c.get("timestamp") or [None, None], c.get("text", "")) for c in (res.get("chunks") or [])]
             break
         except Exception as exc:
             heard = f"ASR_FAILED {str(exc)[:150]}"
@@ -28,7 +31,14 @@ def check(audio: bytes, text: str) -> dict:
     st = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r)]
     en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r)]
     os.unlink(f.name)
-    return {"heard": heard, "dur": d, "pauses": [(a, b) for a, b in zip(st, en) if a > 0.3 and b < d - 0.3]}
+    pauses = []
+    for a, b in zip(st, en):
+        if a <= 0.3 or b >= d - 0.3:
+            continue
+        before = [w for (t, w) in words if t and t[1] is not None and t[1] <= a + 0.15]
+        after = [w for (t, w) in words if t and t[0] is not None and t[0] >= b - 0.15]
+        pauses.append((a, b, before[-1].strip() if before else "", after[0].strip() if after else ""))
+    return {"heard": heard, "dur": d, "pauses": pauses}
 
 
 @app.local_entrypoint()
@@ -49,7 +59,12 @@ def main(spec: str):
         diffs = [f"{op}: [{exp[max(0,a0-4):a0]}|{exp[a0:a1]}|{exp[a1:a1+4]}] -> [{got[b0:b1]}]"
                  for op, a0, a1, b0, b1 in difflib.SequenceMatcher(None, exp, got).get_opcodes() if op != "equal"]
         tagged = "<#" in text
-        pauses = [f"{b - a:.2f}s at {a:.1f}s" for a, b in r["pauses"] if not tagged or b - a > 0.6]
+        pauses = []
+        for a, b, bw, aw in r["pauses"]:
+            w = re.sub(r"[^0-9A-Za-z가-힣]", "", bw)
+            ok = bool(re.search(r"[,.?!…]$", bw)) or (w and re.search(re.escape(w[-2:]) + r"[^0-9A-Za-z가-힣\s]*([,.?!…]|<#)", text))
+            if not ok or b - a > 0.9:
+                pauses.append(f"{b - a:.2f}s between [{bw}] and [{aw}]")
         flag = ratio < 0.97 or pauses
         flagged += bool(flag)
         out.append(f"{'!!' if flag else 'ok'} {sid} {name} match={ratio:.3f}\n  SAY: {text}\n  HEARD: {r['heard']}"

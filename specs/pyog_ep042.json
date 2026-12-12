@@ -940,7 +940,7 @@
  "id": "pyog_ep042",
  "script": "pyog/ep042_npc.md",
  "seed": 342,
- "status": "ready-ep042-full5",
+ "status": "ready-ep042-full6",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -981,15 +981,15 @@
   },
   {
    "at": "첫 번째, 작은 순간엔",
-   "text": "1. 3초 멈추기"
+   "text": "첫 번째, 3초 멈추기"
   },
   {
    "at": "두 번째, 시간이랑 에너지를",
-   "text": "2. \"왜?\" 세 번 묻기"
+   "text": "두 번째, \"왜?\" 세 번 묻기"
   },
   {
    "at": "네 번째, 방법을 점검해요",
-   "text": "4. 방법 점검하기"
+   "text": "네 번째, 방법 점검하기"
   }
  ],
  "short_media": {

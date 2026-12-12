@@ -275,3 +275,10 @@ Write the first draft this way so fewer revision rounds are needed:
 ## EP046 (보류): 지금 당장은 좋은 일인지 나쁜 일인지 알 수 없는 것들
 - 사용자 지정 주제 (참고 글 없음). 핵심: 지금 일어난 일이 당장 좋은 일인지 나쁜 일인지는 지금 알 수 없다는 것 (선택으로 흐름이 바뀐다는 의미가 아님 — 사용자 정정).
 - 대본 전에 본인 경험·관점 먼저 물어볼 것.
+
+## EP042 NPC 모드 (2026-12-12)
+- 대본 최종: /mnt/user-data/outputs/EP042/EP042_NPC모드_대본_최종.txt (v6), 롱폼 md pyog/ep042_npc.md
+- 쇼츠: sh128_crossbow(석궁 살래), sh129_whythree(왜 세 번), sh130_empty(다 이뤘는데 허전) — line_vis 꼭 넣기(없으면 이미지가 대사와 안 맞음)
+- 새 주인공: 20대 후반 남성, 회색 맨투맨 (sh129 img_00 기준). 석궁 상점 주인 sh128 img_00
+- 새 배경음악: outputs/shorts/music_ep042_lofi/music.mp3 (Stable Audio, 밝은 로파이) — 다음 편은 또 새 곡
+- 무료 그래픽: tools/gfx_ep042.py (four/timer/ladder/compare). 롱폼에서 영상 클립은 max_hold(9.5s) 넘으면 처음부터 다시 재생되므로 섹션을 짧게 나눌 것

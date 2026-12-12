@@ -1,7 +1,7 @@
 """EP042 free motion graphics (1920x1080, 30 fps) on a blurred, dimmed episode still.
 usage: gfx_ep042.py MODE background.jpg out.mp4 [seconds]
 MODE: four (what a player knows), timer (3-second pause), ladder (why x3), compare (soul-mood two sentences)"""
-import subprocess, sys
+import os, subprocess, sys
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
@@ -165,7 +165,7 @@ def frames():
 
 
 p = subprocess.Popen(["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}",
-                      "-r", str(FPS), "-i", "-", "-vf", "fade=t=in:d=0.4,fade=t=out:st=%.2f:d=0.4" % (SEC - 0.4),
+                      "-r", str(FPS), "-i", "-", "-vf", ("null" if os.environ.get("NOFADE") else "fade=t=in:d=0.4,fade=t=out:st=%.2f:d=0.4" % (SEC - 0.4)),
                       "-c:v", "libx264", "-preset", "veryfast", "-crf", "18", "-pix_fmt", "yuv420p", OUT], stdin=subprocess.PIPE)
 for fr in frames():
     p.stdin.write(fr.convert("RGB").tobytes())

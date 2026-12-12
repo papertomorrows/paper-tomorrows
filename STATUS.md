@@ -282,4 +282,4 @@ Write the first draft this way so fewer revision rounds are needed:
 - 새 주인공: 20대 후반 남성, 회색 맨투맨 (sh129 img_00 기준). 석궁 상점 주인 sh128 img_00
 - 새 배경음악: outputs/shorts/music_ep042_lofi/music.mp3 (Stable Audio, 밝은 로파이) — 다음 편은 또 새 곡
 - 무료 그래픽: tools/gfx_ep042.py (four/timer/ladder/compare). 롱폼에서 영상 클립은 max_hold(9.5s) 넘으면 처음부터 다시 재생되므로 섹션을 짧게 나눌 것
-- 업로드 정리는 앞으로 파일 하나에 롱폼+쇼츠 전부: 롱폼 제목/설명란(소개+챕터+출처+해시태그를 한 블록으로 복사 가능)/태그/고정댓글, 쇼츠마다 제목/설명(출처 포함)/태그. 출처=Pixabay 링크 전부(pixabay_credits.txt), 인용 기사 URL, AI 이미지·음악 표기
+- 업로드 정리는 앞으로 파일 하나에 롱폼+쇼츠 전부: 롱폼 제목/설명란(소개+챕터+출처+해시태그를 한 블록으로 복사 가능)/태그/고정댓글, 쇼츠마다 제목/설명(출처 포함)/태그. 출처=Pixabay는 "영상 일부: Pixabay" 한 줄만(링크 나열 X), 인용 기사 URL, AI 이미지·음악 표기

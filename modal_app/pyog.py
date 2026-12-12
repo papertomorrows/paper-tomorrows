@@ -49,6 +49,52 @@ def tts(text: str, voice_id: str, speed: float, lang: str = "Korean", voice_modi
     return requests.get(res["audio"]["url"], timeout=120).content
 
 
+@app.function(image=image, timeout=600, secrets=[KEYS], max_containers=8)
+def transcribe(audio: bytes, lang: str = "ko") -> str:
+    """Speech-to-text of one narration clip, to check what the voice actually said."""
+    import fal_client
+    url = fal_client.upload(audio, "audio/mpeg")
+    last = None
+    for model in ("fal-ai/whisper", "fal-ai/wizper"):
+        try:
+            res = fal_client.subscribe(model, arguments={"audio_url": url, "task": "transcribe", "language": lang})
+            return (res.get("text") or "").strip()
+        except Exception as exc:
+            last = exc
+    return f"ASR_FAILED {str(last)[:200]}"
+
+
+def voice_check_report(chunks, sec_names, transcripts, silences_fn):
+    """Compare what was said with what was written; list mismatches and long pauses inside sentences."""
+    import difflib
+    norm = lambda t: re.sub(r"[^0-9A-Za-z가-힣]", "", re.sub(r"<#[\d.]+#>", "", t))
+    out, flagged = [], 0
+    for i, (c, got) in enumerate(zip(chunks, transcripts)):
+        exp = norm(c["say"]); g = norm(got)
+        ratio = difflib.SequenceMatcher(None, exp, g).ratio() if exp else 1.0
+        diffs = []
+        sm = difflib.SequenceMatcher(None, exp, g)
+        for op, a0, a1, b0, b1 in sm.get_opcodes():
+            if op != "equal":
+                diffs.append(f"{op}: [{exp[max(0,a0-4):a0]}|{exp[a0:a1]}|{exp[a1:a1+4]}] -> [{g[b0:b1]}]")
+        # pauses: long silences that do not sit on a sentence end
+        ends, pos = [], 0
+        for x in c["sents"]:
+            pos += len(norm(x["say"])); ends.append(pos)
+        n = max(1, len(exp)); bad_p = []
+        for x, y in silences_fn(c["file"], 0.42):
+            if x < 0.3 or y > c["d"] - 0.3:
+                continue
+            at = int(n * ((x + y) / 2) / c["d"])
+            if all(abs(at - e) > max(4, n * 0.04) for e in ends):
+                bad_p.append(f"{y - x:.2f}s pause near [{exp[max(0, at - 8):at]}|{exp[at:at + 8]}]")
+        flag = ratio < 0.97 or bad_p
+        flagged += bool(flag)
+        out.append(f"{'!!' if flag else 'ok'} [{sec_names[i]}] match={ratio:.3f}\n  SAY: {c['say']}\n  HEARD: {got}"
+                   + "".join(f"\n  DIFF {d}" for d in diffs[:12]) + "".join(f"\n  PAUSE {b}" for b in bad_p))
+    return f"voice check: {flagged}/{len(chunks)} clips flagged\n\n" + "\n\n".join(out)
+
+
 @app.function(image=image, timeout=600, secrets=[KEYS], max_containers=4)
 def tts_eleven(text: str, voice_id: str, settings: dict) -> bytes:
     import os
@@ -210,6 +256,8 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
         sec["chunks"], cur = [], []
         for s in sec["sentences"]:
             sp = s.get("raw", s["text"])
+            if spec.get("spoken_clean"):  # quotes make the voice stop before/after the quoted word: speak without them
+                sp = re.sub(r"[\"“”‘’]", "", sp).replace("…", ".").replace("  ", " ")
             for a_, b_ in sorted(say_map.items(), key=lambda kv: -len(kv[0])):  # longest first
                 # never touch a number inside a bigger number ("2년" must not hit "2012년")
                 pat = (r"(?<![0-9])" if a_[:1].isdigit() else "") + re.escape(a_)
@@ -270,6 +318,22 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
         c["tempo"] = round(a_ * float(spec.get("tempo", 0.93)), 3)  # longform reads a little slower overall
     voice_lines = [f"median {med:.2f} chars/s"] + [f"{c['rate']:.2f}\t{c['tempo']}\t{c['say'][:50]}" for c in chunks]
     print(f"STEP pace: median {med:.2f} chars/s, adjusted {sum(1 for c in chunks if c['tempo'] != 1.0)}/{len(chunks)}")
+    vcheck = ""
+    if spec.get("voice_check"):
+        (cache / "asr").mkdir(parents=True, exist_ok=True)
+        need = [c for c in chunks if not (cache / "asr" / (c["file"].stem + ".txt")).exists()]
+        for c, txt in zip(need, transcribe.map([c["file"].read_bytes() for c in need])):
+            if not txt.startswith("ASR_FAILED"):
+                (cache / "asr" / (c["file"].stem + ".txt")).write_text(txt)
+            else:
+                c["_asr"] = txt
+        CACHE.commit()
+        trs = [c.get("_asr") or (cache / "asr" / (c["file"].stem + ".txt")).read_text() for c in chunks]
+        names = [sec["name"] for sec in sections for _ in sec["chunks"]]
+        vcheck = voice_check_report(chunks, names, trs, silences)
+        print("STEP " + vcheck.split("\n")[0])
+        if spec.get("voice_only"):
+            return {"voicecheck": vcheck}
 
     def split_times(c, flags=None):
         """(start, end) of each sentence inside a clip, in the clip's own (un-stretched) time.
@@ -859,7 +923,7 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
          "-movflags", "+faststart", str(final)], timeout=2700)
     credit_lines = [f"{sec['name']}: " + ", ".join(credits.get(c, str(c)) for c in sec.get("stock_ids", []))
                     for sec in sections]
-    return {"video": final.read_bytes(), "srt": "\n".join(srt), "credits": "\n".join(credit_lines),
+    return {"video": final.read_bytes(), "srt": "\n".join(srt), "credits": "\n".join(credit_lines), "voicecheck": vcheck,
             "report": {"duration": round(total, 1), "sentences": len(events), "clips": len(clip_files),
                        "ai_fallbacks": fallbacks, "own_images_new": len(own_new), "short_clips_reused": reused_total[0], "anims_new": anims_new[0],
                        "chars": sum(len(e[2]) for e in events)}}
@@ -879,6 +943,12 @@ def main(spec: str):
     r = produce.remote(s, md, music)
     out = pathlib.Path("outputs/longform") / s["id"]
     out.mkdir(parents=True, exist_ok=True)
+    if "video" not in r and "voicecheck" in r:
+        (out / "voice_check.txt").write_text(r["voicecheck"])
+        print(f"SHORT OK id={s['id']} voicecheck " + r["voicecheck"].split(chr(10))[0])
+        return
+    if r.get("voicecheck"):
+        (out / "voice_check.txt").write_text(r["voicecheck"])
     if "preview" in r:
         (out / "preview.jpg").write_bytes(r["preview"])
         (out / "picks.txt").write_text(r["picks"])

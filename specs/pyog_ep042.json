@@ -936,7 +936,7 @@
  "id": "pyog_ep042",
  "script": "pyog/ep042_npc.md",
  "seed": 342,
- "status": "ready-ep042-full2",
+ "status": "ready-ep042-voicecheck1",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -951,12 +951,12 @@
  },
  "key_lines": [
   {
-   "at": "딱 하나예요",
+   "at": "끝난다고 말해 줘도",
    "text": "\"석궁 살래?\"",
    "hold": 2.0
   },
   {
-   "at": "나는 지금 이걸, 왜 하고 있지",
+   "at": "나는 지금 이걸 왜 하고 있지",
    "text": "나는 지금 이걸,\\N왜 하고 있지?",
    "hold": 2.0
   },
@@ -1098,11 +1098,11 @@
   "3초": "삼 초",
   "NPC": "엔피씨",
   "SNS": "에스엔에스",
-  "삶을": "살믈",
-  "삶은": "살믄",
-  "삶이": "살미",
-  "삶 쪽": "삼 쪽"
+  "왜?를": "왜를"
  },
  "short_crop_y": 0.2,
- "short_pan": 0.2
+ "short_pan": 0.2,
+ "spoken_clean": true,
+ "voice_check": true,
+ "voice_only": true
 }

@@ -12,8 +12,11 @@ FPS, N = 30, int(SEC * 30)
 VERT = H > W
 PEN = "assets/fonts/NanumPenScript-Regular.ttf"
 GAE = "assets/fonts/Gaegu-Bold.ttf"
-INK = (43, 38, 34, 255)
-RED = (214, 92, 70, 255)
+DARKINK = (43, 38, 34, 255)
+LIGHT = (246, 238, 222, 255)
+# dark desk background so white captions stay readable; paper objects keep dark ink
+INK = LIGHT if MODE in ("timeline", "door_close", "door_open", "levelup", "three", "three1", "three2", "three3") else DARKINK
+RED = (238, 116, 92, 255) if INK == LIGHT else (214, 92, 70, 255)
 YEL = (255, 206, 84, 150)
 SS = 2  # supersample for smooth strokes
 TS = 1.0 if H > W else 1.4  # landscape text scale
@@ -26,12 +29,12 @@ else:
 
 def paper():
     rng = np.random.default_rng(7)
-    base = np.zeros((H, W, 3), np.float32) + np.array([243, 235, 221], np.float32)
+    base = np.zeros((H, W, 3), np.float32) + np.array([46, 41, 37], np.float32)
     n = rng.normal(0, 1, (H // 4, W // 4)).astype(np.float32)
     n = np.asarray(Image.fromarray(((n * 20) + 128).clip(0, 255).astype(np.uint8)).resize((W, H), Image.BICUBIC), np.float32) - 128
-    base += n[..., None] * 0.35
+    base += n[..., None] * 0.18
     yy, xx = np.mgrid[0:H, 0:W]
-    v = 1 - 0.22 * (((xx - W / 2) / (W / 1.3)) ** 2 + ((yy - H / 2) / (H / 1.3)) ** 2)
+    v = 1 - 0.30 * (((xx - W / 2) / (W / 1.3)) ** 2 + ((yy - H / 2) / (H / 1.3)) ** 2)
     base *= v[..., None]
     return Image.fromarray(base.clip(0, 255).astype(np.uint8)).convert("RGBA")
 
@@ -159,7 +162,7 @@ def door(c, cx, by, dw, dh, openness, glow, seed):
     fx = x0 + dw * sx
     persp = 40 * openness
     panel = [(x0, by), (x0, y0), (fx, y0 - persp), (fx, by + persp)]
-    c.d.polygon([(x * SS, y * SS) for x, y in panel], fill=(232, 216, 190, 255))
+    c.d.polygon([(x * SS, y * SS) for x, y in panel], fill=(122, 92, 68, 255) if INK == LIGHT else (232, 216, 190, 255))
     c.line(panel + [panel[0]], 1, w=6, seed=seed + 2)
     kx = x0 + (fx - x0) * 0.85
     c.d.ellipse([(kx - 10) * SS, (by - dh * .48 - 10) * SS, (kx + 10) * SS, (by - dh * .48 + 10) * SS], fill=INK)
@@ -239,8 +242,9 @@ def draw(i):
             if k < 2:
                 arrow(c, (x + 105, ys), (xs[k + 1] - 105, ys), ease((t - t0 - .55) / .55), 80 + k)
         if t > 4.4:
-            c.marker(xs[2] - 130, ys + 152, xs[2] + 130, ease((t - 4.4) / .5), h=58)
-            c.text((xs[2], ys + 150), labels[2], 54 if VERT else 60, col=RED)
+            hw = c.tw(labels[2], 54 if VERT else 60) / 2 + 16
+            c.marker(xs[2] - hw, ys + 152, xs[2] + hw, ease((t - 4.4) / .5), h=58 * TS, col=(255, 206, 84, 235) if INK == LIGHT else YEL)
+            c.text((xs[2], ys + 150), labels[2], 54 if VERT else 60, col=DARKINK if INK == LIGHT else RED)
     elif MODE in ("door_close", "door_open"):
         dh = 500 if VERT else 640
         dcx = cx if VERT else cx - 260

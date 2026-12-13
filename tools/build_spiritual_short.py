@@ -66,7 +66,7 @@ def main(spec_path, out, music=None):
         tp = 1.0
         if spec.get("even_pace", True) and med and n >= 5:
             if r > med * 1.06:
-                tp = max(0.86, med / r)
+                tp = max(spec.get("min_tempo", 0.86), med / r)
             elif spec.get("pace_speedup", False) and r < med * 0.88:
                 tp = min(1.06, med / r)
         d = dur(f_) / tp

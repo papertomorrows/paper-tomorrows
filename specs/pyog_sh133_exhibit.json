@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh133_exhibit",
- "status": "ready-ep046-redraw1",
+ "status": "ready-ep046-voice2",
  "hook": "약속이 취소됐다면|오히려 잘된 걸 수도",
  "hook_size": 92,
  "hook_hi": 1,
@@ -58,9 +58,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "그런데 같은 그림 앞에 오래 서 있던 사람이 있었어요. 어쩌다 말을 텄는데 이야기가 끊이질 않았어요.",
-    "caption": "그런데 같은 그림 앞에 오래 서 있던 사람이 있었어요. 어쩌다 말을 텄는데 이야기가 끊이질 않았어요.",
-    "skip": true
+    "text": "그런데 같은 그림 앞에 오래 서 있던 사람이 있었어요. 어쩌다 이야기를 나누게 됐는데 대화가 끊이질 않았어요.",
+    "caption": "그런데 같은 그림 앞에 오래 서 있던 사람이 있었어요. 어쩌다 이야기를 나누게 됐는데 대화가 끊이질 않았어요."
    },
    {
     "name": "l03",
@@ -124,23 +123,22 @@
     "skip": true
    },
    {
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh133_exhibit/img_02.jpg",
-    "prompt": "Months later, the same woman and the same young man from the reference walk side by side along the Han river park at golden hour, laughing warmly together, three-quarter front angle, both arms relaxed at their sides, warm sunset light, river and city in the soft background."
-   },
-   {
     "skip": true
    },
    {
     "skip": true
    },
    {
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh133_exhibit/img_00.jpg",
-    "prompt": "At night she sits on the floor of her small apartment leaning against the wall beside a big window with blurry city lights, knees up, holding a plain ceramic mug of tea with both hands, looking out the window with a quiet thoughtful expression, soft warm lamp light from the side, the mug does not glow."
+    "skip": true
+   },
+   {
+    "skip": true
    },
    {
     "skip": true
    }
   ],
   "animate": []
- }
+ },
+ "min_tempo": 0.93
 }

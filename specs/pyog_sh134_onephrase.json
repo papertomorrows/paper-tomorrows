@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh134_onephrase",
- "status": "ready-ep046-assets",
+ "status": "ready-ep046-voice2",
  "hook": "안 좋은 일이 생기면|이 한 마디를 붙이세요",
  "hook_size": 92,
  "hook_hi": 1,
@@ -39,7 +39,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "안 좋은 일이 생기면 우리는 바로 결론부터 내려요. 망했다. 끝났다.",
-    "caption": "안 좋은 일이 생기면 우리는 바로 결론부터 내려요. 망했다. 끝났다."
+    "caption": "안 좋은 일이 생기면 우리는 바로 결론부터 내려요. 망했다. 끝났다.",
+    "skip": true
    },
    {
     "name": "l01",
@@ -48,7 +49,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "이 결론이 나오는 순간 마음의 문이 닫혀요.",
-    "caption": "이 결론이 나오는 순간 마음의 문이 닫혀요."
+    "caption": "이 결론이 나오는 순간 마음의 문이 닫혀요.",
+    "skip": true
    },
    {
     "name": "l02",
@@ -57,7 +59,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그럴 땐 먼저 지금 마음을 그대로 느껴 보세요. 속상하면 속상한 대로 화나면 화나는 대로요.",
-    "caption": "그럴 땐 먼저 지금 마음을 그대로 느껴 보세요. 속상하면 속상한 대로 화나면 화나는 대로요."
+    "caption": "그럴 땐 먼저 지금 마음을 그대로 느껴 보세요. 속상하면 속상한 대로 화나면 화나는 대로요.",
+    "skip": true
    },
    {
     "name": "l03",
@@ -66,7 +69,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "괜찮은 척 덮어 버리면 그 감정은 사라지지 않고 안에 쌓여요.",
-    "caption": "괜찮은 척 덮어 버리면 그 감정은 사라지지 않고 안에 쌓여요."
+    "caption": "괜찮은 척 덮어 버리면 그 감정은 사라지지 않고 안에 쌓여요.",
+    "skip": true
    },
    {
     "name": "l04",
@@ -84,7 +88,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "이 한 마디가 닫힌 문을 살짝 열어 줘요.",
-    "caption": "이 한 마디가 닫힌 문을 살짝 열어 줘요."
+    "caption": "이 한 마디가 닫힌 문을 살짝 열어 줘요.",
+    "skip": true
    },
    {
     "name": "l06",
@@ -93,7 +98,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "마음이 조금 가라앉으면 이렇게도 말해 보세요. <#0.3#>와~ 또 얼마나 좋은 일이 생기려고 이러지?",
-    "caption": "마음이 조금 가라앉으면 이렇게도 말해 보세요. 와~ 또 얼마나 좋은 일이 생기려고 이러지?"
+    "caption": "마음이 조금 가라앉으면 이렇게도 말해 보세요. 와~ 또 얼마나 좋은 일이 생기려고 이러지?",
+    "skip": true
    },
    {
     "name": "l07",
@@ -102,24 +108,16 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "처음엔 안 믿겨도 괜찮아요. 닫힌 문 말고 새로 열린 문이 보이기 시작할 수 있어요.",
-    "caption": "처음엔 안 믿겨도 괜찮아요. 닫힌 문 말고 새로 열린 문이 보이기 시작할 수 있어요."
+    "caption": "처음엔 안 믿겨도 괜찮아요. 닫힌 문 말고 새로 열린 문이 보이기 시작할 수 있어요.",
+    "skip": true
    }
   ],
   "images": [
    {
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh133_exhibit/img_00.jpg",
-    "prompt": "She sits alone on outdoor concrete steps in front of a building on a grey overcast day, head lowered, eyes down, upset and discouraged, both hands resting on her knees, a long beige coat over the sweater."
-   },
-   {
     "skip": true
    },
    {
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh133_exhibit/img_00.jpg",
-    "prompt": "She sits cross-legged on her bed in a dim calm bedroom, eyes gently closed, taking a slow deep breath, one hand resting flat on her chest, the other hand resting on her knee, soft morning window light, peaceful but tender expression."
-   },
-   {
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh133_exhibit/img_00.jpg",
-    "prompt": "She lies in bed at night under a thick duvet pulled up to her chin, eyes open, staring at the ceiling, tired heavy expression, arms hidden under the duvet, dim blue night light."
+    "skip": true
    },
    {
     "skip": true
@@ -128,14 +126,19 @@
     "skip": true
    },
    {
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh133_exhibit/img_00.jpg",
-    "prompt": "At night she stands by her kitchen window holding a plain mug with both hands, a small amused hopeful smile as if saying something to herself, warm lamp light, city lights outside."
+    "skip": true
    },
    {
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh133_exhibit/img_00.jpg",
-    "prompt": "Seen from behind at a slight angle, she opens her front door and steps out into bright warm morning light, one hand on the door handle, the other relaxed at her side, sunlight pouring in, hopeful mood, long beige coat."
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "skip": true
    }
   ],
   "animate": []
- }
+ },
+ "min_tempo": 0.93
 }

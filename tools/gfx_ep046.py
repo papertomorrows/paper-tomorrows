@@ -16,6 +16,7 @@ INK = (43, 38, 34, 255)
 RED = (214, 92, 70, 255)
 YEL = (255, 206, 84, 150)
 SS = 2  # supersample for smooth strokes
+TS = 1.0 if H > W else 1.4  # landscape text scale
 # content box: shorts keep clear of the hook (top) and captions (lower middle)
 if VERT:
     BX, BY, BW, BH = 40, 470, 1000, 690
@@ -86,7 +87,7 @@ class C:
         if frac <= 0 or alpha <= 0:
             return
         k = max(0, int(round(len(txt) * min(1, frac))))
-        f = ImageFont.truetype(font, int(size * SS * (1.3 if font == PEN else 1)))
+        f = ImageFont.truetype(font, int(size * TS * SS * (1.3 if font == PEN else 1)))
         full = s.d.textbbox((0, 0), txt, font=f)
         x, y = xy[0] * SS, xy[1] * SS
         if anchor == "mm":
@@ -95,7 +96,7 @@ class C:
         s.d.text((x, y), txt[:k], font=f, fill=c, anchor="lm")
 
     def tw(s, txt, size, font=PEN):
-        f = ImageFont.truetype(font, int(size * SS * (1.3 if font == PEN else 1)))
+        f = ImageFont.truetype(font, int(size * TS * SS * (1.3 if font == PEN else 1)))
         b = s.d.textbbox((0, 0), txt, font=f)
         return (b[2] - b[0]) / SS
 
@@ -192,20 +193,20 @@ def draw(i):
         a = min(1, max(0, (t - T) / 0.7))
         sx = math.cos(a * math.pi)
         front = sx >= 0
-        w, h = (620, 520) if VERT else (700, 560)
+        w, h = (620, 520) if VERT else (900, 700)
         card(c, cx, cy, w, h, sx, (255, 251, 242, 255) if front else (255, 240, 208, 255))
         if abs(sx) > 0.15:
             al = min(1, abs(sx) * 1.4)
             if front:
-                c.text((cx, cy - 170), "그때는", 64, alpha=al * ease(t * 2))
+                c.text((cx, cy - (170 if VERT else 240)), "그때는", 64, alpha=al * ease(t * 2))
                 face(c, cx, cy - 10, 95, "sad", min(1, t / 1.0), 21)
-                c.text((cx, cy + 165), "최악이었던 일", 80, alpha=al * ease(t * 2 - .4))
+                c.text((cx, cy + (165 if VERT else 230)), "최악이었던 일", 80, alpha=al * ease(t * 2 - .4))
             else:
                 k = t - T - 0.35
-                c.text((cx, cy - 170), "지나고 보니", 64, alpha=al)
-                heart(c, cx, cy - 5, 5.6, ease(k / 1.0))
-                c.marker(cx - 240, cy + 172, cx + 240, ease((k - .8) / .6), h=60)
-                c.text((cx, cy + 165), "고마운 일", 88, col=RED, alpha=al * ease(k * 2))
+                c.text((cx, cy - (170 if VERT else 240)), "지나고 보니", 64, alpha=al)
+                heart(c, cx, cy - 5, 5.6 if VERT else 7, ease(k / 1.0))
+                c.marker(cx - (240 if VERT else 330), cy + (172 if VERT else 238), cx + (240 if VERT else 330), ease((k - .8) / .6), h=60)
+                c.text((cx, cy + (165 if VERT else 230)), "고마운 일", 88, col=RED, alpha=al * ease(k * 2))
     elif MODE == "timeline":
         ys = cy + 40
         xs = [cx - BW * .34, cx, cx + BW * .34] if VERT else [cx - 520, cx, cx + 520]
@@ -241,14 +242,14 @@ def draw(i):
             c.marker(xs[2] - 130, ys + 152, xs[2] + 130, ease((t - 4.4) / .5), h=58)
             c.text((xs[2], ys + 150), labels[2], 54 if VERT else 60, col=RED)
     elif MODE in ("door_close", "door_open"):
-        dh = 500 if VERT else 520
+        dh = 500 if VERT else 640
         dcx = cx if VERT else cx - 260
         by = cy + dh / 2 + (70 if VERT else 0)
         if MODE == "door_close":
             op = 1 - ease((t - 1.6) / .5)
             # slam shake
             sh = 6 * math.sin(t * 60) * max(0, 1 - (t - 2.1) * 4) if t > 2.1 else 0
-            door(c, dcx + sh, by, 270, dh, op, 0.6, 5)
+            door(c, dcx + sh, by, 270 if VERT else 330, dh, op, 0.6, 5)
             tx = cx if VERT else cx + 380
             ty = 40 if VERT else cy - 120
             c.text((tx, ty), "망했다.", 84, col=RED, frac=ease(t / .6) * 1.01)
@@ -259,13 +260,13 @@ def draw(i):
                 c.text((tx, (BH - 30) if VERT else cy + 200), "마음의 문이 닫혀요", 60 if VERT else 66, alpha=ease((t - 2.4) * 2))
         else:
             op = ease((t - 1.2) / 1.6) * 0.75
-            door(c, dcx, by, 270, dh, op, 1.0, 5)
+            door(c, dcx, by, 270 if VERT else 330, dh, op, 1.0, 5)
             tx = cx if VERT else cx + 380
             c.text((tx, 40 if VERT else cy - 140), "아직 몰라", 92, col=RED, frac=ease(t / .8) * 1.01)
             if not VERT:
-                gauge(c, tx, cy + 160, 150, ease((t - 1.4) / 1.8) * 0.8, ease((t - .8) / 1.2), 91)
+                gauge(c, tx, cy + 190, 190, ease((t - 1.4) / 1.8) * 0.8, ease((t - .8) / 1.2), 91)
     elif MODE == "memo":
-        pw, ph = (860, 600) if VERT else (1100, 640)
+        pw, ph = (860, 600) if VERT else (1450, 680)
         x0, y0 = cx - pw / 2, cy - ph / 2
         c.d.rounded_rectangle([x0 * SS, y0 * SS, (x0 + pw) * SS, (y0 + ph) * SS], int(18 * SS), fill=(255, 253, 246, 255))
         for k in range(1, 6):
@@ -297,7 +298,7 @@ def draw(i):
             c.im = Image.alpha_composite(c.im, ov); c.d = ImageDraw.Draw(c.im)
         stg = ["거절", "혼자 버틴 시기", "관계의 상처"]
         for k, s_ in enumerate(stg):
-            xx = x0 + (x1 - x0) * (k + 1) / 3.6
+            xx = x0 + (x1 - x0) * (0.17 + 0.33 * k)
             c.text((xx, yb - 110), s_, 50, alpha=ease((t - 1.4 - k * .9) * 2))
             arrow(c, (xx, yb - 80), (xx, yb - 48), ease((t - 1.6 - k * .9) / .4), 200 + k, w=5)
         c.text((cx, yb + 140), "LEVEL UP", 96, col=RED, font=GAE, alpha=ease((t - 4.3) * 2))
@@ -305,23 +306,23 @@ def draw(i):
         items = ["감정은 다 느끼고 + 아직 몰라", "또 얼마나 좋은 일이 생기려고?", "좋은 일엔 조용히 감사"]
         hi = {"three": 3, "three1": 0, "three2": 1, "three3": 2}[MODE]
         for k, s_ in enumerate(items):
-            yy = 120 + k * (BH - 200) / 2.4
+            yy = (120 if VERT else 150) + k * (BH - (200 if VERT else 280)) / 2.0
             on = ease((t - .3 - k * .7) * 2) if hi == 3 else 1
             col = RED if k == hi else INK
             al = on if (hi == 3 or k == hi) else 0.35
-            c.text((110, yy), f"{k+1}.", 74, col=col, anchor="lm", alpha=al)
-            c.text((190, yy), s_, 70, col=col, anchor="lm", alpha=al)
+            c.text((110 if VERT else 260, yy), f"{k+1}.", 74, col=col, anchor="lm", alpha=al)
+            c.text((190 if VERT else 370, yy), s_, 70, col=col, anchor="lm", alpha=al)
             if k == hi:
-                c.line(circle_pts(140, yy, 46, 300 + k), ease((t - .6) / .6), col=RED, w=5, raw=True)
+                c.line(circle_pts(140 if VERT else 300, yy, 46 * TS, 300 + k), ease((t - .6) / .6), col=RED, w=5, raw=True)
     elif MODE == "reflect":
         qs = ["그 일 덕분에 만난 사람은?", "그 일 덕분에 시작된 건?", "나는 어떻게 달라졌지?"]
-        pw, ph = BW * .8, BH * .9
+        pw, ph = BW * (.8 if VERT else .9), BH * .9
         x0, y0 = cx - pw / 2, cy - ph / 2
         c.d.rounded_rectangle([x0 * SS, y0 * SS, (x0 + pw) * SS, (y0 + ph) * SS], int(18 * SS), fill=(255, 253, 246, 255))
         for k, q in enumerate(qs):
             yy = y0 + ph * (0.22 + k * 0.28)
             col = RED if k == 2 else INK
-            c.text((x0 + 70, yy), "□", 64, anchor="lm", alpha=ease((t - .3 - k * 1.4) * 3))
+            c.line([(x0 + 70, yy - 22), (x0 + 112, yy - 22), (x0 + 112, yy + 20), (x0 + 70, yy + 20), (x0 + 70, yy - 22)], ease((t - .3 - k * 1.4) * 3), w=5, seed=500 + k)
             c.text((x0 + 140, yy), q, 72, col=col, anchor="lm", frac=ease((t - .4 - k * 1.4) / 1.0) * 1.01)
             if t > .4 + k * 1.4 + 1.1:
                 c.line([(x0 + 76, yy - 4), (x0 + 92, yy + 14), (x0 + 122, yy - 26)], ease((t - .4 - k * 1.4 - 1.1) / .3), col=RED, w=6, seed=400 + k)

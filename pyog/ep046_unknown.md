@@ -103,7 +103,7 @@
 면접에 떨어졌다면 다시 고를 수 있는 기회가 생긴 거예요. 약속이 취소됐다면 나만의 시간이 생긴 거예요.
 이 질문을 던지는 순간 눈이 닫힌 문에서 새로 열린 문으로 옮겨 가요. 내가 열려 있을 때, 우연처럼 보이는 만남이나 기회가 훨씬 잘 보일 때가 많아요.
 
-<!-- section: d3 | visuals: happy celebration friends, confetti celebration | title: 세 번째, 좋은 일엔 조용히 감사해요 | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, jumping up from her chair with joy while looking at good news on her phone in her living room, bright happy face, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
+<!-- section: d3 | visuals: confetti celebration, happy jump joy | title: 세 번째, 좋은 일엔 조용히 감사해요 | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, jumping up from her chair with joy while looking at good news on her phone in her living room, bright happy face, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 세 번째는 반대로 좋은 일이 생겼을 때 쓰는 방법이에요.
 원하던 걸 이뤘을 때, 바로 여기저기 알리고 다 된 것처럼 행동하고 싶어지잖아요.
 

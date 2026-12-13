@@ -586,6 +586,7 @@
   176930,
   177223,
   177254,
+  178531,
   179989,
   180728,
   181379,
@@ -951,7 +952,7 @@
  "id": "pyog_ep046",
  "script": "pyog/ep046_unknown.md",
  "seed": 461,
- "status": "ready-ep046-full6",
+ "status": "ready-ep046-full7",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -969,11 +970,6 @@
    "at": "그때는 몰랐지만 애플에서",
    "text": "애플에서 해고된 건,\\N일어날 수 있었던 가장 좋은 일",
    "hold": 2.5
-  },
-  {
-   "at": "그 일을 지나오면서 나는 어떻게",
-   "text": "나는 어떻게 달라졌지?",
-   "hold": 2.0
   }
  ],
  "short_media": {

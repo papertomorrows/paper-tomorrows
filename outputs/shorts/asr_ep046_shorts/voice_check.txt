@@ -8,11 +8,11 @@ ok pyog_sh133_exhibit l01 match=1.000
   SAY: 집에만 있기 아쉬워서 혼자 전시를 보러 갔어요.
   HEARD: 집에만 있기 아쉬워서 혼자 전시를 보러 갔어요.
 
-!! pyog_sh133_exhibit l02 match=0.975
-  SAY: 그런데 같은 그림 앞에 오래 서 있던 사람이 있었어요. 어쩌다 말을 텄는데 이야기가 끊이질 않았어요.
-  HEARD: 그런데 같은 그림 앞에 오래 서 있던 사람이 있었어요. 어쩌다 말을 쟀는데 이야기가 끊이질 않았어요.
-  DIFF replace: [쩌다말을|텄|는데이야] -> [쟀]
-  PAUSE 0.44s between [쟀는데] and [끊이질]
+!! pyog_sh133_exhibit l02 match=1.000
+  SAY: 그런데 같은 그림 앞에 오래 서 있던 사람이 있었어요. 어쩌다 이야기를 나누게 됐는데 대화가 끊이질 않았어요.
+  HEARD: 그런데 같은 그림 앞에 오래 서 있던 사람이 있었어요. 어쩌다 이야기를 나누게 됐는데 대화가 끊이질 않았어요.
+  PAUSE 0.89s between [그런데] and [그림]
+  PAUSE 0.52s between [됐는데] and [끊이질]
 
 !! pyog_sh133_exhibit l03 match=0.950
   SAY: 그 사람이 지금 내 곁의 가장 소중한 사람이 됐어요.
@@ -63,9 +63,8 @@ ok pyog_sh134_onephrase l00 match=1.000
 !! pyog_sh134_onephrase l04 match=1.000
   SAY: 충분히 느꼈다면 딱 한 마디만 붙여요. <#0.3#>근데 이게 어떻게 될지는 아직 몰라.
   HEARD: 충분히 느꼈다면 딱 한마디만 붙여요. 근데 이게 어떻게 될지는 아직 몰라.
-  PAUSE 0.48s between [느꼈다면] and [한마디만]
-  PAUSE 0.57s between [근데] and [어떻게]
-  PAUSE 0.50s between [될지는] and [몰라.]
+  PAUSE 0.85s between [근데] and [어떻게]
+  PAUSE 0.51s between [될지는] and [몰라.]
 
 !! pyog_sh134_onephrase l05 match=1.000
   SAY: 이 한 마디가 닫힌 문을 살짝 열어 줘요.

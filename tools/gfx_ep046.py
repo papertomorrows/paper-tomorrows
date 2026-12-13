@@ -188,7 +188,7 @@ def card(c, cx, cy, w, h, sx, fill):
 
 
 def draw(i):
-    t = i / FPS
+    t = i / FPS * float(os.environ.get("SPEED", 1))
     c = C()
     cx, cy = BW / 2, BH / 2
     if MODE == "flip":

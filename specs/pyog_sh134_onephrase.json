@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh134_onephrase",
- "status": "ready-ep046-voice2",
+ "status": "done-ep046",
  "hook": "안 좋은 일이 생기면|이 한 마디를 붙이세요",
  "hook_size": 92,
  "hook_hi": 1,
@@ -140,5 +140,6 @@
   ],
   "animate": []
  },
- "min_tempo": 0.93
+ "min_tempo": 0.93,
+ "cap_pause": 0.45
 }

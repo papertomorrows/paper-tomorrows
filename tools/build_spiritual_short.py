@@ -57,11 +57,32 @@ def main(spec_path, out, music=None):
         n = len(re.sub(r"\s|<#[\d.]+#>", "", txt))
         return n / max(0.5, d - sil), n
 
+    cap = spec.get("cap_pause")  # shorten long mid-line pauses (TTS sometimes stops ~0.9 s after a word)
+    if cap:
+        capped = {}
+        for v in voices:
+            f0 = src / f"voice_{v['name']}.mp3"
+            r = subprocess.run(["ffmpeg", "-i", str(f0), "-af", "silencedetect=noise=-38dB:d=%.2f" % (cap + 0.08), "-f", "null", "-"],
+                               capture_output=True, text=True).stderr
+            st = [float(x) for x in re.findall(r"silence_start: ([\d.]+)", r)]
+            en = [float(x) for x in re.findall(r"silence_end: ([\d.]+)", r)]
+            d0, keep, cur = dur(f0), [], 0.0
+            for a0, a1 in zip(st, en):
+                if a0 < 0.05 or a1 > d0 - 0.05:
+                    continue
+                keep.append((cur, a0 + cap / 2)); cur = a1 - cap / 2
+            keep.append((cur, d0))
+            fo = work / f"voice_{v['name']}.wav"
+            fc_ = "".join(f"[0:a]atrim={x:.3f}:{y:.3f},asetpts=N/SR/TB[s{k}];" for k, (x, y) in enumerate(keep))
+            run(["ffmpeg", "-y", "-i", str(f0), "-filter_complex", fc_ + "".join(f"[s{k}]" for k in range(len(keep))) +
+                 f"concat=n={len(keep)}:v=0:a=1[o]", "-map", "[o]", str(fo)])
+            capped[v["name"]] = fo
+    vf = lambda v: capped[v["name"]] if cap else src / f"voice_{v['name']}.mp3"
     # even pace: lines that came out noticeably faster or slower than the rest are nudged to the median
-    rates = [speech_rate(src / f"voice_{v['name']}.mp3", v["text"]) for v in voices]
+    rates = [speech_rate(vf(v), v["text"]) for v in voices]
     rs = sorted(r for r, n in rates if n >= 8)
     med = rs[len(rs) // 2] if rs else 0
-    for v, f_ in zip(voices, [src / f"voice_{v['name']}.mp3" for v in voices]):
+    for v, f_ in zip(voices, [vf(v) for v in voices]):
         r, n = rates[voices.index(v)]
         tp = 1.0
         if spec.get("even_pace", True) and med and n >= 5:

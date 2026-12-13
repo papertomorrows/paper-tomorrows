@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh133_exhibit",
- "status": "ready-ep046-voice2",
+ "status": "done-ep046",
  "hook": "약속이 취소됐다면|오히려 잘된 걸 수도",
  "hook_size": 92,
  "hook_hi": 1,
@@ -140,5 +140,6 @@
   ],
   "animate": []
  },
- "min_tempo": 0.93
+ "min_tempo": 0.93,
+ "cap_pause": 0.45
 }

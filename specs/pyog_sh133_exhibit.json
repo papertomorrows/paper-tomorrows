@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh133_exhibit",
- "status": "ready-ep046-assets",
+ "status": "ready-ep046-redraw1",
  "hook": "약속이 취소됐다면|오히려 잘된 걸 수도",
  "hook_size": 92,
  "hook_hi": 1,
@@ -39,7 +39,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "친구와의 약속이 갑자기 취소됐어요. 주말 계획이 한순간에 다 날아갔죠.",
-    "caption": "친구와의 약속이 갑자기 취소됐어요. 주말 계획이 한순간에 다 날아갔죠."
+    "caption": "친구와의 약속이 갑자기 취소됐어요. 주말 계획이 한순간에 다 날아갔죠.",
+    "skip": true
    },
    {
     "name": "l01",
@@ -48,7 +49,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "집에만 있기 아쉬워서 혼자 전시를 보러 갔어요.",
-    "caption": "집에만 있기 아쉬워서 혼자 전시를 보러 갔어요."
+    "caption": "집에만 있기 아쉬워서 혼자 전시를 보러 갔어요.",
+    "skip": true
    },
    {
     "name": "l02",
@@ -57,7 +59,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그런데 같은 그림 앞에 오래 서 있던 사람이 있었어요. 어쩌다 말을 텄는데 이야기가 끊이질 않았어요.",
-    "caption": "그런데 같은 그림 앞에 오래 서 있던 사람이 있었어요. 어쩌다 말을 텄는데 이야기가 끊이질 않았어요."
+    "caption": "그런데 같은 그림 앞에 오래 서 있던 사람이 있었어요. 어쩌다 말을 텄는데 이야기가 끊이질 않았어요.",
+    "skip": true
    },
    {
     "name": "l03",
@@ -66,7 +69,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그 사람이 지금 내 곁의 가장 소중한 사람이 됐어요.",
-    "caption": "그 사람이 지금 내 곁의 가장 소중한 사람이 됐어요."
+    "caption": "그 사람이 지금 내 곁의 가장 소중한 사람이 됐어요.",
+    "skip": true
    },
    {
     "name": "l04",
@@ -75,7 +79,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "약속이 취소된 그 순간에는 분명히 안 좋은 일이었어요.",
-    "caption": "약속이 취소된 그 순간에는 분명히 안 좋은 일이었어요."
+    "caption": "약속이 취소된 그 순간에는 분명히 안 좋은 일이었어요.",
+    "skip": true
    },
    {
     "name": "l05",
@@ -84,7 +89,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그런데 그 일이 없었다면 그다음의 좋은 일도 없었을 거예요.",
-    "caption": "그런데 그 일이 없었다면 그다음의 좋은 일도 없었을 거예요."
+    "caption": "그런데 그 일이 없었다면 그다음의 좋은 일도 없었을 거예요.",
+    "skip": true
    },
    {
     "name": "l06",
@@ -93,7 +99,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "지금 틀어진 일이 있나요? 그 일도 아직 이야기의 중간일 수 있어요.",
-    "caption": "지금 틀어진 일이 있나요? 그 일도 아직 이야기의 중간일 수 있어요."
+    "caption": "지금 틀어진 일이 있나요? 그 일도 아직 이야기의 중간일 수 있어요.",
+    "skip": true
    },
    {
     "name": "l07",
@@ -102,24 +109,13 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그때는 최악이었는데 지나고 보니 고마웠던 일 있나요? 댓글로 들려주세요.",
-    "caption": "그때는 최악이었는데 지나고 보니 고마웠던 일 있나요? 댓글로 들려주세요."
+    "caption": "그때는 최악이었는데 지나고 보니 고마웠던 일 있나요? 댓글로 들려주세요.",
+    "skip": true
    }
   ],
   "images": [
    {
-    "prompt": "She sits on the edge of her bed on a bright weekend morning, already dressed to go out, looking down at the phone she holds in both hands with a disappointed, deflated expression, small bag beside her."
-   },
-   {
-    "ref": 0,
-    "prompt": "She walks alone into a quiet bright modern art gallery with white walls, seen from the side, hands in her coat pockets, curious calm expression, wearing a long beige coat over the sweater."
-   },
-   {
-    "ref": 0,
-    "prompt": "In a quiet art gallery she stands in front of a large soft abstract painting next to a kind-looking young Korean man in a navy coat, both turned slightly toward each other, talking and smiling naturally, arms relaxed at their sides, painting on the wall beside them."
-   },
-   {
-    "ref": 0,
-    "prompt": "Months later, she and the same young Korean man in a navy coat walk side by side along the Han river park at golden hour, laughing warmly, seen from a three-quarter front angle, both arms relaxed, warm sunset light."
+    "skip": true
    },
    {
     "skip": true
@@ -128,16 +124,23 @@
     "skip": true
    },
    {
-    "ref": 0,
-    "prompt": "In the evening she sits on the floor of her small apartment by a window with city lights, knees up, holding a warm mug with both hands, thoughtful gentle expression, soft lamp light."
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh133_exhibit/img_02.jpg",
+    "prompt": "Months later, the same woman and the same young man from the reference walk side by side along the Han river park at golden hour, laughing warmly together, three-quarter front angle, both arms relaxed at their sides, warm sunset light, river and city in the soft background."
    },
    {
-    "ref": 0,
-    "prompt": "Close portrait, she looks toward the camera with a soft warm hopeful smile, sitting at a cafe window table in daylight, one hand resting on the table, the other on her lap."
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh133_exhibit/img_00.jpg",
+    "prompt": "At night she sits on the floor of her small apartment leaning against the wall beside a big window with blurry city lights, knees up, holding a plain ceramic mug of tea with both hands, looking out the window with a quiet thoughtful expression, soft warm lamp light from the side, the mug does not glow."
+   },
+   {
+    "skip": true
    }
   ],
-  "animate": [],
-  "music": "Gentle hopeful solo felt piano with warm ambient pads, soft sustained strings far in the background, tender uplifting mood like a new beginning, slow 70 bpm, calm and spacious enough for spoken narration on top, no vocals, no drums",
-  "music_seconds": 180
+  "animate": []
  }
 }

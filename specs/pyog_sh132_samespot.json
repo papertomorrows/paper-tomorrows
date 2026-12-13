@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh132_samespot",
- "status": "ready-ep042-extra",
+ "status": "built-ep042",
  "hook": "열심히 사는데|왜 제자리일까",
  "hook_size": 92,
  "hook_hi": 1,
@@ -97,10 +97,6 @@
   ],
   "images": [
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, rushing through a crowded subway station corridor in the evening with his bag on his shoulder, tired face, everyone hurrying around him",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
-   },
-   {
     "skip": true
    },
    {
@@ -110,8 +106,10 @@
     "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, standing at a convenience store counter holding a snack and a drink, pausing before paying, a thoughtful look",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
+   },
+   {
+    "skip": true
    },
    {
     "skip": true

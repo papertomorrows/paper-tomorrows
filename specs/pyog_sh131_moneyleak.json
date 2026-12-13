@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh131_moneyleak",
- "status": "ready-ep042-extra",
+ "status": "ready-ep042-fixl07",
  "hook": "돈 모으려고 일 늘렸는데|오히려 더 나간다면",
  "hook_size": 92,
  "hook_hi": 1,
@@ -29,7 +29,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "돈 모으려고 일을 늘렸는데, 오히려 돈이 더 나간다면요?",
-    "caption": "돈 모으려고 일을 늘렸는데, 오히려 돈이 더 나간다면요?"
+    "caption": "돈 모으려고 일을 늘렸는데, 오히려 돈이 더 나간다면요?",
+    "skip": true
    },
    {
     "name": "l01",
@@ -38,7 +39,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "늦게까지 일하고 지쳐서 집에 오면, 뭔가 보상받고 싶잖아요.",
-    "caption": "늦게까지 일하고 지쳐서 집에 오면, 뭔가 보상받고 싶잖아요."
+    "caption": "늦게까지 일하고 지쳐서 집에 오면, 뭔가 보상받고 싶잖아요.",
+    "skip": true
    },
    {
     "name": "l02",
@@ -47,7 +49,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "배달 시키고 쇼핑하고, 그렇게 스트레스 푸는 데 쓰는 돈이 점점 늘어요.",
-    "caption": "배달 시키고 쇼핑하고, 그렇게 스트레스 푸는 데 쓰는 돈이 점점 늘어요."
+    "caption": "배달 시키고 쇼핑하고, 그렇게 스트레스 푸는 데 쓰는 돈이 점점 늘어요.",
+    "skip": true
    },
    {
     "name": "l03",
@@ -56,7 +59,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "열심히 버는데 남는 게 없는 느낌이 이럴 때 생길 수 있어요.",
-    "caption": "열심히 버는데 남는 게 없는 느낌이 이럴 때 생길 수 있어요."
+    "caption": "열심히 버는데 남는 게 없는 느낌이 이럴 때 생길 수 있어요.",
+    "skip": true
    },
    {
     "name": "l04",
@@ -65,7 +69,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "방식이 내가 원하는 거랑 반대로 가고 있는 거예요.",
-    "caption": "방식이 내가 원하는 거랑 반대로 가고 있는 거예요."
+    "caption": "방식이 내가 원하는 거랑 반대로 가고 있는 거예요.",
+    "skip": true
    },
    {
     "name": "l05",
@@ -74,7 +79,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "이럴 땐 일을 더 늘리기보다 덜 지치는 방식부터 찾아보는 거예요.",
-    "caption": "이럴 땐 일을 더 늘리기보다 덜 지치는 방식부터 찾아보는 거예요."
+    "caption": "이럴 땐 일을 더 늘리기보다 덜 지치는 방식부터 찾아보는 거예요.",
+    "skip": true
    },
    {
     "name": "l06",
@@ -83,7 +89,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그리고 물어보세요. <#0.3#>나 이 돈으로 진짜 어떤 삶을 살고 싶지?",
-    "caption": "그리고 물어보세요. 나 이 돈으로 진짜 어떤 삶을 살고 싶지?"
+    "caption": "그리고 물어보세요. 나 이 돈으로 진짜 어떤 삶을 살고 싶지?",
+    "skip": true
    },
    {
     "name": "l07",
@@ -91,22 +98,16 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "지금 내 방식은 그 삶 쪽으로 가고 있나요?",
-    "caption": "지금 내 방식은 그 삶 쪽으로 가고 있나요?"
+    "text": "지금 내 방식은 그런 삶에 가까워지고 있나요?",
+    "caption": "지금 내 방식은 그런 삶에 가까워지고 있나요?"
    }
   ],
   "images": [
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, working late at night alone at an office desk under harsh fluorescent light, rubbing his tired eyes, stacks of paperwork, exhausted",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, coming home late at night and collapsing onto his sofa still in his jacket, bag dropped on the floor, completely drained",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
-   },
-   {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, lying on his bed late at night ordering things on a shopping app on his phone, several delivery boxes piled by the door, tired stressed face",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
    },
    {
     "skip": true
@@ -115,8 +116,10 @@
     "skip": true
    },
    {
-    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, sitting at a sunny cafe table rearranging his weekly schedule in a paper planner, crossing items out, a calmer relieved face",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+    "skip": true
+   },
+   {
+    "skip": true
    },
    {
     "skip": true

@@ -1,4 +1,4 @@
-voice check: 7/16 lines flagged
+voice check: 3/8 lines flagged
 
 ok pyog_sh131_moneyleak l00 match=1.000
   SAY: 돈 모으려고 일을 늘렸는데, 오히려 돈이 더 나간다면요?
@@ -31,46 +31,6 @@ ok pyog_sh131_moneyleak l04 match=1.000
   HEARD: 그리고 물어보세요. 나 이 돈으로 진짜 어떤 삶을 살고 싶지?
   PAUSE 0.57s between [돈으로] and [어떤]
 
-!! pyog_sh131_moneyleak l07 match=0.938
-  SAY: 지금 내 방식은 그 삶 쪽으로 가고 있나요?
-  HEARD: 지금 내 방식은 그 3쪽으로 가고 있나요?
-  DIFF replace: [방식은그|삶|쪽으로가] -> [3]
-  PAUSE 0.43s between [지금] and [방식은]
-  PAUSE 0.57s between [방식은] and [3쪽으로]
-
-ok pyog_sh132_samespot l00 match=1.000
-  SAY: 열심히 사는데, 왜 제자리 같을까요?
-  HEARD: 열심히 사는데 왜 제자리 같을까요?
-
-!! pyog_sh132_samespot l01 match=1.000
-  SAY: 하루 종일 바빠요. 근데 밤에 누우면 오늘 나 뭐 했지 싶을 때 있잖아요.
-  HEARD: 하루 종일 바빠요. 근데 밤에 누우면 오늘 나 뭐 했지 싶을 때 있잖아요.
-  PAUSE 0.49s between [근데] and [누우면]
-  PAUSE 0.46s between [누우면] and [나]
-
-ok pyog_sh132_samespot l02 match=1.000
-  SAY: 열심히 안 해서가 아닐 수 있어요. 왜 하는지 모른 채 달려서일 수 있어요.
-  HEARD: 열심히 안 해서가 아닐 수 있어요. 왜 하는지 모른 채 달려 서일 수 있어요.
-
-!! pyog_sh132_samespot l03 match=0.917
-  SAY: 그래서 딱 삼 초만 멈춰 보세요.
-  HEARD: 그래서 딱 3초만 멈춰보세요.
-  DIFF replace: [그래서딱|삼|초만멈춰] -> [3]
-  PAUSE 0.42s between [그래서] and [3초만]
-
-ok pyog_sh132_samespot l04 match=1.000
-  SAY: 폰 열 때나 돈 쓸 때 한 번만 물어보는 거예요. <#0.3#>나 이거 왜 하지?
-  HEARD: 폰 열 때나 돈 쓸 때 한 번만 물어보는 거예요. 나 이거 왜 하지?
-
-ok pyog_sh132_samespot l05 match=1.000
-  SAY: 심심해서인지, 뭔가 피하고 싶어서인지, 진짜 원해서인지요.
-  HEARD: 심심해서인지 뭔가 피하고 싶어서인지 진짜 원해서인지요.
-
-!! pyog_sh132_samespot l06 match=1.000
-  SAY: 그러면 그냥 새던 시간이 조금씩 보이기 시작해요.
-  HEARD: 그러면 그냥 새던 시간이 조금씩 보이기 시작해요.
-  PAUSE 0.54s between [그러면] and [새던]
-
-ok pyog_sh132_samespot l07 match=1.000
-  SAY: 오늘 한 번만 해 보고 댓글로 알려 주세요. 뭐가 보였어요?
-  HEARD: 오늘 한 번만 해보고 댓글로 알려주세요. 뭐가 보였어요?
+ok pyog_sh131_moneyleak l07 match=1.000
+  SAY: 지금 내 방식은 그런 삶에 가까워지고 있나요?
+  HEARD: 지금 내 방식은 그런 삶에 가까워지고 있나요?

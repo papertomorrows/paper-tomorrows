@@ -28,7 +28,7 @@
 <!-- section: a3 | stock: no | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, wearing a simple navy blazer, she walks out of a tall office building after an interview, head down, disappointed, holding a folder against her chest, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands; @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, curled up on her bed in a dim room hugging a pillow, eyes red from crying, arms wrapped around the pillow, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 정말 가고 싶던 회사에 면접에서 떨어졌어요. 며칠을 울었죠.
 
-<!-- section: a3b | visuals: office teamwork, coworkers smiling, team meeting office happy | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, in a bright small office she laughs with two friendly coworkers around a table with sketches and notes, relaxed and happy, arms on the table, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
+<!-- section: a3b | visuals: office teamwork, coworkers smiling, team meeting office happy | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, in a bright small office she laughs with two friendly coworkers around a table with sketches and notes, relaxed and happy, arms on the table, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands; @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, at her new workplace she stands by a bright window holding a plain mug with both hands, a relaxed content smile, blurred colleagues working behind her, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 그런데 몇 달 뒤 그 회사 사람들이 줄줄이 그만둔다는 얘기가 들려요. 아쉬운 마음으로 들어간 다른 곳은 사람도 좋고, 하고 싶던 일도 마음껏 할 수 있는 곳이었어요.
 
 <!-- section: a4 | stock: no -->
@@ -103,7 +103,7 @@
 면접에 떨어졌다면 다시 고를 수 있는 기회가 생긴 거예요. 약속이 취소됐다면 나만의 시간이 생긴 거예요.
 이 질문을 던지는 순간 눈이 닫힌 문에서 새로 열린 문으로 옮겨 가요. 내가 열려 있을 때, 우연처럼 보이는 만남이나 기회가 훨씬 잘 보일 때가 많아요.
 
-<!-- section: d3 | visuals: confetti celebration, happy jump joy | title: 세 번째, 좋은 일엔 조용히 감사해요 | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, jumping up from her chair with joy while looking at good news on her phone in her living room, bright happy face, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
+<!-- section: d3 | visuals: happy jump joy, confetti | title: 세 번째, 좋은 일엔 조용히 감사해요 | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, jumping up from her chair with joy while looking at good news on her phone in her living room, bright happy face, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 세 번째는 반대로 좋은 일이 생겼을 때 쓰는 방법이에요.
 원하던 걸 이뤘을 때, 바로 여기저기 알리고 다 된 것처럼 행동하고 싶어지잖아요.
 
@@ -127,7 +127,7 @@
 그 일 덕분에 만난 사람은 누구지? 그 일 덕분에 시작된 건 뭐지?
 그리고 가장 중요한 질문이요. 그 일을 지나오면서 나는 어떻게 달라졌지?
 
-<!-- section: e4 | visuals: bokeh lights night, starry sky night -->
+<!-- section: e4 | visuals: bokeh lights night, city lights bokeh -->
 떠오르는 대로 한 줄씩 적다 보면, 흩어져 있던 일들이 한 줄로 이어져 있다는 걸 발견하게 될 수도 있어요. 그게 보이지 않는 흐름이 남긴 흔적이에요.
 아직 좋은 점이 하나도 안 보이는 일도 괜찮아요. 그 일은 아직 다 펼쳐지지 않았을 뿐일 수 있으니까요.
 

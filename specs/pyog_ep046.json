@@ -105,6 +105,8 @@
   10877,
   10878,
   10890,
+  11051,
+  11186,
   11467,
   12418,
   12421,
@@ -291,6 +293,7 @@
   63355,
   63411,
   63574,
+  63973,
   64381,
   64633,
   64644,
@@ -352,7 +355,9 @@
   88576,
   88642,
   89187,
+  89985,
   90453,
+  90877,
   91060,
   91333,
   91833,
@@ -455,6 +460,7 @@
   131435,
   131685,
   132048,
+  132071,
   132300,
   132717,
   133178,
@@ -480,6 +486,7 @@
   137374,
   137603,
   138201,
+  138500,
   138636,
   139365,
   140111,
@@ -502,6 +509,7 @@
   143621,
   143683,
   144042,
+  144202,
   144679,
   144680,
   145343,
@@ -636,6 +644,7 @@
   202331,
   202368,
   202749,
+  202877,
   203341,
   203673,
   203678,
@@ -839,14 +848,17 @@
   301935,
   302807,
   305657,
+  305660,
   305976,
   307302,
   308350,
   309668,
   310093,
+  310576,
   314346,
   317092,
   317270,
+  321794,
   322545,
   328167,
   328740,
@@ -930,17 +942,13 @@
   388488,
   388506,
   388543,
-  389512,
-  305660,
-  144202,
-  321794,
-  310576
+  389512
  ],
  "ai_style": "no text, no letters, no numbers, no watermark",
  "id": "pyog_ep046",
  "script": "pyog/ep046_unknown.md",
  "seed": 461,
- "status": "ready-ep046-full3",
+ "status": "ready-ep046-full4",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -970,20 +978,15 @@
    "outputs/gfx/ep046_flip.mp4"
   ],
   "hook_d": [
-   "outputs/gfx/ep046_three.mp4",
-   "outputs/shorts/pyog_sh133_exhibit/img_02.jpg"
+   "outputs/gfx/ep046_three.mp4"
   ],
   "a4": [
-   "outputs/shorts/pyog_sh133_exhibit/img_00.jpg",
    "outputs/shorts/pyog_sh133_exhibit/img_01.jpg",
    "outputs/shorts/pyog_sh133_exhibit/img_02.jpg",
    "outputs/shorts/pyog_sh133_exhibit/img_03.jpg"
   ],
   "a5": [
    "outputs/gfx/ep046_timeline.mp4"
-  ],
-  "b1": [
-   "outputs/gfx/ep046_jobs.mp4"
   ],
   "c1b": [
    "outputs/gfx/ep046_levelup.mp4"
@@ -1018,12 +1021,18 @@
    "outputs/gfx/ep046_reflect.mp4",
    "outputs/shorts/pyog_sh133_exhibit/img_06.jpg"
   ],
-  "f1": [
-   "outputs/gfx/ep046_three.mp4",
-   "outputs/shorts/pyog_sh133_exhibit/img_03.jpg"
-  ],
   "f3": [
    "outputs/shorts/pyog_sh133_exhibit/img_07.jpg"
+  ],
+  "b1b": [
+   "outputs/gfx/ep046_jobs.mp4"
+  ],
+  "f1": [
+   "outputs/shorts/pyog_sh133_exhibit/img_03.jpg"
+  ],
+  "f1b": [
+   "outputs/gfx/ep046_three.mp4",
+   "outputs/shorts/pyog_sh134_onephrase/img_02.jpg"
   ]
  },
  "say": {},

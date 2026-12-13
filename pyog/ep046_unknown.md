@@ -9,7 +9,7 @@
 <!-- section: hook_c | visuals: office building dusk, city office night | ai: back view of an anonymous man in a dark sweater carrying a cardboard box of his things out of a glass office building at dusk, face not visible, city lights coming on, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 실제로 자기가 만든 회사에서 쫓겨났던 한 사람은, 나중에 그 일을 인생 최고의 일이라고 불렀어요. 누군지는 조금 뒤에 알려 드릴게요.
 
-<!-- section: hook_d | stock: no -->
+<!-- section: hook_d | stock: no | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, walking out of a dim tunnel into bright warm daylight, seen from behind at a slight angle, long beige coat, hopeful, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 오늘은 이런 일이 생겼을 때 무너지지 않고 흐름을 내 편으로 만드는 세 가지 방법을 알려 드릴게요. 그 일이 결국 나를 어떻게 키우는지도요.
 
 <!-- section: a1 | visuals: subway platform train, subway train arriving | title: 안 좋은 일인 줄 알았는데 | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, on a Seoul subway platform, the train doors closing right in front of her, she stops short with a frustrated annoyed face, bag strap in one hand, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
@@ -34,21 +34,23 @@
 <!-- section: a4 | stock: no -->
 친구와의 약속이 갑자기 취소돼서 혼자 전시를 보러 갔어요. 거기서 같은 그림 앞에 오래 서 있던 사람과 이야기를 나누게 됐는데, 그 사람이 지금 내 곁의 가장 소중한 사람이 됐어요.
 
-<!-- section: a5 | visuals: puzzle pieces, connecting dots -->
+<!-- section: a5 | stock: no | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, on a sunny street she looks back over her shoulder with a soft knowing smile, long beige coat, warm afternoon light, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 공통점이 보이죠? 그 순간에는 모두 안 좋은 일이었어요. 그런데 그 일이 없었다면 그다음의 좋은 일도 없었어요.
 
-<!-- section: b1 | visuals: silicon valley office, empty office night | title: 회사에서 쫓겨난 사람 -->
+<!-- section: b1 | stock: no | title: 회사에서 쫓겨난 사람 | ai: a small cluttered garage workshop at night with a desk lamp, sketches, tools and an old beige computer, the feeling of a new beginning, no people, no logos, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 아까 말한 그 사람, 스티브 잡스예요.
+
+<!-- section: b1b | stock: no -->
 잡스는 자기가 세운 애플에서 서른 살에 쫓겨났어요.
 
-<!-- section: b2 | visuals: university graduation ceremony, startup workshop night | ai: a small cluttered garage workshop at night with a desk lamp, sketches, tools and an old beige computer, the feeling of a new beginning, no people, no logos, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
+<!-- section: b2 | stock: no | ai: quiet suburban California street at sunrise with palm trees and low houses, warm golden light, 1980s film look, no people, no text, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands; back view of an anonymous man in a dark sweater walking into a modest glass office building entrance on a bright morning, face not visible, no logos, no text, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 그런데 나중에 이렇게 말했어요. 그때는 몰랐지만 애플에서 해고된 건 자기한테 일어날 수 있었던 가장 좋은 일이었다고요.
 쫓겨난 뒤에 새 회사를 만들었고, 결국 애플이 그 회사를 사들이면서 다시 애플로 돌아갔어요.
 
 <!-- section: c1 | visuals: mountain climbing summit, hiking trail | title: 그 일이 나를 레벨업시켰어요 | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, hiking up a steep rocky mountain trail at dawn in a light outdoor jacket, breathing hard but determined, both hands free, mist below, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 그런데 그 일이 꼭 더 좋은 기회나 사람으로만 이어지는 건 아니에요. 더 큰 선물은 그 일을 지나온 나 자신일 때가 많아요.
 
-<!-- section: c1b | visuals: game controller hands, arcade game -->
+<!-- section: c1b | stock: no | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, standing at a mountain summit at sunrise in a light outdoor jacket, arms relaxed at her sides, a proud calm smile, sea of clouds below, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 게임을 생각해 보세요. 쉬운 판만 깨면 레벨이 잘 안 올라가잖아요. 어려운 판을 버티고 넘어갈 때 경험치가 확 쌓여요. 삶도 똑같아요.
 
 <!-- section: c2 | visuals: calm breathing nature, ocean waves calm | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, sitting at a cafe table reading a message on her phone, taking a calm deep breath, steady composed face, not shaken, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
@@ -60,7 +62,7 @@
 <!-- section: c2c | visuals: friends talking cafe, friends walking park | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, sitting on a park bench with a warm caring female friend who listens to her, both turned toward each other, autumn trees, soft afternoon light, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 관계에서 깊이 상처받아 본 사람은 나를 지키는 선을 긋는 법을 배우고, 나를 진짜 아껴 주는 사람을 알아보는 눈이 생겨요.
 
-<!-- section: c3 | visuals: strong tree wind, big tree roots | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, standing on a windy hilltop at golden hour, hair blowing, calm steady confident face, looking at the horizon, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands; @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, walking down a sunny morning street with an easy confident stride and a soft smile, long beige coat, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
+<!-- section: c3 | visuals: big tree roots, old oak tree | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, standing on a windy hilltop at golden hour, hair blowing, calm steady confident face, looking at the horizon, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands; @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, walking down a sunny morning street with an easy confident stride and a soft smile, long beige coat, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 지금의 나를 한번 떠올려 보세요. 예전 같으면 며칠을 무너졌을 일에 지금은 조금 덜 흔들리지 않나요?
 그게 다 그때 그 힘든 일들이 남겨 준 거예요. 감정은 더 깊어지고, 마음은 더 단단해지고, 그 모든 경험이 모여 지금의 내가 된 거예요.
 
@@ -112,7 +114,7 @@
 좋은 일도 나중에 어떻게 이어질지는 아직 모르거든요. 들떠서 다 된 것처럼 굴면 그다음에 챙겨야 할 걸 놓치기 쉬워요.
 기뻐하되 조금 겸손하게요. 조용한 감사는 그 흐름을 내 안에 오래 머물게 도와줄 수 있어요.
 
-<!-- section: e1 | visuals: desk lamp night, candle light night | title: 하나 더, 지나간 일 돌아보기 | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, at night under a warm desk lamp she opens a blank notebook, pen ready, calm reflective mood, cozy room, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
+<!-- section: e1 | visuals: night desk notebook, cozy room night | title: 하나 더, 지나간 일 돌아보기 | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, at night under a warm desk lamp she opens a blank notebook, pen ready, calm reflective mood, cozy room, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 이 세 가지를 돕는 습관이 하나 있어요. 지나간 일을 돌아보는 거예요.
 자기 전 조용한 시간에, 종이 한 장이나 휴대폰 메모장을 열어 두세요.
 
@@ -125,12 +127,14 @@
 그 일 덕분에 만난 사람은 누구지? 그 일 덕분에 시작된 건 뭐지?
 그리고 가장 중요한 질문이요. 그 일을 지나오면서 나는 어떻게 달라졌지?
 
-<!-- section: e4 | visuals: string lights night, stars connecting night sky -->
+<!-- section: e4 | visuals: bokeh lights night, starry sky night -->
 떠오르는 대로 한 줄씩 적다 보면, 흩어져 있던 일들이 한 줄로 이어져 있다는 걸 발견하게 될 수도 있어요. 그게 보이지 않는 흐름이 남긴 흔적이에요.
 아직 좋은 점이 하나도 안 보이는 일도 괜찮아요. 그 일은 아직 다 펼쳐지지 않았을 뿐일 수 있으니까요.
 
-<!-- section: f1 | stock: no | title: 마무리 | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, sitting on a rooftop bench at sunset with a calm content smile, city below, hands resting in her lap, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
+<!-- section: f1 | stock: no | title: 마무리 -->
 정리해 볼게요.
+
+<!-- section: f1b | stock: no | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, sitting on a rooftop bench at sunset with a calm content smile, city below, hands resting in her lap, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 안 좋은 일이 생기면 감정은 다 느끼고, 아직 몰라를 붙여요.
 조금 가라앉으면 또 얼마나 좋은 일이 생기려고 이러지? 하고 말해 보고, 새로 열린 문을 찾아요.
 좋은 일이 생기면 들뜨기 전에 조용히 감사해요.

@@ -940,7 +940,7 @@
  "id": "pyog_ep046",
  "script": "pyog/ep046_unknown.md",
  "seed": 461,
- "status": "ready-ep046-voice1",
+ "status": "ready-ep046-full1",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -1031,5 +1031,5 @@
  "short_pan": 0.2,
  "spoken_clean": true,
  "voice_check": true,
- "voice_only": true
+ "voice_only": false
 }

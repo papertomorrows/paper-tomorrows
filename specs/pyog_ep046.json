@@ -593,6 +593,8 @@
   180728,
   181379,
   181995,
+  183136,
+  183685,
   184538,
   184972,
   185724,
@@ -959,7 +961,7 @@
  "id": "pyog_ep046",
  "script": "pyog/ep046_unknown.md",
  "seed": 461,
- "status": "ready-ep046-full8",
+ "status": "ready-ep046-full9",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -1042,6 +1044,10 @@
   ],
   "e2": [
    "outputs/shorts/pyog_sh133_exhibit/img_06.jpg"
+  ],
+  "d3": [
+   "outputs/shorts/pyog_sh133_exhibit/img_03.jpg",
+   "outputs/shorts/pyog_sh134_onephrase/img_06.jpg"
   ]
  },
  "say": {},

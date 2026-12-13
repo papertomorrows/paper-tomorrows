@@ -1,0 +1,81 @@
+voice check: 10/16 lines flagged
+
+ok pyog_sh133_exhibit l00 match=1.000
+  SAY: 친구와의 약속이 갑자기 취소됐어요. 주말 계획이 한순간에 다 날아갔죠.
+  HEARD: 친구와의 약속이 갑자기 취소됐어요. 주말 계획이 한순간에 다 날아갔죠.
+
+ok pyog_sh133_exhibit l01 match=1.000
+  SAY: 집에만 있기 아쉬워서 혼자 전시를 보러 갔어요.
+  HEARD: 집에만 있기 아쉬워서 혼자 전시를 보러 갔어요.
+
+!! pyog_sh133_exhibit l02 match=0.975
+  SAY: 그런데 같은 그림 앞에 오래 서 있던 사람이 있었어요. 어쩌다 말을 텄는데 이야기가 끊이질 않았어요.
+  HEARD: 그런데 같은 그림 앞에 오래 서 있던 사람이 있었어요. 어쩌다 말을 쟀는데 이야기가 끊이질 않았어요.
+  DIFF replace: [쩌다말을|텄|는데이야] -> [쟀]
+  PAUSE 0.44s between [쟀는데] and [끊이질]
+
+!! pyog_sh133_exhibit l03 match=0.950
+  SAY: 그 사람이 지금 내 곁의 가장 소중한 사람이 됐어요.
+  HEARD: 그 사람이 지금 내 곁에 가장 소중한 사람이 됐어요.
+  DIFF replace: [지금내곁|의|가장소중] -> [에]
+  PAUSE 0.46s between [사람이] and [내]
+
+!! pyog_sh133_exhibit l04 match=1.000
+  SAY: 약속이 취소된 그 순간에는 분명히 안 좋은 일이었어요.
+  HEARD: 약속이 취소된 그 순간에는 분명히 안 좋은 일이었어요.
+  PAUSE 0.50s between [순간에는] and [안]
+
+!! pyog_sh133_exhibit l05 match=0.958
+  SAY: 그런데 그 일이 없었다면 그다음의 좋은 일도 없었을 거예요.
+  HEARD: 그런데 그 일이 없었다면 그 다음에 좋은 일도 없었을 거예요.
+  DIFF replace: [면그다음|의|좋은일도] -> [에]
+
+ok pyog_sh133_exhibit l06 match=1.000
+  SAY: 지금 틀어진 일이 있나요? 그 일도 아직 이야기의 중간일 수 있어요.
+  HEARD: 지금 틀어진 일이 있나요? 그 일도 아직 이야기의 중간일 수 있어요.
+
+!! pyog_sh133_exhibit l07 match=1.000
+  SAY: 그때는 최악이었는데 지나고 보니 고마웠던 일 있나요? 댓글로 들려주세요.
+  HEARD: 그때는 최악이었는데 지나고 보니 고마웠던 일 있나요? 댓글로 들려주세요.
+  PAUSE 0.51s between [최악이었는데] and [보니]
+  PAUSE 0.52s between [보니] and [일]
+
+ok pyog_sh134_onephrase l00 match=1.000
+  SAY: 안 좋은 일이 생기면 우리는 바로 결론부터 내려요. 망했다. 끝났다.
+  HEARD: 안 좋은 일이 생기면 우리는 바로 결론부터 내려요. 망했다 끝났다.
+
+!! pyog_sh134_onephrase l01 match=1.000
+  SAY: 이 결론이 나오는 순간 마음의 문이 닫혀요.
+  HEARD: 이 결론이 나오는 순간 마음의 문이 닫혀요.
+  PAUSE 0.46s between [순간] and [문이]
+
+!! pyog_sh134_onephrase l02 match=1.000
+  SAY: 그럴 땐 먼저 지금 마음을 그대로 느껴 보세요. 속상하면 속상한 대로 화나면 화나는 대로요.
+  HEARD: 그럴 땐 먼저 지금 마음을 그대로 느껴보세요. 속상하면 속상한 대로, 화나면 화나는 대로요.
+  PAUSE 0.43s between [땐] and [지금]
+  PAUSE 0.44s between [화나면] and [대로요.]
+
+!! pyog_sh134_onephrase l03 match=1.000
+  SAY: 괜찮은 척 덮어 버리면 그 감정은 사라지지 않고 안에 쌓여요.
+  HEARD: 괜찮은 척 덮어버리면 그 감정은 사라지지 않고 안에 쌓여요.
+  PAUSE 0.55s between [덮어버리면] and [감정은]
+
+!! pyog_sh134_onephrase l04 match=1.000
+  SAY: 충분히 느꼈다면 딱 한 마디만 붙여요. <#0.3#>근데 이게 어떻게 될지는 아직 몰라.
+  HEARD: 충분히 느꼈다면 딱 한마디만 붙여요. 근데 이게 어떻게 될지는 아직 몰라.
+  PAUSE 0.48s between [느꼈다면] and [한마디만]
+  PAUSE 0.57s between [근데] and [어떻게]
+  PAUSE 0.50s between [될지는] and [몰라.]
+
+!! pyog_sh134_onephrase l05 match=1.000
+  SAY: 이 한 마디가 닫힌 문을 살짝 열어 줘요.
+  HEARD: 이 한마디가 닫힌 문을 살짝 열어줘요.
+  PAUSE 0.47s between [한마디가] and [문을]
+
+ok pyog_sh134_onephrase l06 match=1.000
+  SAY: 마음이 조금 가라앉으면 이렇게도 말해 보세요. <#0.3#>와~ 또 얼마나 좋은 일이 생기려고 이러지?
+  HEARD: 마음이 조금 가라앉으면 이렇게도 말해보세요. 와, 또 얼마나 좋은 일이 생기려고 이러지?
+
+ok pyog_sh134_onephrase l07 match=1.000
+  SAY: 처음엔 안 믿겨도 괜찮아요. 닫힌 문 말고 새로 열린 문이 보이기 시작할 수 있어요.
+  HEARD: 처음엔 안 믿겨도 괜찮아요. 닫힌 문 말고 새로 열린 문이 보이기 시작할 수 있어요.

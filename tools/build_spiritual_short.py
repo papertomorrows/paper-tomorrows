@@ -92,6 +92,8 @@ def main(spec_path, out, music=None):
         clips.append(("video", anim))
         imgs = imgs[1:]
     vis_list = ([("video", anim)] if anim.exists() else []) + [("image", p) for p in imgs]
+    if spec.get("visuals"):  # explicit order; .mp4 entries are hand-drawn graphics played at normal speed
+        vis_list = [("gfx" if f.endswith(".mp4") else "image", vis / f) for f in spec["visuals"]]
     lv = spec.get("line_vis")  # optional: which visual each spoken line shows, so pictures match the words
     if lv and len(lv) == len(events):
         bounds = [0.0] + [events[i][0] - gap / 2 for i in range(1, len(events))] + [total]
@@ -105,7 +107,7 @@ def main(spec_path, out, music=None):
         for v, a0, a1 in groups:
             kind, f = vis_list[v]
             d = a1 - a0
-            if kind == "image" and d > 7:
+            if kind == "image" and d > 6:
                 clips += [("image", f), ("image2", f)]; durs += [d / 2, d / 2]
             else:
                 clips.append((kind, f)); durs.append(d)
@@ -119,7 +121,11 @@ def main(spec_path, out, music=None):
         fr = int(round(each * FPS))
         o = work / f"c{k}.mp4"
         fade = f"fade=t=in:st=0:d=0.15,fade=t=out:st={each-0.15:.2f}:d=0.15"
-        if kind == "video":
+        if kind == "gfx":
+            run(["ffmpeg", "-y", "-i", str(f), "-an", "-vf",
+                 f"tpad=stop_mode=clone:stop_duration=30,fps={FPS},scale={W}:{H},setsar=1,{fade},format=yuv420p",
+                 "-frames:v", str(fr), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", str(o)])
+        elif kind == "video":
             run(["ffmpeg", "-y", "-i", str(f), "-an", "-vf",
                  f"setpts={max(1.0, each / 5.8):.3f}*PTS,tpad=stop_mode=clone:stop_duration=20,fps={FPS},"
                  f"scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},setsar=1,{fade},format=yuv420p",

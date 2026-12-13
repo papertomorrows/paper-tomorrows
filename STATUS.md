@@ -289,3 +289,10 @@ Write the first draft this way so fewer revision rounds are needed:
 - 롱폼 그래픽 영상은 한 장면(max_hold) 안에 끝나게 짧게 자르기. 넘치면 처음부터 다시 재생됨.
 - [다음 편부터] 채널 데이터(2026-12-13, 28일): 터진 영상 2편(이 영상이 보였다면 7:57 / 애쓰지 않아도 흘러가는 삶)은 노출 21만·9만, 나머지 롱폼 노출 5천~1만. 클릭률은 다 4~5.6%로 비슷 → 차이는 노출. 한 번 볼 때 평균 약 1분 → 처음 1분이 관건.
   적용: 메시지형 제목(시청자에게 말 거는), 8~10분 길이, 처음 1분에 핵심 약속+바로 첫 방법, 어두운 배경+금색 큰 글씨 썸네일, 업로드 정리에 최종 화면·카드·고정 댓글·쇼츠 관련 동영상 연결 정보 포함. 옛날 영상 썸네일·제목은 고치지 않기로 함.
+
+## EP046 아직 모른다 (2026-12-13)
+- 쇼츠 sh133_exhibit(약속 취소 전시회), sh134_onephrase(아직 몰라 한 마디). 새 주인공: 20대 후반 여성, 크림 니트(sh133 img_00). 새 음악: outputs/shorts/pyog_sh133_exhibit/music.mp3 (피아노+앰비언트)
+- 새 손그림 그래픽: tools/gfx_ep046.py (flip/timeline/door_close/door_open/memo/levelup/three/reflect, 어두운 책상 배경, NanumPenScript). 세로 기본, 가로는 "6 1920 1080" 인자. SPEED 환경변수로 빠르게.
+- 쇼츠 빌더: spec "visuals"(mp4 그래픽 섞기), "cap_pause"(문장 중간 긴 쉼 줄이기), "min_tempo".
+- 롱폼: 섹션당 그림 수가 ceil(길이/6)보다 적으면 같은 그림 반복·그래픽 처음부터 재생 → clip_seconds 6, 섹션마다 그림 충분히. title 있는 섹션 첫 화면에 그래픽 두지 말 것(제목 글씨 겹침). 이상한 스톡은 ban_ids.
+- fal.ai 잔액 바닥나면 FAL_BALANCE_EXHAUSTED — 사용자에게 충전 요청.

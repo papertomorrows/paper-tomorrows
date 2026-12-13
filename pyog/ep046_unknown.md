@@ -114,7 +114,7 @@
 
 <!-- section: e1 | visuals: desk lamp night, candle light night | title: 하나 더, 지나간 일 돌아보기 | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, at night under a warm desk lamp she opens a blank notebook, pen ready, calm reflective mood, cozy room, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 이 세 가지를 돕는 습관이 하나 있어요. 지나간 일을 돌아보는 거예요.
-자기 전 조용한 시간에, 종이나 메모를 하나 열어 두세요.
+자기 전 조용한 시간에, 종이 한 장이나 휴대폰 메모장을 열어 두세요.
 
 <!-- section: e2 | visuals: night window city lights, rain window night | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, wrapped in a soft blanket by the window at night, eyes closed, a gentle tender self-compassionate smile, arms hidden under the blanket, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 그리고 그때는 최악이라고 느꼈던 일 하나를 떠올려요. 너무 아픈 일 말고, 지금은 조금 떨어져서 볼 수 있는 일부터요.

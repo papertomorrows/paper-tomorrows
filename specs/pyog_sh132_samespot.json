@@ -1,0 +1,128 @@
+{
+ "id": "pyog_sh132_samespot",
+ "status": "ready-ep042-extra",
+ "hook": "열심히 사는데|왜 제자리일까",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "assets": {
+  "style": "Cinematic photoreal film still, intimate everyday Korean life of a young man, natural window light and warm night lamps, handheld documentary feel, subtle film grain, shallow depth of field, vertical 9:16 composition with one clear subject, his face in the middle of the frame, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "열심히 사는데, 왜 제자리 같을까요?",
+    "caption": "열심히 사는데, 왜 제자리 같을까요?"
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "하루 종일 바빠요. 근데 밤에 누우면 오늘 나 뭐 했지 싶을 때 있잖아요.",
+    "caption": "하루 종일 바빠요. 근데 밤에 누우면 오늘 나 뭐 했지 싶을 때 있잖아요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "열심히 안 해서가 아닐 수 있어요. 왜 하는지 모른 채 달려서일 수 있어요.",
+    "caption": "열심히 안 해서가 아닐 수 있어요. 왜 하는지 모른 채 달려서일 수 있어요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그래서 딱 삼 초만 멈춰 보세요.",
+    "caption": "그래서 딱 3초만 멈춰 보세요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "폰 열 때나 돈 쓸 때 한 번만 물어보는 거예요. <#0.3#>나 이거 왜 하지?",
+    "caption": "폰 열 때나 돈 쓸 때 한 번만 물어보는 거예요. 나 이거 왜 하지?"
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "심심해서인지, 뭔가 피하고 싶어서인지, 진짜 원해서인지요.",
+    "caption": "심심해서인지, 뭔가 피하고 싶어서인지, 진짜 원해서인지요."
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그러면 그냥 새던 시간이 조금씩 보이기 시작해요.",
+    "caption": "그러면 그냥 새던 시간이 조금씩 보이기 시작해요."
+   },
+   {
+    "name": "l07",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "오늘 한 번만 해 보고 댓글로 알려 주세요. 뭐가 보였어요?",
+    "caption": "오늘 한 번만 해 보고 댓글로 알려 주세요. 뭐가 보였어요?"
+   }
+  ],
+  "images": [
+   {
+    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, rushing through a crowded subway station corridor in the evening with his bag on his shoulder, tired face, everyone hurrying around him",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+   },
+   {
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "prompt": "a Korean man in his late twenties with short black hair in a neat two-block cut, clean-shaven, slim build, wearing a heather grey crewneck sweatshirt over a white t-shirt, standing at a convenience store counter holding a snack and a drink, pausing before paying, a thoughtful look",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh129_whythree/img_00.jpg"
+   },
+   {
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "skip": true
+   }
+  ],
+  "animate": []
+ }
+}

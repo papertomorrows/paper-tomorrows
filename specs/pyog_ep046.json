@@ -340,6 +340,7 @@
   84885,
   84973,
   85338,
+  85428,
   85897,
   86001,
   86622,
@@ -398,6 +399,7 @@
   103321,
   103322,
   103485,
+  106026,
   107138,
   107189,
   108482,
@@ -615,6 +617,7 @@
   190346,
   191417,
   191660,
+  192687,
   192792,
   197940,
   197941,
@@ -948,7 +951,7 @@
  "id": "pyog_ep046",
  "script": "pyog/ep046_unknown.md",
  "seed": 461,
- "status": "ready-ep046-full4",
+ "status": "ready-ep046-full5",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -978,7 +981,8 @@
    "outputs/gfx/ep046_flip.mp4"
   ],
   "hook_d": [
-   "outputs/gfx/ep046_three.mp4"
+   "outputs/gfx/ep046_three.mp4",
+   "outputs/shorts/pyog_sh133_exhibit/img_07.jpg"
   ],
   "a4": [
    "outputs/shorts/pyog_sh133_exhibit/img_01.jpg",
@@ -1018,8 +1022,7 @@
    "outputs/shorts/pyog_sh134_onephrase/img_07.jpg"
   ],
   "e3": [
-   "outputs/gfx/ep046_reflect.mp4",
-   "outputs/shorts/pyog_sh133_exhibit/img_06.jpg"
+   "outputs/gfx/ep046_reflect.mp4"
   ],
   "f3": [
    "outputs/shorts/pyog_sh133_exhibit/img_07.jpg"
@@ -1033,6 +1036,9 @@
   "f1b": [
    "outputs/gfx/ep046_three.mp4",
    "outputs/shorts/pyog_sh134_onephrase/img_02.jpg"
+  ],
+  "e2": [
+   "outputs/shorts/pyog_sh133_exhibit/img_06.jpg"
   ]
  },
  "say": {},

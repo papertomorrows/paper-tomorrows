@@ -99,7 +99,7 @@
 처음엔 안 믿겨도 괜찮아요. 살짝 농담처럼 해도 돼요.
 그리고 하나만 찾아보세요. 이 일 때문에 새로 생긴 게 뭐지?
 
-<!-- section: d2c | visuals: door opening light, sunlight window morning | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, browsing calmly through job listings on a laptop at a sunny cafe, a fresh curious look, laptop from behind with no logo, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
+<!-- section: d2c | visuals: sunlight window morning, morning light curtain | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, browsing calmly through job listings on a laptop at a sunny cafe, a fresh curious look, laptop from behind with no logo, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 면접에 떨어졌다면 다시 고를 수 있는 기회가 생긴 거예요. 약속이 취소됐다면 나만의 시간이 생긴 거예요.
 이 질문을 던지는 순간 눈이 닫힌 문에서 새로 열린 문으로 옮겨 가요. 내가 열려 있을 때, 우연처럼 보이는 만남이나 기회가 훨씬 잘 보일 때가 많아요.
 
@@ -114,15 +114,15 @@
 좋은 일도 나중에 어떻게 이어질지는 아직 모르거든요. 들떠서 다 된 것처럼 굴면 그다음에 챙겨야 할 걸 놓치기 쉬워요.
 기뻐하되 조금 겸손하게요. 조용한 감사는 그 흐름을 내 안에 오래 머물게 도와줄 수 있어요.
 
-<!-- section: e1 | visuals: night desk notebook, cozy room night | title: 하나 더, 지나간 일 돌아보기 | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, at night under a warm desk lamp she opens a blank notebook, pen ready, calm reflective mood, cozy room, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
+<!-- section: e1 | visuals: night desk notebook, notebook writing night | title: 하나 더, 지나간 일 돌아보기 | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, at night under a warm desk lamp she opens a blank notebook, pen ready, calm reflective mood, cozy room, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 이 세 가지를 돕는 습관이 하나 있어요. 지나간 일을 돌아보는 거예요.
 자기 전 조용한 시간에, 종이 한 장이나 휴대폰 메모장을 열어 두세요.
 
-<!-- section: e2 | visuals: night window city lights, rain window night | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, wrapped in a soft blanket by the window at night, eyes closed, a gentle tender self-compassionate smile, arms hidden under the blanket, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
+<!-- section: e2 | visuals: rain window night | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, wrapped in a soft blanket by the window at night, eyes closed, a gentle tender self-compassionate smile, arms hidden under the blanket, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 그리고 그때는 최악이라고 느꼈던 일 하나를 떠올려요. 너무 아픈 일 말고, 지금은 조금 떨어져서 볼 수 있는 일부터요.
 먼저 그때의 나를 잠깐 안아 주세요. 그때 정말 힘들었잖아요.
 
-<!-- section: e3 | stock: no -->
+<!-- section: e3 | stock: no | ai: @woman the young Korean woman in her late twenties with shoulder-length dark brown hair and a cream knit sweater, sitting on her sofa at night looking at old photos on her phone with a nostalgic gentle smile, phone held in one hand, warm lamp light, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands -->
 그다음에 물어보는 거예요.
 그 일 덕분에 만난 사람은 누구지? 그 일 덕분에 시작된 건 뭐지?
 그리고 가장 중요한 질문이요. 그 일을 지나오면서 나는 어떻게 달라졌지?

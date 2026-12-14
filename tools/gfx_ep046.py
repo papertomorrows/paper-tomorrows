@@ -15,7 +15,7 @@ GAE = "assets/fonts/Gaegu-Bold.ttf"
 DARKINK = (43, 38, 34, 255)
 LIGHT = (246, 238, 222, 255)
 # dark desk background so white captions stay readable; paper objects keep dark ink
-INK = LIGHT if MODE in ("timeline", "door_close", "door_open", "levelup", "three", "three1", "three2", "three3") else DARKINK
+INK = LIGHT if MODE in ("trynow", "tags", "box", "box_open", "timeline", "door_close", "door_open", "levelup", "three", "three1", "three2", "three3") else DARKINK
 RED = (238, 116, 92, 255) if INK == LIGHT else (214, 92, 70, 255)
 YEL = (255, 206, 84, 150)
 SS = 2  # supersample for smooth strokes
@@ -40,6 +40,13 @@ def paper():
 
 
 BG = paper()
+if MODE == "pen":
+    _im = Image.open(os.environ["IMG"]).convert("RGB")
+    _sc = max(W / _im.width, H / _im.height)
+    _im = _im.resize((int(_im.width * _sc) + 1, int(_im.height * _sc) + 1), Image.LANCZOS)
+    _ox, _oy = (_im.width - W) // 2, int((_im.height - H) * float(os.environ.get("IMG_Y", 0.5)))
+    BG = _im.crop((_ox, _oy, _ox + W, _oy + H)).convert("RGBA")
+    BX, BY, BW, BH = 0, 0, W, H
 
 
 def ease(x):
@@ -333,6 +340,146 @@ def draw(i):
         if t > 4.8:
             c.marker(x0 + 130, y0 + ph * .78 + 6, x0 + 140 + c.tw(qs[2], 72) + 10, ease((t - 4.8) / .5), h=64)
             c.text((x0 + 140, y0 + ph * .78), qs[2], 72, col=RED, anchor="lm")
+    elif MODE == "letter":
+        # handwritten letter: plain ink part, then a red "filled-in" part on an underline
+        lines = os.environ.get("LETTER", "1년 전의 나에게.|나 드디어 [책이 나왔어].|고마워, 그때 [한 줄씩 써 줘서].").split("|")
+        pw, ph = (900, 650) if VERT else (1400, 700)
+        x0, y0 = cx - pw / 2, cy - ph / 2
+        c.d.rounded_rectangle([x0 * SS, y0 * SS, (x0 + pw) * SS, (y0 + ph) * SS], int(14 * SS), fill=(252, 247, 236, 255))
+        n = len(lines)
+        for k in range(1, n + 1):
+            yy = y0 + 40 + k * (ph - 60) / (n + 0.6)
+            c.d.line([(x0 + 40) * SS, (yy + 32) * SS, (x0 + pw - 40) * SS, (yy + 32) * SS], fill=(170, 190, 215, 150), width=2 * SS)
+        per = float(os.environ.get("LINE_T", 1.3))
+        sz = int(os.environ.get("LETTER_SIZE", 64 if VERT else 72))
+        for k, ln in enumerate(lines):
+            yy = y0 + 40 + (k + 1) * (ph - 60) / (n + 0.6)
+            t0 = 0.3 + k * per
+            if "[" in ln:
+                a, rest = ln.split("[", 1); b, tail = rest.split("]", 1)
+            else:
+                a, b, tail = ln, "", ""
+            xa = x0 + 70
+            fa = ease((t - t0) / (per * 0.45))
+            c.text((xa, yy), a, sz, anchor="lm", frac=fa * 1.01)
+            if b:
+                wa = c.tw(a, sz)
+                wb = c.tw(b, sz)
+                ub = ease((t - t0 - per * 0.4) / 0.25)
+                c.line([(xa + wa + 8, yy + 30), (xa + wa + wb + 24, yy + 30)], ub, col=RED, w=4, seed=600 + k)
+                c.text((xa + wa + 14, yy - 2), b, sz, col=RED, anchor="lm", frac=ease((t - t0 - per * 0.5) / (per * 0.45)) * 1.01)
+                c.text((xa + wa + wb + 28, yy), tail, sz, anchor="lm", frac=ease((t - t0 - per * 0.95) / 0.2) * 1.01)
+    elif MODE == "trynow":
+        ttl = os.environ.get("TRY_TITLE", "지금 따라 해 보세요")
+        ph_ = os.environ.get("TRY_TEXT", "아, 나 지금 ___구나")
+        c.d.rounded_rectangle([(cx - BW * .44) * SS, 20 * SS, (cx + BW * .44) * SS, 130 * SS], int(60 * SS), fill=(238, 116, 92, 255))
+        c.text((cx, 72), ttl, 60, col=LIGHT, alpha=ease(t * 3))
+        c.text((cx, 230), ph_, 78, frac=ease((t - .5) / 1.0) * 1.01)
+        # breathing circle: grows 0-3s (inhale), shrinks 3-6s (exhale)
+        ph2 = (t - 1.2) % 6
+        r0 = 70 + 110 * (math.sin(min(ph2, 3) / 3 * math.pi / 2) if ph2 < 3 else math.cos((ph2 - 3) / 3 * math.pi / 2))
+        if t > 1.2:
+            ov = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
+            ImageDraw.Draw(ov).ellipse([(cx - r0) * SS, (cy + 140 - r0) * SS, (cx + r0) * SS, (cy + 140 + r0) * SS], fill=(255, 206, 84, 70))
+            c.im = Image.alpha_composite(c.im, ov.filter(ImageFilter.GaussianBlur(6 * SS))); c.d = ImageDraw.Draw(c.im)
+            c.line(circle_pts(cx, cy + 140, r0, 700, 1.0), 1, w=5, raw=True)
+            c.text((cx, cy + 140), "들이쉬고" if ph2 < 3 else "내쉬고", 56, col=LIGHT)
+    elif MODE == "steps":
+        items = os.environ.get("STEPS", "알아차리기|이름 붙이기|받아들이기").split("|")
+        per = float(os.environ.get("STEP_T", 1.4))
+        pw, ph = (860, 620) if VERT else (1300, 700)
+        x0, y0 = cx - pw / 2, cy - ph / 2
+        c.d.rounded_rectangle([x0 * SS, y0 * SS, (x0 + pw) * SS, (y0 + ph) * SS], int(14 * SS), fill=(252, 247, 236, 255))
+        c.text((x0 + 60, y0 + 70), os.environ.get("STEPS_TITLE", "감정 받아들이기"), 60, col=RED, anchor="lm", frac=ease(t / .6) * 1.01)
+        c.line([(x0 + 60, y0 + 112), (x0 + 60 + c.tw(os.environ.get("STEPS_TITLE", "감정 받아들이기"), 60), y0 + 112)], ease((t - .5) / .4), col=RED, w=4, seed=650)
+        for k, it in enumerate(items):
+            yy = y0 + 200 + k * (ph - 240) / max(1, len(items) - 0.4)
+            t0 = 0.7 + k * per
+            c.text((x0 + 70, yy), f"{k+1}.", 70, anchor="lm", alpha=ease((t - t0) * 3))
+            c.text((x0 + 150, yy), it, 70, anchor="lm", frac=ease((t - t0) / (per * .5)) * 1.01)
+            if t > t0 + per * .7:
+                xe = x0 + 150 + c.tw(it, 70) + 40
+                c.line([(xe, yy), (xe + 18, yy + 20), (xe + 52, yy - 26)], ease((t - t0 - per * .7) / .25), col=RED, w=7, seed=660 + k)
+    elif MODE == "checklist":
+        items = os.environ.get("CHECK", "1년 뒤의 나에게 편지 쓰기|걱정이에게 운전은 내가|2분짜리 한 표").split("|")
+        pw, ph = (880, 640) if VERT else (1300, 720)
+        x0, y0 = cx - pw / 2, cy - ph / 2
+        c.d.rounded_rectangle([x0 * SS, y0 * SS, (x0 + pw) * SS, (y0 + ph) * SS], int(14 * SS), fill=(252, 247, 236, 255))
+        c.text((cx, y0 + 80), os.environ.get("CHECK_TITLE", "오늘 할 일"), 70, col=RED, frac=ease(t / .6) * 1.01)
+        for k, it in enumerate(items):
+            yy = y0 + 210 + k * (ph - 260) / max(1, len(items) - 0.5)
+            t0 = 0.6 + k * 1.0
+            c.line([(x0 + 70, yy - 26), (x0 + 122, yy - 26), (x0 + 122, yy + 26), (x0 + 70, yy + 26), (x0 + 70, yy - 26)], ease((t - t0) * 3), w=5, seed=700 + k)
+            c.text((x0 + 150, yy), it, 60, anchor="lm", frac=ease((t - t0) / .7) * 1.01)
+            if t > t0 + .8:
+                c.line([(x0 + 76, yy - 2), (x0 + 94, yy + 18), (x0 + 130, yy - 34)], ease((t - t0 - .8) / .25), col=RED, w=7, seed=710 + k)
+    elif MODE == "tags":
+        names = os.environ.get("TAGS", "불안|질투|서운함").split("|")
+        cols = [(255, 236, 190, 255), (220, 236, 255, 255), (255, 214, 214, 255)]
+        for k, nm in enumerate(names):
+            t0 = 0.3 + k * 0.9
+            a = ease((t - t0) / .45)
+            if a <= 0:
+                continue
+            tx = cx + (k - 1) * (BW * .31 if VERT else 420)
+            ty = cy - 30 + (k % 2) * 90 - (1 - a) * 160
+            ang = (-6, 5, -3)[k % 3]
+            tg = Image.new("RGBA", (int(280 * SS), int(150 * SS)), (0, 0, 0, 0)); td = ImageDraw.Draw(tg)
+            td.rounded_rectangle([0, 0, 280 * SS - 1, 150 * SS - 1], int(16 * SS), fill=cols[k % 3])
+            td.ellipse([24 * SS, 60 * SS, 44 * SS, 80 * SS], fill=(46, 41, 37, 255))
+            f = ImageFont.truetype(PEN, int(78 * TS * SS * 1.3))
+            td.text((160 * SS, 75 * SS), nm, font=f, fill=DARKINK, anchor="mm")
+            tg = tg.rotate(ang, resample=Image.BICUBIC, expand=True)
+            m = tg.split()[3].point(lambda v: int(v * a))
+            tg.putalpha(m)
+            c.im.alpha_composite(tg, (int((tx - tg.width / SS / 2) * SS), int((ty - tg.height / SS / 2) * SS)))
+            c.d = ImageDraw.Draw(c.im)
+        if t > 3.2:
+            c.text((cx, BH - 70), os.environ.get("TAGS_TEXT", "좋든 싫든, 일단 인정해요"), 66, frac=ease((t - 3.2) / .8) * 1.01)
+    elif MODE in ("box", "box_open"):
+        bx, by_ = cx - (BW * .22 if VERT else 360), cy + 120
+        op = ease((t - 1.5) / 1.0) if MODE == "box_open" else 0
+        # box body
+        c.line([(bx - 110, by_ - 120), (bx + 110, by_ - 120), (bx + 110, by_ + 90), (bx - 110, by_ + 90), (bx - 110, by_ - 120)], ease(t * 2), w=6, seed=800)
+        lid_up = 120 * op
+        c.line([(bx - 125, by_ - 120 - lid_up), (bx + 125, by_ - 120 - lid_up - 40 * op)], ease(t * 2), w=7, seed=801)
+        c.text((bx, by_ - 10), "덮어 둔", 50, alpha=ease((t - .4) * 2))
+        c.text((bx, by_ + 45), "감정", 50, alpha=ease((t - .4) * 2))
+        # stick figure
+        fx = cx + (BW * .2 if VERT else 320) - (0 if MODE == "box_open" else 60 * ease((t - 1.6) / 1.2)) + (90 * ease((t - 2.6) / 1.4) if MODE == "box_open" else 0)
+        fy = by_ - 40
+        c.line(circle_pts(fx, fy - 120, 34, 810, 1.0), ease((t - .6) * 2), w=5, raw=True)
+        c.line([(fx, fy - 86), (fx, fy + 20)], ease((t - .7) * 2), w=6, seed=811)
+        c.line([(fx, fy + 20), (fx - 30, fy + 100)], ease((t - .8) * 2), w=6, seed=812)
+        c.line([(fx, fy + 20), (fx + 30, fy + 100)], ease((t - .8) * 2), w=6, seed=813)
+        c.line([(fx, fy - 50), (fx + 45, fy - 10)], ease((t - .8) * 2), w=6, seed=814)
+        c.line([(fx, fy - 50), (fx - 45, fy - 30)], ease((t - .8) * 2), w=6, seed=815)
+        if MODE == "box":
+            # rope from box pulling the figure back
+            c.line([(bx + 110, by_ - 30), (fx - 45, fy - 30)], ease((t - 1.1) / .6), col=RED, w=5, seed=820)
+            if t > 2.4:
+                arrow(c, (fx + 10, fy - 200), (fx - 110, fy - 200), ease((t - 2.4) / .5), 830, col=RED)
+                c.text((cx, 40), os.environ.get("BOX_TEXT", "예전의 선택으로 다시"), 66, col=RED, frac=ease((t - 2.4) / .8) * 1.01)
+        else:
+            if op > 0:
+                ov = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
+                ImageDraw.Draw(ov).polygon([((bx - 100) * SS, (by_ - 120) * SS), ((bx + 100) * SS, (by_ - 120) * SS), ((bx + 230) * SS, (by_ - 460) * SS), ((bx - 230) * SS, (by_ - 460) * SS)], fill=(255, 206, 84, int(120 * op)))
+                c.im = Image.alpha_composite(c.im, ov.filter(ImageFilter.GaussianBlur(14 * SS))); c.d = ImageDraw.Draw(c.im)
+            if t > 2.6:
+                arrow(c, (fx - 60, fy - 200), (fx + 80, fy - 200), ease((t - 2.6) / .5), 840, col=RED)
+                c.text((cx, 40), os.environ.get("BOX_TEXT", "그 빈자리에서 새로운 선택을"), 66, col=RED, frac=ease((t - 2.6) / .8) * 1.01)
+    elif MODE == "pen":
+        # hand-drawn annotation over a photo: circle at PX,PY (fractions), arrow + label
+        px, py = float(os.environ.get("PX", .5)) * W, float(os.environ.get("PY", .5)) * H
+        r = float(os.environ.get("PR", .12)) * W
+        c.line(circle_pts(px, py, r, 900, 1.1), ease((t - .3) / .7), col=(255, 214, 70, 255), w=8, raw=True)
+        lx, ly = float(os.environ.get("LX", .5)) * W, float(os.environ.get("LY", .2)) * H
+        if t > 1.0:
+            arrow(c, (lx, ly + 40), (px + (r * .7 if lx > px else -r * .7), py - r * .7), ease((t - 1.0) / .5), 910, col=(255, 214, 70, 255), w=7)
+            lab = os.environ.get("PEN_TEXT", "몸이 먼저 신호를 보내요")
+            wl = c.tw(lab, 64)
+            c.d.rounded_rectangle([(lx - wl / 2 - 24) * SS, (ly - 52) * SS, (lx + wl / 2 + 24) * SS, (ly + 44) * SS], int(18 * SS), fill=(20, 18, 16, int(190 * ease((t - 1.2) * 3))))
+            c.text((lx, ly - 4), lab, 64, col=(255, 214, 70, 255), frac=ease((t - 1.3) / .7) * 1.01)
     return c.out()
 
 

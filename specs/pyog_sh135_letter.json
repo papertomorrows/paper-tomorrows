@@ -1,0 +1,144 @@
+{
+ "id": "pyog_sh135_letter",
+ "status": "ready-ep047-assets",
+ "hook": "1년 뒤의 나에게서|편지가 왔어요",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "cap_pause": 0.45,
+ "min_tempo": 0.93,
+ "visuals": [
+  "img_00.jpg",
+  "gfx_letter1.mp4",
+  "img_02.jpg",
+  "img_03.jpg",
+  "img_04.jpg",
+  "gfx_letter2.mp4",
+  "gfx_flip.mp4",
+  "img_07.jpg"
+ ],
+ "assets": {
+  "style": "Cinematic photoreal film still, intimate everyday Korean life of a young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, natural soft light, handheld documentary feel, subtle film grain, shallow depth of field, vertical 9:16 composition with one clear subject, his face in the middle of the frame, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "어느 날 1년 뒤의 나에게서 편지가 왔다고 생각해 보세요.",
+    "caption": "어느 날 1년 뒤의 나에게서 편지가 왔다고 생각해 보세요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "1년 전의 나에게. 나 드디어 책이 나왔어. 서점에서 내 이름이 적힌 책을 처음 봤을 때 손이 떨리더라.",
+    "caption": "1년 전의 나에게. 나 드디어 책이 나왔어. 서점에서 내 이름이 적힌 책을 처음 봤을 때 손이 떨리더라."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "우리 집도 생겼어. 아침에 창문을 열면 햇살이 들어오는 집이야.",
+    "caption": "우리 집도 생겼어. 아침에 창문을 열면 햇살이 들어오는 집이야."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그리고 고마워. 피곤한 날에도 한 줄씩 원고를 써 줘서. 귀찮은 날에도 운동화를 신어 줘서.",
+    "caption": "그리고 고마워. 피곤한 날에도 한 줄씩 원고를 써 줘서. 귀찮은 날에도 운동화를 신어 줘서."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그런 네가 정말 자랑스러워.",
+    "caption": "그런 네가 정말 자랑스러워."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "이 편지 오늘 직접 써 보세요. 이룰 거야가 아니라 이뤘어로요.",
+    "caption": "이 편지 오늘 직접 써 보세요. 이룰 거야가 아니라 이뤘어로요."
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "바라는 마음은 지금 없다는 데서 출발하지만 감사하는 마음은 이미 있다는 데서 출발해요.",
+    "caption": "바라는 마음은 지금 없다는 데서 출발하지만 감사하는 마음은 이미 있다는 데서 출발해요."
+   },
+   {
+    "name": "l07",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "1년 뒤의 내가 보내는 편지 첫 문장 댓글로 남겨 주세요.",
+    "caption": "1년 뒤의 내가 보내는 편지 첫 문장 댓글로 남겨 주세요."
+   }
+  ],
+  "images": [
+   {
+    "prompt": "At night he sits at a small wooden desk under a warm lamp holding a plain cream envelope with both hands, looking at it with curious surprised eyes, the envelope has no writing."
+   },
+   {
+    "skip": true
+   },
+   {
+    "ref": 0,
+    "prompt": "Morning in a bright new apartment, he opens a large window with one hand and morning sunlight pours onto his face, the other hand relaxed at his side, a deep content smile."
+   },
+   {
+    "ref": 0,
+    "prompt": "Late at night he sits at his desk typing on a laptop with tired but determined eyes, a mug beside him, lamp light, laptop seen from the side with no logo."
+   },
+   {
+    "ref": 0,
+    "prompt": "In a cozy bookstore he holds a hardcover book with a plain blank cover in both hands, looking at it with a moved proud smile and slightly wet eyes, bookshelves softly blurred behind."
+   },
+   {
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "ref": 0,
+    "prompt": "At a sunny cafe window table he writes a letter on cream paper with a pen in his right hand, his left hand holding the paper, a gentle hopeful smile."
+   }
+  ],
+  "animate": [],
+  "music": "Warm gentle fingerpicked acoustic guitar with soft ambient pads and a light airy texture, hopeful and intimate like writing a letter to yourself, slow 72 bpm, calm and spacious for spoken narration, no vocals, no drums",
+  "music_seconds": 180
+ }
+}

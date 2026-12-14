@@ -208,15 +208,15 @@ def draw(i):
         if abs(sx) > 0.15:
             al = min(1, abs(sx) * 1.4)
             if front:
-                c.text((cx, cy - (170 if VERT else 240)), "그때는", 64, alpha=al * ease(t * 2))
+                c.text((cx, cy - (170 if VERT else 240)), os.environ.get("FLIP_A1", "그때는"), 64, alpha=al * ease(t * 2))
                 face(c, cx, cy - 10, 95, "sad", min(1, t / 1.0), 21)
-                c.text((cx, cy + (165 if VERT else 230)), "최악이었던 일", 80, alpha=al * ease(t * 2 - .4))
+                c.text((cx, cy + (165 if VERT else 230)), os.environ.get("FLIP_A2", "최악이었던 일"), 80, alpha=al * ease(t * 2 - .4))
             else:
                 k = t - T - 0.35
-                c.text((cx, cy - (170 if VERT else 240)), "지나고 보니", 64, alpha=al)
+                c.text((cx, cy - (170 if VERT else 240)), os.environ.get("FLIP_B1", "지나고 보니"), 64, alpha=al)
                 heart(c, cx, cy - 5, 5.6 if VERT else 7, ease(k / 1.0))
                 c.marker(cx - (240 if VERT else 330), cy + (172 if VERT else 238), cx + (240 if VERT else 330), ease((k - .8) / .6), h=60)
-                c.text((cx, cy + (165 if VERT else 230)), "고마운 일", 88, col=RED, alpha=al * ease(k * 2))
+                c.text((cx, cy + (165 if VERT else 230)), os.environ.get("FLIP_B2", "고마운 일"), 88, col=RED, alpha=al * ease(k * 2))
     elif MODE == "timeline":
         ys = cy + 40
         xs = [cx - BW * .34, cx, cx + BW * .34] if VERT else [cx - 520, cx, cx + 520]
@@ -343,7 +343,7 @@ def draw(i):
     elif MODE == "letter":
         # handwritten letter: plain ink part, then a red "filled-in" part on an underline
         lines = os.environ.get("LETTER", "1년 전의 나에게.|나 드디어 [책이 나왔어].|고마워, 그때 [한 줄씩 써 줘서].").split("|")
-        pw, ph = (900, 650) if VERT else (1400, 700)
+        pw, ph = (980, 680) if VERT else (1400, 700)
         x0, y0 = cx - pw / 2, cy - ph / 2
         c.d.rounded_rectangle([x0 * SS, y0 * SS, (x0 + pw) * SS, (y0 + ph) * SS], int(14 * SS), fill=(252, 247, 236, 255))
         n = len(lines)
@@ -351,7 +351,7 @@ def draw(i):
             yy = y0 + 40 + k * (ph - 60) / (n + 0.6)
             c.d.line([(x0 + 40) * SS, (yy + 32) * SS, (x0 + pw - 40) * SS, (yy + 32) * SS], fill=(170, 190, 215, 150), width=2 * SS)
         per = float(os.environ.get("LINE_T", 1.3))
-        sz = int(os.environ.get("LETTER_SIZE", 64 if VERT else 72))
+        sz = int(os.environ.get("LETTER_SIZE", 74 if VERT else 72))
         for k, ln in enumerate(lines):
             yy = y0 + 40 + (k + 1) * (ph - 60) / (n + 0.6)
             t0 = 0.3 + k * per
@@ -377,13 +377,13 @@ def draw(i):
         c.text((cx, 230), ph_, 78, frac=ease((t - .5) / 1.0) * 1.01)
         # breathing circle: grows 0-3s (inhale), shrinks 3-6s (exhale)
         ph2 = (t - 1.2) % 6
-        r0 = 70 + 110 * (math.sin(min(ph2, 3) / 3 * math.pi / 2) if ph2 < 3 else math.cos((ph2 - 3) / 3 * math.pi / 2))
+        r0 = 100 + 150 * (math.sin(min(ph2, 3) / 3 * math.pi / 2) if ph2 < 3 else math.cos((ph2 - 3) / 3 * math.pi / 2))
         if t > 1.2:
             ov = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
             ImageDraw.Draw(ov).ellipse([(cx - r0) * SS, (cy + 140 - r0) * SS, (cx + r0) * SS, (cy + 140 + r0) * SS], fill=(255, 206, 84, 70))
             c.im = Image.alpha_composite(c.im, ov.filter(ImageFilter.GaussianBlur(6 * SS))); c.d = ImageDraw.Draw(c.im)
             c.line(circle_pts(cx, cy + 140, r0, 700, 1.0), 1, w=5, raw=True)
-            c.text((cx, cy + 140), "들이쉬고" if ph2 < 3 else "내쉬고", 56, col=LIGHT)
+            c.text((cx, cy + 140), "들이쉬고" if ph2 < 3 else "내쉬고", 70, col=LIGHT)
     elif MODE == "steps":
         items = os.environ.get("STEPS", "알아차리기|이름 붙이기|받아들이기").split("|")
         per = float(os.environ.get("STEP_T", 1.4))
@@ -459,7 +459,7 @@ def draw(i):
             c.line([(bx + 110, by_ - 30), (fx - 45, fy - 30)], ease((t - 1.1) / .6), col=RED, w=5, seed=820)
             if t > 2.4:
                 arrow(c, (fx + 10, fy - 200), (fx - 110, fy - 200), ease((t - 2.4) / .5), 830, col=RED)
-                c.text((cx, 40), os.environ.get("BOX_TEXT", "예전의 선택으로 다시"), 66, col=RED, frac=ease((t - 2.4) / .8) * 1.01)
+                c.text((cx, 110), os.environ.get("BOX_TEXT", "예전의 선택으로 다시"), 66, col=RED, frac=ease((t - 2.4) / .8) * 1.01)
         else:
             if op > 0:
                 ov = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
@@ -467,7 +467,7 @@ def draw(i):
                 c.im = Image.alpha_composite(c.im, ov.filter(ImageFilter.GaussianBlur(14 * SS))); c.d = ImageDraw.Draw(c.im)
             if t > 2.6:
                 arrow(c, (fx - 60, fy - 200), (fx + 80, fy - 200), ease((t - 2.6) / .5), 840, col=RED)
-                c.text((cx, 40), os.environ.get("BOX_TEXT", "그 빈자리에서 새로운 선택을"), 66, col=RED, frac=ease((t - 2.6) / .8) * 1.01)
+                c.text((cx, 110), os.environ.get("BOX_TEXT", "그 빈자리에서 새로운 선택을"), 66, col=RED, frac=ease((t - 2.6) / .8) * 1.01)
     elif MODE == "pen":
         # hand-drawn annotation over a photo: circle at PX,PY (fractions), arrow + label
         px, py = float(os.environ.get("PX", .5)) * W, float(os.environ.get("PY", .5)) * H
@@ -487,7 +487,13 @@ p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt
                       "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", OUT], stdin=subprocess.PIPE)
 for i in range(N):
     fr = BG.copy()
-    fr.alpha_composite(draw(i), (BX, BY))
+    lay = draw(i)
+    Z = float(os.environ.get("ZOOM", 1))
+    if Z != 1:
+        big = lay.resize((int(BW * Z), int(BH * Z)), Image.LANCZOS)
+        ox, oy = (big.width - BW) // 2, (big.height - BH) // 2
+        lay = big.crop((ox, oy, ox + BW, oy + BH))
+    fr.alpha_composite(lay, (BX, BY))
     p.stdin.write(fr.convert("RGB").tobytes())
 p.stdin.close(); p.wait()
 print("ok", OUT)

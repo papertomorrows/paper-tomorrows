@@ -21,17 +21,17 @@
 여기서 오늘의 핵심 단어가 나와요. 정체성이요.
 정체성은 내가 나를 어떤 사람이라고 믿고 있는지예요. 나는 원래 이런 사람이야, 할 때의 그 이런 사람이요.
 
-<!-- section: i2 | visuals: old photographs box, childhood memories photos | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, sitting on the floor looking through an old cardboard box of school notebooks and faded photos with a wistful heavy face, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters; @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, sitting on his bed at night looking at an old childhood photo of himself on his phone with a wistful heavy face, phone held in one hand, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: i2 | visuals: family photo album, old photographs box | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, sitting on the floor looking through an old cardboard box of school notebooks and faded photos with a wistful heavy face, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters; @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, sitting on his bed at night looking at an old childhood photo of himself on his phone with a wistful heavy face, phone held in one hand, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 이 믿음은 대부분 지나온 경험에서 왔어요. 몇 번 해 봤는데 안 됐던 기억, 누군가 나한테 했던 말, 그때 느꼈던 부끄러움 같은 것들이요. 그게 쌓여서 나는 원래 돈이랑 안 친해, 나는 끈기가 없어, 나는 사랑받기 어려운 사람이야 같은 문장이 돼요.
 
-<!-- section: i3 | visuals: running shoes park bench, empty park bench morning | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, late at night on his bed tapping the buy button on a shopping app on his phone with an uneasy guilty face, phone held in one hand, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters; @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, sitting on a park bench in workout clothes with a discouraged face, looking down, sneakers on, early morning, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: i3 | visuals: sneakers morning run, morning jogging park | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, late at night on his bed tapping the buy button on a shopping app on his phone with an uneasy guilty face, phone held in one hand, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters; @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, sitting on a park bench in workout clothes with a discouraged face, looking down, sneakers on, early morning, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 이 문장은 생각보다 힘이 세요. 내 선택을 미리 정해 두는 자동 설정 같은 거예요.
 돈과 안 친하다고 믿는 사람은 돈이 생기면 왠지 불안해서 빨리 써 버리기 쉬워요. 끈기가 없다고 믿는 사람은 사흘째 되는 날, 역시 나는 안 돼 하면서 그만둘 이유를 찾기 쉽고요.
 
 <!-- section: i4 | visuals: sticky notes wall, colorful sticky notes | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, standing in front of a wall covered with blank colorful sticky notes, arms crossed, doubtful tired face, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 그래서 확언만으로는 잘 안 바뀔 때가 많아요. 입으로는 나는 풍요로워 하는데, 안쪽에서는 여전히 나는 돈이랑 안 친해 라고 믿고 있으니까요. 둘이 부딪히면 결국 익숙한 쪽이 이겨요.
 
-<!-- section: i5 | visuals: coins jar saving, stepping stones path -->
+<!-- section: i5 | visuals: footprints sand, stepping stones path -->
 그럼 자동 설정은 어떻게 바꿀까요? 증거로 바꿔요.
 습관에 관한 책으로 유명한 제임스 클리어는 이렇게 말했어요. 우리가 하는 모든 행동은 내가 되고 싶은 사람에게 던지는 한 표라고요.
 
@@ -91,7 +91,7 @@
 이 목소리를 다루는 재밌는 방법이 있어요. 예전의 나에게 별명을 붙여 주는 거예요.
 불안을 자주 데려오는 쪽이면 걱정이, 자꾸 미루게 만드는 쪽이면 귀찮이, 사고 싶게 만드는 쪽이면 지름이처럼요. 게임 속에 같이 다니는 캐릭터라고 생각하면 돼요.
 
-<!-- section: m2c | visuals: calm lake reflection, quiet forest path | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, stopping on a quiet sidewalk mid-walk, pausing with a thoughtful noticing look, as if listening to himself, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: m2c | stock: no | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, stopping on a quiet sidewalk mid-walk, pausing with a thoughtful noticing look, as if listening to himself, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 그리고 그 목소리가 올라오면 이렇게 해 보세요.
 먼저 알아차려요. 아, 걱정이 왔구나. 이름을 부르는 순간, 그 목소리가 내 전부가 아니라 내 안의 한 부분이라는 게 느껴져요.
 다음엔 물어봐요. 걱정아, 뭐가 그렇게 걱정돼? 그러면 그 밑의 진짜 감정이 보일 때가 많아요. 또 실패해서 창피할까 봐, 돈이 없어질까 봐, 거절당할까 봐요.
@@ -112,11 +112,11 @@
 내 집이 갖고 싶다면, 통장 하나에 내 집이라고 이름을 붙이고 천 원만 넣어요.
 몸을 가볍게 만들고 싶다면, 운동복으로 갈아입기만 해요.
 
-<!-- section: m3c | visuals: night lamp desk, cozy bedroom night | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, in bed at night under a warm bedside lamp typing a short note on his phone with a satisfied small smile, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: m3c | stock: no | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, in bed at night under a warm bedside lamp typing a short note on his phone with a satisfied small smile, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 너무 작아서 이게 뭐가 되나 싶죠. 그런데 이 작은 행동의 진짜 목적은 결과가 아니라 증거예요. 나는 이걸 하는 사람이다 라는 증거요.
 그래서 마지막으로, 자기 전에 메모장에 딱 한 줄만 적어요. 오늘 1년 뒤의 내가 고마워할 행동, 뭐 했지?
 
-<!-- section: m3d | visuals: notebook journal writing, night lamp desk -->
+<!-- section: m3d | stock: no -->
 한 문장 썼다. 천 원 넣었다. 걱정이가 왔는데 운전대는 내가 잡았다.
 이 한 줄들이 모이면, 나는 원래 이런 사람이야 라는 문장을 바꿔 줄 진짜 증거가 돼요.
 
@@ -128,7 +128,7 @@
 두 번째, 방해하는 목소리가 올라오면 별명으로 불러요. 알아차리고, 무엇이 걱정되는지 물어보고, 그 감정을 느껴 준 다음, 운전은 내가 할게 하고 말해요.
 세 번째, 편지 속 행동을 2분짜리로 줄여서 오늘 해요. 그리고 밤에 한 줄로 적어요.
 
-<!-- section: f2 | visuals: sunrise window, morning light room | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, standing at a bright window in the morning looking at his reflection in the glass, smiling warmly, sunlight, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: f2 | stock: no | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, standing at a bright window in the morning looking at his reflection in the glass, smiling warmly, sunlight, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 처음에 말씀드렸죠. 우리 뇌는 미래의 나를 남처럼 느낀다고요. 오늘 편지를 한 줄이라도 써 본다면, 그 사람은 조금 더 나에게 가까워질 수 있어요.
 
 <!-- section: f3 | visuals: sunset city lights, evening calm city | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, sitting on his sofa in the evening typing on his phone with both thumbs, warm soft smile, cozy lamp light, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->

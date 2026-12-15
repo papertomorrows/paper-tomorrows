@@ -84,9 +84,11 @@
   6539,
   6847,
   7127,
+  7418,
   7924,
   8016,
   8131,
+  8153,
   8249,
   8255,
   8346,
@@ -216,6 +218,7 @@
   33460,
   33891,
   33902,
+  34329,
   34886,
   35590,
   35780,
@@ -323,6 +326,7 @@
   76888,
   77854,
   79155,
+  79552,
   79906,
   81945,
   84618,
@@ -369,6 +373,7 @@
   90877,
   91060,
   91333,
+  91679,
   91833,
   91851,
   92778,
@@ -379,6 +384,7 @@
   99535,
   100065,
   100579,
+  102135,
   102354,
   102355,
   102356,
@@ -421,6 +427,7 @@
   110724,
   111292,
   111293,
+  112056,
   112890,
   112893,
   112957,
@@ -546,6 +553,7 @@
   149391,
   151255,
   151296,
+  151297,
   151765,
   151766,
   152265,
@@ -612,6 +620,7 @@
   186344,
   187612,
   188595,
+  188778,
   188870,
   189189,
   189547,
@@ -938,7 +947,9 @@
   360429,
   361881,
   361912,
+  364184,
   364655,
+  367098,
   367164,
   367502,
   367684,
@@ -981,7 +992,7 @@
  "id": "pyog_ep047",
  "script": "pyog/ep047_future.md",
  "seed": 471,
- "status": "ready-ep047-full3",
+ "status": "ready-ep047-full4",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -1074,7 +1085,9 @@
    "outputs/shorts/pyog_sh135_letter/img_07.jpg"
   ],
   "m2c": [
-   "outputs/gfx/ep047_steps_nick.mp4"
+   "outputs/gfx/ep047_steps_nick.mp4",
+   "outputs/shorts/pyog_sh136_feel/img_07.jpg",
+   "outputs/gfx/ep047_pen_chest.mp4"
   ],
   "m2d": [
    "outputs/gfx/ep047_trynow2.mp4"
@@ -1087,23 +1100,28 @@
    "outputs/gfx/ep047_vote_bank.mp4"
   ],
   "m3d": [
-   "outputs/gfx/ep047_letter_votes.mp4"
+   "outputs/gfx/ep047_letter_votes.mp4",
+   "outputs/shorts/pyog_sh135_letter/img_04.jpg",
+   "outputs/gfx/ep047_vote.mp4"
   ],
   "f1": [
    "outputs/shorts/pyog_sh135_letter/img_07.jpg"
   ],
   "f1b": [
    "outputs/gfx/ep047_checklist.mp4",
-   "outputs/shorts/pyog_sh136_feel/img_02.jpg"
+   "outputs/shorts/pyog_sh136_feel/img_02.jpg",
+   "outputs/shorts/pyog_sh135_letter/img_00.jpg"
   ],
   "m1f": [
    "outputs/gfx/ep047_letter_full.mp4"
   ],
   "m3c": [
-   "outputs/shorts/pyog_sh135_letter/img_07.jpg"
+   "outputs/shorts/pyog_sh135_letter/img_07.jpg",
+   "outputs/gfx/ep047_memo_proof.mp4"
   ],
   "f2": [
-   "outputs/shorts/pyog_sh135_letter/img_02.jpg"
+   "outputs/shorts/pyog_sh135_letter/img_02.jpg",
+   "outputs/gfx/ep047_letter_full.mp4"
   ]
  },
  "say": {},

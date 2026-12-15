@@ -31,7 +31,7 @@
 <!-- section: i4 | visuals: sticky notes wall, colorful sticky notes | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, standing in front of a wall covered with blank colorful sticky notes, arms crossed, doubtful tired face, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 그래서 확언만으로는 잘 안 바뀔 때가 많아요. 입으로는 나는 풍요로워 하는데, 안쪽에서는 여전히 나는 돈이랑 안 친해 라고 믿고 있으니까요. 둘이 부딪히면 결국 익숙한 쪽이 이겨요.
 
-<!-- section: i5 | visuals: footprints sand, stepping stones path -->
+<!-- section: i5 | visuals: stepping stones path, small steps stairs -->
 그럼 자동 설정은 어떻게 바꿀까요? 증거로 바꿔요.
 습관에 관한 책으로 유명한 제임스 클리어는 이렇게 말했어요. 우리가 하는 모든 행동은 내가 되고 싶은 사람에게 던지는 한 표라고요.
 
@@ -91,7 +91,7 @@
 이 목소리를 다루는 재밌는 방법이 있어요. 예전의 나에게 별명을 붙여 주는 거예요.
 불안을 자주 데려오는 쪽이면 걱정이, 자꾸 미루게 만드는 쪽이면 귀찮이, 사고 싶게 만드는 쪽이면 지름이처럼요. 게임 속에 같이 다니는 캐릭터라고 생각하면 돼요.
 
-<!-- section: m2c | stock: no | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, stopping on a quiet sidewalk mid-walk, pausing with a thoughtful noticing look, as if listening to himself, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: m2c | visuals: calm lake reflection, sunlight water ripples | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, stopping on a quiet sidewalk mid-walk, pausing with a thoughtful noticing look, as if listening to himself, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 그리고 그 목소리가 올라오면 이렇게 해 보세요.
 먼저 알아차려요. 아, 걱정이 왔구나. 이름을 부르는 순간, 그 목소리가 내 전부가 아니라 내 안의 한 부분이라는 게 느껴져요.
 다음엔 물어봐요. 걱정아, 뭐가 그렇게 걱정돼? 그러면 그 밑의 진짜 감정이 보일 때가 많아요. 또 실패해서 창피할까 봐, 돈이 없어질까 봐, 거절당할까 봐요.

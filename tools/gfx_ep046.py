@@ -15,7 +15,7 @@ GAE = "assets/fonts/Gaegu-Bold.ttf"
 DARKINK = (43, 38, 34, 255)
 LIGHT = (246, 238, 222, 255)
 # dark desk background so white captions stay readable; paper objects keep dark ink
-INK = LIGHT if MODE in ("trynow", "tags", "box", "box_open", "timeline", "door_close", "door_open", "levelup", "three", "three1", "three2", "three3") else DARKINK
+INK = LIGHT if MODE in ("vote", "trynow", "tags", "box", "box_open", "timeline", "door_close", "door_open", "levelup", "three", "three1", "three2", "three3") else DARKINK
 RED = (238, 116, 92, 255) if INK == LIGHT else (214, 92, 70, 255)
 YEL = (255, 206, 84, 150)
 SS = 2  # supersample for smooth strokes
@@ -42,6 +42,12 @@ def paper():
 BG = paper()
 if MODE == "pen":
     _im = Image.open(os.environ["IMG"]).convert("RGB")
+    if os.environ.get("IMG_FIT"):
+        _bg = _im.resize((W, int(_im.height * W / _im.width))).crop((0, 0, W, H)).filter(ImageFilter.GaussianBlur(40))
+        _bg = Image.eval(_bg, lambda v: int(v * 0.45))
+        _fg = _im.resize((int(_im.width * H / _im.height), H), Image.LANCZOS)
+        _bg.paste(_fg, ((W - _fg.width) // 2, 0))
+        _im = _bg
     _sc = max(W / _im.width, H / _im.height)
     _im = _im.resize((int(_im.width * _sc) + 1, int(_im.height * _sc) + 1), Image.LANCZOS)
     _ox, _oy = (_im.width - W) // 2, int((_im.height - H) * float(os.environ.get("IMG_Y", 0.5)))
@@ -214,7 +220,8 @@ def draw(i):
             else:
                 k = t - T - 0.35
                 c.text((cx, cy - (170 if VERT else 240)), os.environ.get("FLIP_B1", "지나고 보니"), 64, alpha=al)
-                heart(c, cx, cy - 5, 5.6 if VERT else 7, ease(k / 1.0))
+                if os.environ.get("FLIP_ICON", "heart") == "heart":
+                    heart(c, cx, cy - 5, 5.6 if VERT else 7, ease(k / 1.0))
                 c.marker(cx - (240 if VERT else 330), cy + (172 if VERT else 238), cx + (240 if VERT else 330), ease((k - .8) / .6), h=60)
                 c.text((cx, cy + (165 if VERT else 230)), os.environ.get("FLIP_B2", "고마운 일"), 88, col=RED, alpha=al * ease(k * 2))
     elif MODE == "timeline":
@@ -314,7 +321,7 @@ def draw(i):
             arrow(c, (xx, yb - 80), (xx, yb - 48), ease((t - 1.6 - k * .9) / .4), 200 + k, w=5)
         c.text((cx, yb + 140), "LEVEL UP", 96, col=RED, font=GAE, alpha=ease((t - 4.3) * 2))
     elif MODE in ("three", "three1", "three2", "three3"):
-        items = ["감정은 다 느끼고 + 아직 몰라", "또 얼마나 좋은 일이 생기려고?", "좋은 일엔 조용히 감사"]
+        items = os.environ.get("THREE", "감정은 다 느끼고 + 아직 몰라|또 얼마나 좋은 일이 생기려고?|좋은 일엔 조용히 감사").split("|")
         hi = {"three": 3, "three1": 0, "three2": 1, "three3": 2}[MODE]
         for k, s_ in enumerate(items):
             yy = (120 if VERT else 150) + k * (BH - (200 if VERT else 280)) / 2.0
@@ -415,20 +422,23 @@ def draw(i):
                 c.line([(x0 + 76, yy - 2), (x0 + 94, yy + 18), (x0 + 130, yy - 34)], ease((t - t0 - .8) / .25), col=RED, w=7, seed=710 + k)
     elif MODE == "tags":
         names = os.environ.get("TAGS", "불안|질투|서운함").split("|")
+        td0 = ImageDraw.Draw(Image.new("RGBA", (10, 10)))
         cols = [(255, 236, 190, 255), (220, 236, 255, 255), (255, 214, 214, 255)]
         for k, nm in enumerate(names):
             t0 = 0.3 + k * 0.9
             a = ease((t - t0) / .45)
             if a <= 0:
                 continue
-            tx = cx + (k - 1) * (BW * .31 if VERT else 420)
+            tx = cx + (k - 1) * (BW * .31 if VERT else float(os.environ.get("TAG_GAP", 520)))
             ty = cy - 30 + (k % 2) * 90 - (1 - a) * 160
             ang = (-6, 5, -3)[k % 3]
-            tg = Image.new("RGBA", (int(280 * SS), int(150 * SS)), (0, 0, 0, 0)); td = ImageDraw.Draw(tg)
-            td.rounded_rectangle([0, 0, 280 * SS - 1, 150 * SS - 1], int(16 * SS), fill=cols[k % 3])
+            f = ImageFont.truetype(PEN, int(float(os.environ.get("TAG_SIZE", 78)) * TS * SS * 1.3))
+            tw_ = (td0.textbbox((0, 0), nm, font=f)[2]) / SS
+            tgw = max(280, tw_ + 110)
+            tg = Image.new("RGBA", (int(tgw * SS), int(150 * SS)), (0, 0, 0, 0)); td = ImageDraw.Draw(tg)
+            td.rounded_rectangle([0, 0, tgw * SS - 1, 150 * SS - 1], int(16 * SS), fill=cols[k % 3])
             td.ellipse([24 * SS, 60 * SS, 44 * SS, 80 * SS], fill=(46, 41, 37, 255))
-            f = ImageFont.truetype(PEN, int(78 * TS * SS * 1.3))
-            td.text((160 * SS, 75 * SS), nm, font=f, fill=DARKINK, anchor="mm")
+            td.text(((tgw / 2 + 25) * SS, 75 * SS), nm, font=f, fill=DARKINK, anchor="mm")
             tg = tg.rotate(ang, resample=Image.BICUBIC, expand=True)
             m = tg.split()[3].point(lambda v: int(v * a))
             tg.putalpha(m)
@@ -459,7 +469,7 @@ def draw(i):
             c.line([(bx + 110, by_ - 30), (fx - 45, fy - 30)], ease((t - 1.1) / .6), col=RED, w=5, seed=820)
             if t > 2.4:
                 arrow(c, (fx + 10, fy - 200), (fx - 110, fy - 200), ease((t - 2.4) / .5), 830, col=RED)
-                c.text((cx, 110), os.environ.get("BOX_TEXT", "예전의 선택으로 다시"), 66, col=RED, frac=ease((t - 2.4) / .8) * 1.01)
+                c.text((cx, float(os.environ.get("BOX_TY", 110))), os.environ.get("BOX_TEXT", "예전의 선택으로 다시"), 66, col=RED, frac=ease((t - 2.4) / .8) * 1.01)
         else:
             if op > 0:
                 ov = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
@@ -467,7 +477,7 @@ def draw(i):
                 c.im = Image.alpha_composite(c.im, ov.filter(ImageFilter.GaussianBlur(14 * SS))); c.d = ImageDraw.Draw(c.im)
             if t > 2.6:
                 arrow(c, (fx - 60, fy - 200), (fx + 80, fy - 200), ease((t - 2.6) / .5), 840, col=RED)
-                c.text((cx, 110), os.environ.get("BOX_TEXT", "그 빈자리에서 새로운 선택을"), 66, col=RED, frac=ease((t - 2.6) / .8) * 1.01)
+                c.text((cx, float(os.environ.get("BOX_TY", 110))), os.environ.get("BOX_TEXT", "그 빈자리에서 새로운 선택을"), 66, col=RED, frac=ease((t - 2.6) / .8) * 1.01)
     elif MODE == "pen":
         # hand-drawn annotation over a photo: circle at PX,PY (fractions), arrow + label
         px, py = float(os.environ.get("PX", .5)) * W, float(os.environ.get("PY", .5)) * H
@@ -480,6 +490,30 @@ def draw(i):
             wl = c.tw(lab, 64)
             c.d.rounded_rectangle([(lx - wl / 2 - 24) * SS, (ly - 52) * SS, (lx + wl / 2 + 24) * SS, (ly + 44) * SS], int(18 * SS), fill=(20, 18, 16, int(190 * ease((t - 1.2) * 3))))
             c.text((lx, ly - 4), lab, 64, col=(255, 214, 70, 255), frac=ease((t - 1.3) / .7) * 1.01)
+    elif MODE == "vote":
+        # ballot box: small slips drop in one by one, each a tiny action
+        bx, byb = cx, cy + 60
+        bw, bh = 360, 230
+        c.line([(bx - bw / 2, byb - bh / 2), (bx + bw / 2, byb - bh / 2), (bx + bw / 2, byb + bh / 2), (bx - bw / 2, byb + bh / 2), (bx - bw / 2, byb - bh / 2)], ease(t * 2), w=6, seed=950)
+        c.d.line([(bx - 90) * SS, (byb - bh / 2) * SS, (bx + 90) * SS, (byb - bh / 2) * SS], fill=(20, 18, 16, 255), width=int(14 * SS))
+        c.text((bx, byb + 20), os.environ.get("VOTE_BOX", "새로운 나"), 70, col=RED, alpha=ease((t - .4) * 2))
+        slips = os.environ.get("VOTES", "한 문장 쓰기|천 원 넣기|운동복 입기").split("|")
+        for k, sl in enumerate(slips):
+            t0 = 0.9 + k * 1.2
+            a_ = ease((t - t0) / .9)
+            if a_ <= 0:
+                continue
+            sx_ = bx + (k - 1) * 330 * (1 - a_)
+            sy_ = (byb - bh / 2 - 330) + 300 * a_
+            if a_ < 1:
+                w_ = c.tw(sl, 50) + 50
+                c.d.rounded_rectangle([(sx_ - w_ / 2) * SS, (sy_ - 40) * SS, (sx_ + w_ / 2) * SS, (sy_ + 40) * SS], int(10 * SS), fill=(252, 247, 236, 255))
+                c.text((sx_, sy_), sl, 50, col=DARKINK)
+            else:
+                c.text((bx - BW * .36 + k * 0, 110 + k * 90), "✓ " if False else "", 10)
+                c.text((cx + (k - 1) * 540, 60), "+1 " + sl, 54, alpha=ease((t - t0 - .9) * 3))
+        if t > 4.8:
+            c.text((cx, BH - 20), os.environ.get("VOTE_TEXT", "행동 하나 = 한 표"), 72, col=RED, frac=ease((t - 4.8) / .6) * 1.01)
     return c.out()
 
 

@@ -961,7 +961,7 @@
  "id": "pyog_ep047",
  "script": "pyog/ep047_future.md",
  "seed": 471,
- "status": "ready-ep047-voice1",
+ "status": "ready-ep047-voice2",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -988,7 +988,8 @@
  ],
  "short_media": {
   "h1": [
-   "outputs/shorts/pyog_sh136_feel/img_01.jpg"
+   "outputs/shorts/pyog_sh136_feel/img_01.jpg",
+   "outputs/shorts/pyog_sh136_feel/img_00.jpg"
   ],
   "h3": [
    "outputs/gfx/ep047_three.mp4",
@@ -1074,9 +1075,6 @@
   "f1b": [
    "outputs/gfx/ep047_checklist.mp4",
    "outputs/shorts/pyog_sh136_feel/img_02.jpg"
-  ],
-  "h2": [
-   "outputs/shorts/pyog_sh136_feel/img_00.jpg"
   ]
  },
  "say": {},

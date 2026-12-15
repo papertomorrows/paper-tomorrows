@@ -961,7 +961,7 @@
  "id": "pyog_ep047",
  "script": "pyog/ep047_future.md",
  "seed": 471,
- "status": "ready-ep047-voice2",
+ "status": "ready-ep047-full1",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -1082,5 +1082,5 @@
  "short_pan": 0.2,
  "spoken_clean": true,
  "voice_check": true,
- "voice_only": true
+ "voice_only": false
 }

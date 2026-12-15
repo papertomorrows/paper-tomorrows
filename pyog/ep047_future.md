@@ -96,7 +96,7 @@
 먼저 알아차려요. 아, 걱정이 왔구나. 이름을 부르는 순간, 그 목소리가 내 전부가 아니라 내 안의 한 부분이라는 게 느껴져요.
 다음엔 물어봐요. 걱정아, 뭐가 그렇게 걱정돼? 그러면 그 밑의 진짜 감정이 보일 때가 많아요. 또 실패해서 창피할까 봐, 돈이 없어질까 봐, 거절당할까 봐요.
 
-<!-- section: m2d | visuals: calm ocean waves, deep breath sky | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, driving a car calmly on a road at golden hour, both hands on the steering wheel, a calm confident small smile, seen from the passenger side, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: m2d | visuals: calm ocean waves, deep breath sky | ai: @man the young Korean man in his early thirties with short neat black hair, thin round glasses and a soft grey hoodie, driving a car calmly on a road at golden hour, both hands on a plain steering wheel with no logo or emblem, a calm confident small smile, seen from the passenger side, no brand logos anywhere, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 그 감정이 반갑지 않아도, 몇 번의 숨 동안 그냥 느껴 줘요. 그래, 무서울 수 있어. 느껴도 괜찮아.
 마지막으로 이렇게 말해 주세요. 알려 줘서 고마워. 같이 가도 돼. 근데 운전은 내가 할게.
 

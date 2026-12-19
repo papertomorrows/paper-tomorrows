@@ -7,7 +7,7 @@
 하지만 새해 결심은 1월 중순쯤 흐지부지될 때가 많아요. 왜 그럴까요? 순서가 하나 빠져서예요.
 물이 꽉 찬 컵에는 새 물을 부을 수 없잖아요. 올해의 서운함과 지친 마음, 못 끝낸 일들이 꽉 차 있으면, 새 계획이 들어갈 자리가 없어요. 그래서 비우기가 먼저예요.
 
-<!-- section: h3 | visuals: korean traditional house night, lantern night -->
+<!-- section: h3 | visuals: korean traditional house night -->
 우리 조상들은 이 순서를 알고 있었어요.
 한 해의 마지막 밤이 되면, 집 안의 불을 전부 켰어요. 방에도 켜고, 부엌에도 켜고, 장독대와 뒷간까지 밝혔어요.
 그리고 새벽닭이 울 때까지 잠을 자지 않았어요. 그 밤에 지난 한 해를 돌아보고, 새해를 계획했어요.
@@ -19,7 +19,7 @@
 3단계와 4단계는 채우기예요. 내년에 정말 이루고 싶은 걸, 현실에서 이뤄지게 계획하고 맞이해요.
 특히 3단계에서는, 시간이 하나도 없는 사람도 내년 소원을 이루는 게임 설계법을 알려 드릴게요.
 
-<!-- section: s1a | visuals: wooden spoon bowl, traditional korean kitchen | ai: an old brass spoon and a small brass bowl wrapped in a cloth bundle placed on the wooden floor of a traditional Korean hanok veranda at dusk, ready to be returned, no people, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, no text, no letters -->
+<!-- section: s1a | stock: no | ai: an old brass spoon and a small brass bowl wrapped in a cloth bundle placed on the wooden floor of a traditional Korean hanok veranda at dusk, ready to be returned, no people, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, no text, no letters -->
 자, 1단계예요. 머릿속 비우기.
 옛사람들은 섣달그믐이 되면, 빌린 물건을 전부 주인에게 돌려줬어요. 숟가락 하나라도 남의 집에서 설을 보내면 서러워서 운다는 말까지 있었대요. 끝내지 못한 일을 새해까지 들고 가지 않으려고 한 거예요.
 
@@ -81,14 +81,14 @@
 이해하기 쉽게 한 사람을 정해 놓고 끝까지 같이 따라가 볼게요. 이 사람은 낮에 하루 종일 일하고, 저녁엔 집안일까지 해요. 그런데 내년엔 꼭 내 이름으로 돈을 벌어 보고 싶어요.
 
 <!-- section: s3f | visuals: calendar pages, four seasons tree -->
-첫째, 1년을 네 시즌으로 나눠요.
-석 달씩 나누는 거예요. 1월부터 3월까지가 시즌 일이에요. 4월부터 6월까지가 시즌 이. 이렇게 1년에 네 시즌이에요.
+첫째, 1년을 시즌 네 개로 나눠요.
+석 달씩 나누는 거예요. 1월부터 3월까지가 시즌 일이에요. 4월부터 6월까지가 시즌 이. 이렇게 1년에 시즌이 네 개예요.
 
 <!-- section: s3f2 | visuals: autumn leaves, cherry blossom -->
 그리고 시즌마다 메인 퀘스트를 딱 하나만 정해요.
 메인 퀘스트는 게임에서 꼭 깨야 하는 제일 중요한 임무예요. 나머지 소원은 사이드 퀘스트예요. 사이드 퀘스트는 멈추지만 않을 만큼 아주 조금씩만 해요.
 
-<!-- section: s3g | visuals: juggling balls, carrying many boxes -->
+<!-- section: s3g | stock: no -->
 왜 하나만일까요? 양손에 짐을 가득 들면 문을 못 열잖아요. 시간이 부족할수록, 모든 소원을 한꺼번에 하려고 하면 다 조금씩 하다가 다 같이 멈추기 쉬워요. 대신 한 시즌에 하나씩 확실히 깨면, 1년 뒤엔 네 개가 남아요.
 
 <!-- section: s3h | visuals: dominoes falling | stock: no | ai: @woman the young Korean woman in her early thirties with a chin-length black bob haircut and a cream cable-knit sweater, kneeling on the living room floor carefully setting up a long line of plain wooden dominoes, about to tip the first one with her index finger, playful focused face, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters; close-up of a long line of plain wooden dominoes toppling one after another on a wooden table, motion blur, no people, cinematic photoreal film still, natural soft light, subtle film grain, shallow depth of field, no text, no letters -->

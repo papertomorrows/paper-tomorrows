@@ -112,6 +112,7 @@
   11051,
   11186,
   11467,
+  11640,
   12418,
   12421,
   12633,
@@ -276,6 +277,7 @@
   54081,
   56237,
   56997,
+  57770,
   57922,
   58142,
   58151,
@@ -494,6 +496,7 @@
   133178,
   133206,
   133485,
+  133487,
   133511,
   133601,
   133608,
@@ -561,6 +564,7 @@
   146400,
   146944,
   148537,
+  148542,
   148596,
   149391,
   151255,
@@ -877,6 +881,7 @@
   289131,
   289855,
   290914,
+  290920,
   291922,
   292821,
   292822,
@@ -1009,7 +1014,7 @@
  "id": "pyog_ep048",
  "script": "pyog/ep048_yearend.md",
  "seed": 481,
- "status": "ready-ep048-fix1",
+ "status": "ready-ep048-fix2",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -1059,7 +1064,8 @@
    "outputs/shorts/pyog_sh137_light/img_04.jpg"
   ],
   "s1a": [
-   "outputs/gfx/ep048_stage1.mp4"
+   "outputs/gfx/ep048_stage1.mp4",
+   "outputs/shorts/pyog_sh137_light/img_01.jpg"
   ],
   "s1c": [
    "outputs/gfx/ep048_baskets.mp4"
@@ -1093,7 +1099,8 @@
   ],
   "s3g": [
    "outputs/shorts/pyog_sh138_season/img_01.jpg",
-   "outputs/shorts/pyog_sh138_season/img_00.jpg"
+   "outputs/shorts/pyog_sh138_season/img_00.jpg",
+   "outputs/shorts/pyog_sh137_light/img_07.jpg"
   ],
   "s3h": [
    "outputs/gfx/ep048_domino.mp4"

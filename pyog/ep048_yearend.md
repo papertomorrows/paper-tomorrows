@@ -37,7 +37,7 @@
 두 번째 바구니는 오래 걸리는 일이에요. 이건 지금 하지 말고, 내년 언제 할지 날짜만 정해서 옆에 적어요. 신기하게도 날짜만 정해 둬도, 그 일이 머릿속을 맴도는 게 줄어든다는 연구가 있어요.
 세 번째 바구니는 솔직히 안 할 것 같은 일이에요. 이건 인정하고 목록에서 지워요. 지우는 것도 비우기예요.
 
-<!-- section: s1e | visuals: bird flying sky sunset, calm sunset sky | ai: @woman the young Korean woman in her early thirties with a chin-length black bob haircut and a cream cable-knit sweater, standing by an open window at sunset with her eyes closed, both hands resting gently on her chest, a peaceful letting-go expression, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: s1e | visuals: bird flying sky sunset, calm sunset sky | ai: @woman the young Korean woman in her early thirties with a chin-length black bob haircut and a cream cable-knit sweater, standing by an open window at sunset with her eyes closed, both hands resting gently on her chest, a peaceful letting-go expression, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters; @woman the young Korean woman in her early thirties with a chin-length black bob haircut and a cream cable-knit sweater, writing one short line on a small slip of paper at her desk, then holding it with both hands with a soft resolved look, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 마지막으로 하나 더요. 올해 보내 주고 싶은 습관이나 생각을 딱 하나만 골라요. 나를 자꾸 작게 만드는 말버릇이나, 나는 원래 안 돼 같은 오래된 생각이요.
 그리고 소리 내서 말해 주세요. 그동안 고마웠어. 이제 보내 줄게.
 
@@ -58,7 +58,7 @@
 <!-- section: s2e | visuals: sunlight window room | ai: @woman the young Korean woman in her early thirties with a chin-length black bob haircut and a cream cable-knit sweater, pulling open the curtains of her living room so bright morning light floods in, a fresh excited smile, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 자, 이제 비웠어요. 여기서부터가 진짜 설레는 부분이에요.
 
-<!-- section: s3a | visuals: compass map, compass hand -->
+<!-- section: s3a | visuals: compass, hiking map trail -->
 3단계예요. 이제 비운 자리를 채울 거예요. 오늘 영상에서 제일 중요한 부분이니까, 천천히 하나씩 같이 가 볼게요.
 먼저 나침반이에요.
 길을 갈 때 나침반이 있으면 헤매지 않잖아요. 내년의 나침반은 기분이에요. 내 영혼이 내년에 어떤 기분으로 살고 싶어 하는지를 정하는 거예요. 풍요, 설렘, 평화 같은 거요.
@@ -83,13 +83,15 @@
 <!-- section: s3f | visuals: calendar pages, four seasons tree -->
 첫째, 1년을 네 시즌으로 나눠요.
 석 달씩 나누는 거예요. 1월부터 3월까지가 시즌 일이에요. 4월부터 6월까지가 시즌 이. 이렇게 1년에 네 시즌이에요.
+
+<!-- section: s3f2 | visuals: autumn leaves, cherry blossom -->
 그리고 시즌마다 메인 퀘스트를 딱 하나만 정해요.
 메인 퀘스트는 게임에서 꼭 깨야 하는 제일 중요한 임무예요. 나머지 소원은 사이드 퀘스트예요. 사이드 퀘스트는 멈추지만 않을 만큼 아주 조금씩만 해요.
 
 <!-- section: s3g | visuals: juggling balls, carrying many boxes -->
 왜 하나만일까요? 양손에 짐을 가득 들면 문을 못 열잖아요. 시간이 부족할수록, 모든 소원을 한꺼번에 하려고 하면 다 조금씩 하다가 다 같이 멈추기 쉬워요. 대신 한 시즌에 하나씩 확실히 깨면, 1년 뒤엔 네 개가 남아요.
 
-<!-- section: s3h | visuals: dominoes falling -->
+<!-- section: s3h | visuals: dominoes falling | stock: no | ai: @woman the young Korean woman in her early thirties with a chin-length black bob haircut and a cream cable-knit sweater, kneeling on the living room floor carefully setting up a long line of plain wooden dominoes, about to tip the first one with her index finger, playful focused face, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters; close-up of a long line of plain wooden dominoes toppling one after another on a wooden table, motion blur, no people, cinematic photoreal film still, natural soft light, subtle film grain, shallow depth of field, no text, no letters -->
 그럼 시즌 일에는 뭘 메인으로 할까요? 이렇게 물어보세요. 이게 이뤄지면 나머지도 쉬워지는 건 뭘까?
 도미노를 떠올려 보세요. 첫 번째 도미노를 넘기면 나머지가 같이 넘어가잖아요. 그 첫 번째 도미노를 찾는 거예요.
 우리 예시의 사람은 돈이에요. 수입이 조금이라도 생기면 마음에 여유가 생기고, 다른 소원에 쓸 힘도 생기니까요. 물론 사람마다 달라요. 누군가에게는 건강이 첫 번째 도미노일 수 있어요.
@@ -97,7 +99,7 @@
 <!-- section: s3i | visuals: new notebook pen, spring sunlight -->
 시즌으로 나누면 좋은 게 하나 더 있어요. 아까 말씀드린 새 공책 기억나시죠? 시즌이 바뀔 때마다 새 공책이 한 권씩 생기는 거예요. 중간에 넘어져도 괜찮아요. 다음 시즌 첫날, 새 공책을 펴고 다시 시작하면 돼요.
 
-<!-- section: s3j | visuals: watermelon slices, cutting watermelon | ai: a whole watermelon on a wooden cutting board next to neat bite-sized slices, bright kitchen, no people, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, no text, no letters -->
+<!-- section: s3j | stock: no | ai: a whole watermelon on a wooden cutting board next to neat bite-sized slices, bright kitchen, no people, cinematic photoreal film still, intimate everyday Korean life, natural soft light, subtle film grain, shallow depth of field, no text, no letters; a large whole watermelon next to a sharp kitchen knife on a wooden counter in a bright kitchen, ready to be cut, no people, cinematic photoreal film still, natural soft light, subtle film grain, shallow depth of field, no text, no letters -->
 둘째, 메인 퀘스트를 잘게 쪼개요.
 내 이름으로 돈 벌기. 이대로는 너무 커요. 커다란 수박을 통째로 한입에 먹을 수는 없잖아요. 먹기 좋게 잘라야 해요.
 그래서 세 번 잘라요.

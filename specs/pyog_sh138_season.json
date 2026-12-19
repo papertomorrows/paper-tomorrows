@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh138_season",
- "status": "ready-ep048-redraw2",
+ "status": "ready-ep048-revoice1",
  "hook": "소원은 한 번에|하나씩",
  "hook_size": 96,
  "hook_hi": 1,
@@ -92,7 +92,7 @@
     "lang": "Korean",
     "text": "한 시즌에 하나씩 확실히 깨면, 1년 뒤엔 네 개가 남아요.",
     "caption": "한 시즌에 하나씩 확실히 깨면, 1년 뒤엔 네 개가 남아요.",
-    "skip": true
+    "skip": false
    },
    {
     "name": "l06",
@@ -138,8 +138,7 @@
     "skip": true
    },
    {
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh137_light/img_04.jpg",
-    "prompt": "She stands in the narrow entrance hallway of her apartment facing a closed white front door, pressing a sheet of blank white paper flat against the door with both hands at chest height, turning her head slightly toward the camera with a hopeful smile, warm ceiling light."
+    "skip": true
    }
   ],
   "animate": []

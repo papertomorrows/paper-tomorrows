@@ -1014,7 +1014,7 @@
  "id": "pyog_ep048",
  "script": "pyog/ep048_yearend.md",
  "seed": 481,
- "status": "ready-ep048-fix2",
+ "status": "done-ep048",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,

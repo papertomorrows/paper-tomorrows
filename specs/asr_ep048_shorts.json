@@ -1,1 +1,8 @@
-{"id": "asr_ep048_shorts", "status": "ready-check2", "shorts": ["specs/pyog_sh137_light.json", "specs/pyog_sh138_season.json"]}
+{
+ "id": "asr_ep048_shorts",
+ "status": "done-ep048",
+ "shorts": [
+  "specs/pyog_sh137_light.json",
+  "specs/pyog_sh138_season.json"
+ ]
+}

@@ -306,13 +306,13 @@ def draw(i):
             a = ease((t - t0 - .35) / .5)
             sx_ = cx + (j % 2 * 2 - 1) * 60
             sy_ = 80
-            tx_ = gap * (b + .5) + (cnt[b] % 2 * 2 - 1) * 40
-            ty_ = byb - bh * .62 - cnt[b] * 22
+            tx_ = gap * (b + .5) + (cnt[b] % 2 * 2 - 1) * 70
+            ty_ = byb - bh * .7 - cnt[b] * 40
             x = sx_ + (tx_ - sx_) * a
             y = sy_ + (ty_ - sy_) * a
-            w_ = c.tw(tx, 44) + 46
-            papercard(c, x - w_ / 2, y - 34, x + w_ / 2, y + 34, 8)
-            c.text((x, y), tx, 44, col=DARKINK)
+            w_ = c.tw(tx, 54) + 50
+            papercard(c, x - w_ / 2, y - 42, x + w_ / 2, y + 42, 8)
+            c.text((x, y), tx, 54, col=DARKINK)
             cnt[b] += 1
     elif MODE == "compass":
         words = E("WORDS", "풍요|설렘|평화").split("|")
@@ -565,7 +565,7 @@ def draw(i):
                 sx, sy, R = qx + gw / 4, qy + gh * .36, 46
                 star = [(sx + (R if q % 2 == 0 else R * .45) * math.cos(-math.pi / 2 + q * math.pi / 5), sy + (R if q % 2 == 0 else R * .45) * math.sin(-math.pi / 2 + q * math.pi / 5)) for q in range(11)]
                 c.d.polygon([(x * SS, y * SS) for x, y in star], fill=(255, 196, 60, int(255 * s_)))
-        c.text((cx, BH - 45), E("SEND", "한 시즌에 메인 퀘스트 하나"), 54, col=GOLD, frac=ease((t - 5.4) / .7) * 1.01)
+        c.text((cx, BH - 45), E("SEND", "한 시즌에 메인 퀘스트 하나"), 54, col=GOLD, frac=ease((t - 4.4) / .7) * 1.01)
     elif MODE == "bokjori":
         # door with a game-map sheet taped on it
         dw, dh = (520, 660) if VERT else (460, 680)

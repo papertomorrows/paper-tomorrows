@@ -1,22 +1,18 @@
-voice check: 5/16 lines flagged
+voice check: 4/16 lines flagged
 
-!! pyog_sh137_light l00 match=0.967
+!! pyog_sh137_light l00 match=1.000
   SAY: 옛날 우리 조상들은 한 해의 마지막 밤, 집 안의 불을 하나도 빠짐없이 켰어요.
-  HEARD: 옛날 우리 조상들은 한 해의 마지막 밤 집안의 풀을 하나도 빠짐없이 켰어요.
-  DIFF replace: [밤집안의|불|을하나도] -> [풀]
+  HEARD: 옛날 우리 조상들은 한 해의 마지막 밤 집안의 불을 하나도 빠짐없이 켰어요.
+  PAUSE 0.67s between [조상들은] and [해의]
 
-!! pyog_sh137_light l01 match=0.957
+ok pyog_sh137_light l01 match=1.000
   SAY: 방에도 켜고, 부엌에도 켜고, 장독대와 뒷간까지 밝혔어요.
-  HEARD: 방에도 켜고 부엌에도 켜고 장독대와 뒷광까지 밝혔어요.
-  DIFF replace: [독대와뒷|간|까지밝혔] -> [광]
+  HEARD: 방에도 켜고 부엌에도 켜고 장독대와 뒷간까지 밝혔어요.
 
 !! pyog_sh137_light l02 match=1.000
   SAY: 그리고 새벽닭이 울 때까지 잠을 자지 않았어요. 잠들면 눈썹이 하얗게 센다는 말까지 있었대요.
   HEARD: 그리고 새벽 닭이 울 때까지 잠을 자지 않았어요. 잠들면 눈썹이 하얗게 센다는 말까지 있었대요.
-  PAUSE 0.47s between [그리고] and [닭이]
-  PAUSE 0.54s between [잠들면] and [하얗게]
-  PAUSE 0.51s between [눈썹이] and [센다는]
-  PAUSE 0.42s between [하얗게] and [말까지]
+  PAUSE 0.56s between [그리고] and [닭이]
 
 ok pyog_sh137_light l03 match=1.000
   SAY: 묵은 해의 나쁜 기운은 내보내고, 환해진 집으로 새해의 복을 맞이하려고요.
@@ -63,7 +59,6 @@ ok pyog_sh138_season l04 match=0.973
   SAY: 한 시즌에 하나씩 확실히 깨면, 1년 뒤엔 네 개가 남아요.
   HEARD: 한 시즌에 하나씩 확실히 깨면 1년 뒤엔 4개가 남아요.
   DIFF replace: [1년뒤엔|네|개가남아] -> [4]
-  PAUSE 0.47s between [시즌에] and [확실히]
 
 ok pyog_sh138_season l06 match=1.000
   SAY: 중간에 넘어져도 괜찮아요. 다음 시즌 첫날, 새로 시작하면 되니까요.

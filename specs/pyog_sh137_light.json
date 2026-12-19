@@ -1,0 +1,145 @@
+{
+ "id": "pyog_sh137_light",
+ "status": "ready-ep048",
+ "hook": "조상들이 마지막 밤|불을 다 켠 까닭",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "cap_pause": 0.45,
+ "min_tempo": 0.93,
+ "visuals": [
+  "gfx_hanok.mp4",
+  "img_01.jpg",
+  "img_02.jpg",
+  "img_00.jpg",
+  "img_04.jpg",
+  "gfx_thanks.mp4",
+  "img_06.jpg",
+  "img_07.jpg"
+ ],
+ "assets": {
+  "style": "Cinematic photoreal film still, intimate everyday Korean life of a young Korean woman in her early thirties with a chin-length black bob haircut and a cream cable-knit sweater, natural soft light, handheld documentary feel, subtle film grain, shallow depth of field, vertical 9:16 composition with one clear subject, her face in the middle of the frame, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "옛날 우리 조상들은 한 해의 마지막 밤, 집 안의 불을 하나도 빠짐없이 켰어요.",
+    "caption": "옛날 우리 조상들은 한 해의 마지막 밤, 집 안의 불을 하나도 빠짐없이 켰어요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "방에도 켜고, 부엌에도 켜고, 장독대와 뒷간까지 밝혔어요.",
+    "caption": "방에도 켜고, 부엌에도 켜고, 장독대와 뒷간까지 밝혔어요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그리고 새벽닭이 울 때까지 잠을 자지 않았어요. 잠들면 눈썹이 하얗게 센다는 말까지 있었대요.",
+    "caption": "그리고 새벽닭이 울 때까지 잠을 자지 않았어요. 잠들면 눈썹이 하얗게 센다는 말까지 있었대요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "묵은 해의 나쁜 기운은 내보내고, 환해진 집으로 새해의 복을 맞이하려고요.",
+    "caption": "묵은 해의 나쁜 기운은 내보내고, 환해진 집으로 새해의 복을 맞이하려고요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "올해 마지막 밤, 이렇게 따라 해 보세요. 불을 하나씩 켜면서 그 공간에 인사하는 거예요.",
+    "caption": "올해 마지막 밤, 이렇게 따라 해 보세요. 불을 하나씩 켜면서 그 공간에 인사하는 거예요."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "침실에는 나를 쉬게 해 줘서 고마워. 부엌에는 나를 먹여 줘서 고마워.",
+    "caption": "침실에는 나를 쉬게 해 줘서 고마워. 부엌에는 나를 먹여 줘서 고마워."
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "마지막으로 거울 앞에서 올해의 나에게 말해 주세요. 힘든 날에도 버텨 줘서 고마워.",
+    "caption": "마지막으로 거울 앞에서 올해의 나에게 말해 주세요. 힘든 날에도 버텨 줘서 고마워."
+   },
+   {
+    "name": "l07",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "올해 가장 고마웠던 공간은 어디였나요? 댓글로 알려 주세요.",
+    "caption": "올해 가장 고마웠던 공간은 어디였나요? 댓글로 알려 주세요."
+   }
+  ],
+  "images": [
+   {
+    "prompt": "At night she stands in the open front doorway of her small modern apartment, warm golden light spilling out from inside onto her, she looks out into the dark hallway with a calm hopeful expression, both arms relaxed at her sides."
+   },
+   {
+    "plain": true,
+    "prompt": "A traditional Korean hanok house at night in winter, every paper window and sliding door glowing warm orange from inside, a stone platform with large brown onggi earthenware jars lit by a small lantern, dark blue night sky, light snow on the tiled roof. Cinematic photoreal film still, Korean, natural soft light, subtle film grain, shallow depth of field, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "Pale blue dawn breaking over the curved tiled roof of a traditional Korean hanok, a rooster silhouette standing on a low stone wall, warm light still glowing in the paper windows, quiet winter morning. Cinematic photoreal film still, Korean, natural soft light, subtle film grain, shallow depth of field, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "skip": true
+   },
+   {
+    "ref": 0,
+    "prompt": "In a dim hallway at night she presses a wall light switch with her right hand and a warm ceiling light comes on above her, she smiles softly, her left hand relaxed at her side."
+   },
+   {
+    "skip": true
+   },
+   {
+    "ref": 0,
+    "prompt": "In a warmly lit bedroom at night she stands in front of a large round mirror, looking at her own reflection with a tender, slightly teary smile, both hands resting on the edge of a wooden dresser."
+   },
+   {
+    "ref": 0,
+    "prompt": "Late at night she sits on a sofa in a cozy living room where every lamp is glowing warmly, wrapped in a soft blanket, holding a mug with both hands, a peaceful content smile."
+   }
+  ],
+  "animate": [],
+  "music": "Gentle Korean gayageum plucked melody with soft warm ambient pads and a faint low drone, quiet winter night, nostalgic and hopeful, slow 68 bpm, calm and spacious for spoken narration, no vocals, no drums",
+  "music_seconds": 180
+ }
+}

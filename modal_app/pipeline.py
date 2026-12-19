@@ -849,7 +849,7 @@ def main(spec: str):
         img_specs = [p if isinstance(p, dict) else {"prompt": p} for p in a.get("images", [])]
         a["images"] = [d.get("prompt", "") for d in img_specs]
         # {"skip": true} keeps an existing image; {"prompt", "ref_url"} redraws one against an already published image
-        imgs = [generate_image.spawn(f"{d['prompt']} {a.get('style', '')}", 3000 + i, iw, ih)
+        imgs = [generate_image.spawn(f"{d['prompt']} {'' if d.get('plain') else a.get('style', '')}", 3000 + i, iw, ih)
                 if "ref" not in d and "ref_url" not in d and not d.get("skip") else None for i, d in enumerate(img_specs)]
         for name, c in calls.items():
             try:
@@ -865,7 +865,7 @@ def main(spec: str):
                     if attempt == 0:
                         u, data = c.get()
                     else:
-                        u, data = generate_image.remote(f"{a['images'][i]} {a.get('style', '')}", 3000 + i, iw, ih)
+                        u, data = generate_image.remote(f"{a['images'][i]} {'' if img_specs[i].get('plain') else a.get('style', '')}", 3000 + i, iw, ih)
                     (out / f"img_{i:02d}.jpg").write_bytes(data)
                     urls[i] = u
                     break

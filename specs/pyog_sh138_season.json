@@ -1,0 +1,144 @@
+{
+ "id": "pyog_sh138_season",
+ "status": "ready-ep048",
+ "hook": "소원은 한 번에|하나씩",
+ "hook_size": 96,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "cap_pause": 0.45,
+ "min_tempo": 0.93,
+ "visuals": [
+  "img_00.jpg",
+  "img_01.jpg",
+  "gfx_seasons.mp4",
+  "gfx_quest.mp4",
+  "gfx_domino.mp4",
+  "img_05.jpg",
+  "img_06.jpg",
+  "img_07.jpg"
+ ],
+ "assets": {
+  "style": "Cinematic photoreal film still, intimate everyday Korean life of a young Korean woman in her early thirties with a chin-length black bob haircut and a cream cable-knit sweater, natural soft light, handheld documentary feel, subtle film grain, shallow depth of field, vertical 9:16 composition with one clear subject, her face in the middle of the frame, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "내년 소원을 한꺼번에 다 하려고 하면, 다 같이 멈추기 쉬워요.",
+    "caption": "내년 소원을 한꺼번에 다 하려고 하면, 다 같이 멈추기 쉬워요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "양손에 짐을 가득 들면 문을 못 열잖아요.",
+    "caption": "양손에 짐을 가득 들면 문을 못 열잖아요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그래서 1년을 네 시즌으로 나눠 보세요. 석 달씩이요.",
+    "caption": "그래서 1년을 네 시즌으로 나눠 보세요. 석 달씩이요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "시즌마다 메인 퀘스트는 딱 하나. 나머지 소원은 사이드 퀘스트로 아주 조금씩만 이어 가요.",
+    "caption": "시즌마다 메인 퀘스트는 딱 하나. 나머지 소원은 사이드 퀘스트로 아주 조금씩만 이어 가요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "시즌 일에는 뭘 고를까요? 이게 이뤄지면 나머지도 쉬워지는 것. 첫 번째 도미노를 고르면 돼요.",
+    "caption": "시즌 1에는 뭘 고를까요? 이게 이뤄지면 나머지도 쉬워지는 것. 첫 번째 도미노를 고르면 돼요."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "한 시즌에 하나씩 확실히 깨면, 1년 뒤엔 네 개가 남아요.",
+    "caption": "한 시즌에 하나씩 확실히 깨면, 1년 뒤엔 네 개가 남아요."
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "중간에 넘어져도 괜찮아요. 다음 시즌 첫날, 새로 시작하면 되니까요.",
+    "caption": "중간에 넘어져도 괜찮아요. 다음 시즌 첫날, 새로 시작하면 되니까요."
+   },
+   {
+    "name": "l07",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "당신의 시즌 일 메인 퀘스트는 뭔가요? 댓글로 남겨 주세요.",
+    "caption": "당신의 시즌 1 메인 퀘스트는 뭔가요? 댓글로 남겨 주세요."
+   }
+  ],
+  "images": [
+   {
+    "prompt": "At home in the evening she stands in front of a wall completely covered with dozens of colorful blank sticky notes, arms crossed, looking overwhelmed and tired, warm desk lamp light."
+   },
+   {
+    "ref": 0,
+    "prompt": "At her apartment front door she stands with both arms fully loaded with paper shopping bags and a box, unable to reach the door handle, a comically frustrated face, hallway light."
+   },
+   {
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "skip": true
+   },
+   {
+    "ref": 0,
+    "prompt": "In her bright kitchen she presses a shiny gold star sticker onto a blank paper wall calendar with her right index finger, a proud happy smile, morning light, the calendar has no writing."
+   },
+   {
+    "ref": 0,
+    "prompt": "On a sunny morning at a wooden desk she opens a fresh blank notebook, holding a pen in her right hand, a gentle determined smile, a cup of tea beside her."
+   },
+   {
+    "ref": 0,
+    "prompt": "In a warmly lit entrance hallway at night she tapes a sheet of plain paper onto the inside of her front door with both hands, looking at it with a hopeful smile, the paper is blank."
+   }
+  ],
+  "animate": [],
+  "music": "Soft warm felt piano with gentle music box twinkles and airy pads, light playful hope like starting a new game level, slow 76 bpm, calm and spacious for spoken narration, no vocals, no drums",
+  "music_seconds": 180
+ }
+}

@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh138_season",
- "status": "ready-ep048-redraw",
+ "status": "ready-ep048-redraw2",
  "hook": "소원은 한 번에|하나씩",
  "hook_size": 96,
  "hook_hi": 1,
@@ -117,12 +117,13 @@
   ],
   "images": [
    {
-    "prompt": "At home in the evening she stands in front of a wall completely covered with dozens of colorful blank sticky notes, arms crossed, looking overwhelmed and tired, warm desk lamp light.",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh137_light/img_07.jpg"
+    "skip": true
    },
    {
-    "prompt": "At her apartment front door she stands with both arms fully loaded with paper shopping bags and a box, unable to reach the door handle, a comically frustrated face, hallway light.",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh137_light/img_07.jpg"
+    "skip": true
+   },
+   {
+    "skip": true
    },
    {
     "skip": true
@@ -134,16 +135,11 @@
     "skip": true
    },
    {
-    "prompt": "In her bright kitchen she presses a shiny gold star sticker onto a completely blank white paper wall calendar grid with no printed words or numbers, using her right index finger, a proud happy smile, morning light.",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh137_light/img_07.jpg"
+    "skip": true
    },
    {
-    "prompt": "On a sunny morning at a wooden desk she opens a fresh blank notebook, holding a pen in her right hand, a gentle determined smile, a cup of tea beside her.",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh137_light/img_07.jpg"
-   },
-   {
-    "prompt": "In a warmly lit entrance hallway at night she tapes a sheet of plain paper onto the inside of her front door with both hands, looking at it with a hopeful smile, the paper is blank.",
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh137_light/img_07.jpg"
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh137_light/img_04.jpg",
+    "prompt": "She stands in the narrow entrance hallway of her apartment facing a closed white front door, pressing a sheet of blank white paper flat against the door with both hands at chest height, turning her head slightly toward the camera with a hopeful smile, warm ceiling light."
    }
   ],
   "animate": []

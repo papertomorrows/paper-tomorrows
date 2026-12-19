@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh138_season",
- "status": "ready-ep048",
+ "status": "ready-ep048-redraw",
  "hook": "소원은 한 번에|하나씩",
  "hook_size": 96,
  "hook_hi": 1,
@@ -41,7 +41,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "내년 소원을 한꺼번에 다 하려고 하면, 다 같이 멈추기 쉬워요.",
-    "caption": "내년 소원을 한꺼번에 다 하려고 하면, 다 같이 멈추기 쉬워요."
+    "caption": "내년 소원을 한꺼번에 다 하려고 하면, 다 같이 멈추기 쉬워요.",
+    "skip": true
    },
    {
     "name": "l01",
@@ -50,7 +51,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "양손에 짐을 가득 들면 문을 못 열잖아요.",
-    "caption": "양손에 짐을 가득 들면 문을 못 열잖아요."
+    "caption": "양손에 짐을 가득 들면 문을 못 열잖아요.",
+    "skip": true
    },
    {
     "name": "l02",
@@ -59,7 +61,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그래서 1년을 네 시즌으로 나눠 보세요. 석 달씩이요.",
-    "caption": "그래서 1년을 네 시즌으로 나눠 보세요. 석 달씩이요."
+    "caption": "그래서 1년을 네 시즌으로 나눠 보세요. 석 달씩이요.",
+    "skip": true
    },
    {
     "name": "l03",
@@ -68,7 +71,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "시즌마다 메인 퀘스트는 딱 하나. 나머지 소원은 사이드 퀘스트로 아주 조금씩만 이어 가요.",
-    "caption": "시즌마다 메인 퀘스트는 딱 하나. 나머지 소원은 사이드 퀘스트로 아주 조금씩만 이어 가요."
+    "caption": "시즌마다 메인 퀘스트는 딱 하나. 나머지 소원은 사이드 퀘스트로 아주 조금씩만 이어 가요.",
+    "skip": true
    },
    {
     "name": "l04",
@@ -77,7 +81,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "시즌 일에는 뭘 고를까요? 이게 이뤄지면 나머지도 쉬워지는 것. 첫 번째 도미노를 고르면 돼요.",
-    "caption": "시즌 1에는 뭘 고를까요? 이게 이뤄지면 나머지도 쉬워지는 것. 첫 번째 도미노를 고르면 돼요."
+    "caption": "시즌 1에는 뭘 고를까요? 이게 이뤄지면 나머지도 쉬워지는 것. 첫 번째 도미노를 고르면 돼요.",
+    "skip": true
    },
    {
     "name": "l05",
@@ -86,7 +91,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "한 시즌에 하나씩 확실히 깨면, 1년 뒤엔 네 개가 남아요.",
-    "caption": "한 시즌에 하나씩 확실히 깨면, 1년 뒤엔 네 개가 남아요."
+    "caption": "한 시즌에 하나씩 확실히 깨면, 1년 뒤엔 네 개가 남아요.",
+    "skip": true
    },
    {
     "name": "l06",
@@ -95,7 +101,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "중간에 넘어져도 괜찮아요. 다음 시즌 첫날, 새로 시작하면 되니까요.",
-    "caption": "중간에 넘어져도 괜찮아요. 다음 시즌 첫날, 새로 시작하면 되니까요."
+    "caption": "중간에 넘어져도 괜찮아요. 다음 시즌 첫날, 새로 시작하면 되니까요.",
+    "skip": true
    },
    {
     "name": "l07",
@@ -104,16 +111,21 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "당신의 시즌 일 메인 퀘스트는 뭔가요? 댓글로 남겨 주세요.",
-    "caption": "당신의 시즌 1 메인 퀘스트는 뭔가요? 댓글로 남겨 주세요."
+    "caption": "당신의 시즌 1 메인 퀘스트는 뭔가요? 댓글로 남겨 주세요.",
+    "skip": true
    }
   ],
   "images": [
    {
-    "prompt": "At home in the evening she stands in front of a wall completely covered with dozens of colorful blank sticky notes, arms crossed, looking overwhelmed and tired, warm desk lamp light."
+    "prompt": "At home in the evening she stands in front of a wall completely covered with dozens of colorful blank sticky notes, arms crossed, looking overwhelmed and tired, warm desk lamp light.",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh137_light/img_07.jpg"
    },
    {
-    "ref": 0,
-    "prompt": "At her apartment front door she stands with both arms fully loaded with paper shopping bags and a box, unable to reach the door handle, a comically frustrated face, hallway light."
+    "prompt": "At her apartment front door she stands with both arms fully loaded with paper shopping bags and a box, unable to reach the door handle, a comically frustrated face, hallway light.",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh137_light/img_07.jpg"
+   },
+   {
+    "skip": true
    },
    {
     "skip": true
@@ -122,23 +134,18 @@
     "skip": true
    },
    {
-    "skip": true
+    "prompt": "In her bright kitchen she presses a shiny gold star sticker onto a completely blank white paper wall calendar grid with no printed words or numbers, using her right index finger, a proud happy smile, morning light.",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh137_light/img_07.jpg"
    },
    {
-    "ref": 0,
-    "prompt": "In her bright kitchen she presses a shiny gold star sticker onto a blank paper wall calendar with her right index finger, a proud happy smile, morning light, the calendar has no writing."
+    "prompt": "On a sunny morning at a wooden desk she opens a fresh blank notebook, holding a pen in her right hand, a gentle determined smile, a cup of tea beside her.",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh137_light/img_07.jpg"
    },
    {
-    "ref": 0,
-    "prompt": "On a sunny morning at a wooden desk she opens a fresh blank notebook, holding a pen in her right hand, a gentle determined smile, a cup of tea beside her."
-   },
-   {
-    "ref": 0,
-    "prompt": "In a warmly lit entrance hallway at night she tapes a sheet of plain paper onto the inside of her front door with both hands, looking at it with a hopeful smile, the paper is blank."
+    "prompt": "In a warmly lit entrance hallway at night she tapes a sheet of plain paper onto the inside of her front door with both hands, looking at it with a hopeful smile, the paper is blank.",
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh137_light/img_07.jpg"
    }
   ],
-  "animate": [],
-  "music": "Soft warm felt piano with gentle music box twinkles and airy pads, light playful hope like starting a new game level, slow 76 bpm, calm and spacious for spoken narration, no vocals, no drums",
-  "music_seconds": 180
+  "animate": []
  }
 }

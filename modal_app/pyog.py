@@ -358,10 +358,26 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
         tot, cum, bounds = sum(w), 0, []
         mids = [((x + y) / 2, x, y) for x, y in c["sil"] if 0.2 < x and y < d - 0.2]
         last = 0.0
+        # word times from the speech check tell where the next sentence really starts (no guessing by letters)
+        wt = []
+        for (ts_, wd) in (c.get("_words") or []):
+            if ts_ and ts_[0] is not None:
+                wt.append((float(ts_[0]), len(re.sub(r"\W", "", wd))))
+        wcum = [0]
+        for _, l_ in wt:
+            wcum.append(wcum[-1] + l_)
+        scum = 0
         for k in range(n - 1):
             cum += w[k]
             est = d * cum / tot
-            cands = [m for m in mids if m[0] > last + 0.3 and abs(m[0] - est) < 1.6]
+            win = 1.6
+            scum += len(re.sub(r"\W|<#[\d.]+#>", "", c["sents"][k]["say"]))
+            if wt and wcum[-1] > 0:
+                target = scum * wcum[-1] / max(1, sum(len(re.sub(r"\W|<#[\d.]+#>", "", x["say"])) for x in c["sents"]))
+                j = min(range(len(wt)), key=lambda i: abs(wcum[i] - target))
+                if j < len(wt):
+                    est, win = wt[j][0], 0.6  # start of the first word of the next sentence
+            cands = [m for m in mids if m[0] > last + 0.3 and abs(m[0] - est) < win]
             if cands:
                 m = min(cands, key=lambda m: abs(m[0] - est))
                 bounds.append((m[1], m[2])); last = m[0]
@@ -887,8 +903,13 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
            "Style: Mark,Noto Sans CJK KR,26,&HB4FFFFFF,&HB4FFFFFF,&HB4000000,&HFF000000,0,0,0,0,100,100,3,0,1,"
            "1,0,9,50,50,40,1", "", "[Events]",
            "Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text"]
-    for st, en, tx in events:
-        ass.append(f"Dialogue: 0,{ass_time(st)},{ass_time(en + 0.15)},Cap,,0,0,0,,{{\\fad(150,150)}}{wrap(tx, wrap_w)}")
+    lead = float(spec.get("cap_lead", 0.1))  # caption shows a hair before the voice, so it never feels late
+    for i_, (st, en, tx) in enumerate(events):
+        a_ = max(0.0, st - lead)
+        b_ = en + 0.15
+        if i_ + 1 < len(events):
+            b_ = min(b_, max(a_ + 0.3, events[i_ + 1][0] - lead - 0.02))  # never two captions on screen at once
+        ass.append(f"Dialogue: 0,{ass_time(a_)},{ass_time(b_)},Cap,,0,0,0,,{{\\fad(40,120)}}{wrap(tx, wrap_w)}")
     for kl in spec.get("key_lines", []):  # a key sentence shown big in the middle while it is spoken
         hit = [(st, en) for st, en, tx in events if kl["at"] in tx]
         if hit:
@@ -917,7 +938,7 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
         def ts(x):
             ms = int(x * 1000)
             return f"{ms // 3600000:02d}:{ms // 60000 % 60:02d}:{ms // 1000 % 60:02d},{ms % 1000:03d}"
-        srt.append(f"{i}\n{ts(st)} --> {ts(en)}\n{tx}\n")
+        srt.append(f"{i}\n{ts(max(0.0, st - lead))} --> {ts(en)}\n{tx}\n")
 
     # ---- final mix
     (work / "music.mp3").write_bytes(music)

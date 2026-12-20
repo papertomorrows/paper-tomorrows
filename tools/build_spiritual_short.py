@@ -92,7 +92,12 @@ def main(spec_path, out, music=None):
                 tp = min(1.06, med / r)
         d = dur(f_) / tp
         text = v.get("caption") or re.sub(r"<#[\d.]+#>", "", v["text"]).replace("  ", " ").strip()
-        events.append((t, t + d, text))
+        # caption starts when the voice really starts (skip the clip's quiet lead-in), a hair early
+        r_ = subprocess.run(["ffmpeg", "-i", str(f_), "-af", "silencedetect=noise=-40dB:d=0.05", "-f", "null", "-"],
+                            capture_output=True, text=True).stderr
+        m_ = re.search(r"silence_start: (-?[\d.]+)[\s\S]*?silence_end: ([\d.]+)", r_)
+        on = float(m_.group(2)) if m_ and float(m_.group(1)) < 0.02 and float(m_.group(2)) < 1.0 else 0.0
+        events.append((max(0.0, t + on / tp - spec.get("cap_lead", 0.1)), t + d, text))
         parts.append((f_, t, round(tp, 3)))
         t += d + gap
     print("pace median %.2f chars/s, tempos %s" % (med, [p_[2] for p_ in parts]))
@@ -183,8 +188,11 @@ def main(spec_path, out, music=None):
     else:
         ass.append(f"Dialogue: 2,{at(0)},{at(total)},Hook,,0,0,0,,{{\\fad(0,300)}}{wrap(hook, 12)}")
     ass.append(f"Dialogue: 1,{at(0)},{at(total)},Brand,,0,0,0,,{spec.get('brand', '당신만의 게임')}")
-    for st, en, tx in events:
-        ass.append(f"Dialogue: 0,{at(st)},{at(en + 0.1)},Cap,,0,0,0,,{{\\fad(80,80)}}{wrap(tx)}")
+    for i_, (st, en, tx) in enumerate(events):
+        b_ = en + 0.1
+        if i_ + 1 < len(events):
+            b_ = min(b_, events[i_ + 1][0] - 0.02)  # one caption at a time
+        ass.append(f"Dialogue: 0,{at(st)},{at(b_)},Cap,,0,0,0,,{{\\fad(40,80)}}{wrap(tx)}")
     (work / "t.ass").write_text("\n".join(ass))
     music = music or "outputs/shorts/pyog_test1/music.mp3"
     run(["ffmpeg", "-y", "-i", str(work / "v.mp4"), "-i", str(work / "nar.wav"), "-stream_loop", "-1", "-i", music,

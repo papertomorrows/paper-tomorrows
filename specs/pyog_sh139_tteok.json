@@ -1,0 +1,146 @@
+{
+ "id": "pyog_sh139_tteok",
+ "status": "ready-ep049",
+ "hook": "새해 첫 떡국에|마법 거는 법",
+ "hook_size": 92,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "cap_pause": 0.45,
+ "min_tempo": 0.93,
+ "visuals": [
+  "img_01.jpg",
+  "img_03.jpg",
+  "img_00.jpg",
+  "img_04.jpg",
+  "img_05.jpg",
+  "gfx_bowl.mp4",
+  "img_06.jpg",
+  "img_07.jpg"
+ ],
+ "assets": {
+  "style": "Cinematic photoreal film still, a strikingly handsome original fictional Korean man in his early thirties with clear smooth skin, a defined jawline, warm kind eyes and neat textured black hair, wearing a dark charcoal knit sweater, mystical warm candlelit atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, his face clearly visible in the middle of the frame, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "새해 첫 떡국, 그냥 먹지 말고 마법을 걸어 보세요.",
+    "caption": "새해 첫 떡국, 그냥 먹지 말고 마법을 걸어 보세요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "프란츠 바르돈의 헤르메스 입문에는, 음식에 생각을 담아 먹는 수련이 있어요.",
+    "caption": "프란츠 바르돈의 헤르메스 입문에는, 음식에 생각을 담아 먹는 수련이 있어요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "먹기 전에 음식에 원하는 기운을 담으면, 그 기운이 음식과 함께 내 몸이 된다고 봤어요.",
+    "caption": "먹기 전에 음식에 원하는 기운을 담으면, 그 기운이 음식과 함께 내 몸이 된다고 봤어요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "옛사람들도 새해 첫날 흰 떡국을 먹으며 한 해의 밝음과 평안을 빌었죠.",
+    "caption": "옛사람들도 새해 첫날 흰 떡국을 먹으며 한 해의 밝음과 평안을 빌었죠."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그러니 올해는 첫 숟가락을 뜨기 전에 잠깐 멈춰 보세요.",
+    "caption": "그러니 올해는 첫 숟가락을 뜨기 전에 잠깐 멈춰 보세요."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그리고 새해에 가장 채우고 싶은 기운 하나를 떠올려요. 용기, 꾸준함, 다정함 같은 거요.",
+    "caption": "그리고 새해에 가장 채우고 싶은 기운 하나를 떠올려요. 용기, 꾸준함, 다정함 같은 거요."
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그 기운을 떡국에 담는다고 상상하면서, 한 입씩 천천히 먹어요.",
+    "caption": "그 기운을 떡국에 담는다고 상상하면서, 한 입씩 천천히 먹어요."
+   },
+   {
+    "name": "l07",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "떡국 한 그릇이 새해 첫 마법이 되는 거예요. 당신은 떡국에 어떤 기운을 담고 싶나요?",
+    "caption": "떡국 한 그릇이 새해 첫 마법이 되는 거예요. 당신은 떡국에 어떤 기운을 담고 싶나요?"
+   }
+  ],
+  "images": [
+   {
+    "prompt": "He sits at a dark wooden table in a candlelit study at night, facing the camera with a calm gentle smile, both forearms resting on the table, bookshelves softly blurred behind him."
+   },
+   {
+    "plain": true,
+    "prompt": "A steaming bowl of Korean white rice cake soup tteokguk with thin sliced rice cakes, egg ribbons and seaweed, on a dark wooden table surrounded by small glowing candles, steam rising in warm light. Cinematic photoreal film still, mystical warm candlelit atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "skip": true
+   },
+   {
+    "plain": true,
+    "prompt": "An old leather-bound book lying open on a wooden desk beside a burning candle, the pages show faint unreadable alchemical diagrams of circles and triangles, dust in the warm air. Cinematic photoreal film still, mystical warm candlelit atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "A traditional Korean new year breakfast table in soft morning light, a bowl of white rice cake soup tteokguk in the center with small side dishes, a folding screen with plum blossoms behind. Cinematic photoreal film still, mystical warm candlelit atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "ref": 0,
+    "prompt": "He sits before a steaming bowl of tteokguk, holding a metal spoon in his right hand just above the bowl and pausing, eyes softly closed in quiet intention, his left hand resting on the table."
+   },
+   {
+    "ref": 0,
+    "prompt": "He slowly eats a spoonful of rice cake soup with his eyes gently closed and a serene expression, holding the spoon in his right hand, candlelight on his face."
+   },
+   {
+    "ref": 0,
+    "prompt": "In bright new year morning sunlight by a window, he holds a bowl of rice cake soup with both hands and smiles warmly at the camera."
+   }
+  ],
+  "animate": [],
+  "music": "Mystical warm ambient with soft celesta, distant bells and a deep gentle drone, candlelit and magical yet calm, slow 66 bpm, spacious for spoken narration, no vocals, no drums",
+  "music_seconds": 180
+ }
+}

@@ -1,0 +1,146 @@
+{
+ "id": "pyog_sh140_fire",
+ "status": "ready-ep049",
+ "hook": "거절이 두렵다면|불이 모자란 거예요",
+ "hook_size": 88,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7
+ ],
+ "cap_pause": 0.45,
+ "min_tempo": 0.93,
+ "visuals": [
+  "img_00.jpg",
+  "gfx_tarot.mp4",
+  "img_02.jpg",
+  "gfx_stairs.mp4",
+  "img_04.jpg",
+  "img_05.jpg",
+  "img_06.jpg",
+  "img_07.jpg"
+ ],
+ "assets": {
+  "style": "Cinematic photoreal film still, a strikingly handsome original fictional Korean man in his early thirties with clear smooth skin, a defined jawline, warm kind eyes and neat textured black hair, wearing a dark charcoal knit sweater, mystical warm candlelit atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, his face clearly visible in the middle of the frame, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+  "size": [
+   1080,
+   1920
+  ],
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "하고 싶은 말을 매번 삼키고 있나요? 그렇다면 불이 모자란 걸 수 있어요.",
+    "caption": "하고 싶은 말을 매번 삼키고 있나요? 그렇다면 불이 모자란 걸 수 있어요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "헤르메스 전통에서는 마음이 불, 물, 공기, 흙, 이렇게 네 가지 원소로 이루어져 있다고 봐요.",
+    "caption": "헤르메스 전통에서는 마음이 불, 물, 공기, 흙, 이렇게 네 가지 원소로 이루어져 있다고 봐요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그중 불은 난로 같은 마음이에요. 알맞게 타오르면 열정과 용기가 돼요.",
+    "caption": "그중 불은 난로 같은 마음이에요. 알맞게 타오르면 열정과 용기가 돼요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "불을 키우는 방법은 세 걸음이에요. 처음엔 하루에 하나, 평소라면 참았을 말을 해 보는 거예요.",
+    "caption": "불을 키우는 방법은 세 걸음이에요. 처음엔 하루에 하나, 평소라면 참았을 말을 해 보는 거예요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "익숙해지면 미뤄 둔 도전 하나를 시작해요. 숨겨 둔 내 글이나 작품을 처음 보여 주는 것처럼요.",
+    "caption": "익숙해지면 미뤄 둔 도전 하나를 시작해요. 숨겨 둔 내 글이나 작품을 처음 보여 주는 것처럼요."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그리고 마지막엔 거절당할 수도 있는 큰 시도를 해 봐요. 하고 싶은 일에 지원하기, 내가 만든 걸 팔아 보기 같은 거요.",
+    "caption": "그리고 마지막엔 거절당할 수도 있는 큰 시도를 해 봐요. 하고 싶은 일에 지원하기, 내가 만든 걸 팔아 보기 같은 거요."
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "거절이 두렵지 않아질수록, 삶에 열리는 문도 눈에 띄게 많아질 수 있어요.",
+    "caption": "거절이 두렵지 않아질수록, 삶에 열리는 문도 눈에 띄게 많아질 수 있어요."
+   },
+   {
+    "name": "l07",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "오늘 당신이 삼킨 말은 뭐였나요? 댓글에 먼저 꺼내 보세요.",
+    "caption": "오늘 당신이 삼킨 말은 뭐였나요? 댓글에 먼저 꺼내 보세요."
+   }
+  ],
+  "images": [
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh139_tteok/img_00.jpg",
+    "prompt": "At a cafe table he sits facing a blurred friend, his lips pressed together and eyes lowered, holding back words he wants to say, both hands wrapped around a coffee cup, warm evening light."
+   },
+   {
+    "skip": true
+   },
+   {
+    "plain": true,
+    "prompt": "Close-up of a crackling fire in an old stone fireplace, glowing embers and warm orange flames, dark cozy room. Cinematic photoreal film still, mystical warm candlelit atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "skip": true
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh139_tteok/img_00.jpg",
+    "prompt": "In a warm living room he shyly holds an open sketchbook out toward the camera with both hands, showing his drawing for the first time, a nervous hopeful smile."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh139_tteok/img_00.jpg",
+    "prompt": "At a desk at night he looks at a laptop seen from the side with no logo, his right index finger about to press a key, a brave determined expression, warm lamp light."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh139_tteok/img_00.jpg",
+    "prompt": "He pushes open a heavy wooden door with his right hand and steps into bright golden light, a confident relieved smile."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh139_tteok/img_00.jpg",
+    "prompt": "In a candlelit study he looks straight at the camera with a warm encouraging smile, arms relaxed at his sides."
+   }
+  ],
+  "animate": [],
+  "music": "Warm cinematic ambient with gentle crackling fire texture, soft low strings and a slowly rising hopeful piano motif, brave and quietly uplifting, slow 72 bpm, spacious for spoken narration, no vocals, no drums",
+  "music_seconds": 180
+ }
+}

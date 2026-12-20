@@ -586,7 +586,262 @@ def draw(i):
             c.text((cx + 330, cy + 70), E("BSUB", "매일 보이는 곳에"), 60, frac=ease((t - 3.6) / .7) * 1.01)
         else:
             c.text((cx, 50), E("BTOP", "나만의 복조리"), 80, col=GOLD, frac=ease((t - 2.8) / .7) * 1.01)
+    elif MODE in ("candles", "mirrors", "tarot", "bodymap", "cross", "potions", "scale", "stairs", "path", "river", "breath", "vessel", "akasha"):
+        draw49(c, t, cx, cy)
     return c.out()
+
+
+ELC = {"불": (240, 110, 70, 255), "물": (90, 160, 235, 255), "공기": (235, 225, 150, 255), "흙": (170, 130, 80, 255)}
+ELS = ["불", "물", "공기", "흙"]
+
+
+def elsym(c, x, y, r, el, frac=1.0, w=6):
+    col = ELC[el]
+    up = el in ("불", "공기")
+    if up:
+        pts = [(x, y - r), (x + r * .87, y + r * .5), (x - r * .87, y + r * .5), (x, y - r)]
+    else:
+        pts = [(x, y + r), (x + r * .87, y - r * .5), (x - r * .87, y - r * .5), (x, y + r)]
+    c.line(pts, frac, col=col, w=w, seed=int(x + y) % 997)
+    if el in ("공기", "흙"):
+        yy = y + (r * .05 if up else -r * .05)
+        c.line([(x - r * .55, yy), (x + r * .55, yy)], frac, col=col, w=w, seed=int(x * 3 + y) % 997)
+
+
+def soft(c, x, y, r, col, a):
+    if a <= 0:
+        return
+    ov = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
+    ImageDraw.Draw(ov).ellipse([(x - r) * SS, (y - r) * SS, (x + r) * SS, (y + r) * SS], fill=col[:3] + (int(170 * a),))
+    ov = ov.filter(ImageFilter.GaussianBlur(r * SS * .45))
+    c.im = Image.alpha_composite(c.im, ov)
+    c.d = ImageDraw.Draw(c.im)
+
+
+def draw49(c, t, cx, cy):
+    if MODE == "candles":
+        n = int(E("CN", 5)); lit = int(E("CLIT", 1))
+        gap = BW / (n + 1)
+        by = BH * .72
+        for k in range(n):
+            x = gap * (k + 1)
+            on = k < lit - 1 or (k == lit - 1 and t > 1.0)
+            fl = ease((t - 1.0) / .5) if k == lit - 1 else (1 if on else 0)
+            c.d.rounded_rectangle([(x - 26) * SS, (by - 150) * SS, (x + 26) * SS, by * SS], int(8 * SS), fill=(240, 232, 214, 255))
+            c.line([(x, by - 150), (x, by - 170)], 1, w=4, seed=300 + k)
+            if fl > 0:
+                fy = by - 200 + 3 * math.sin(t * 9 + k)
+                soft(c, x, fy, 60, (255, 190, 90), fl)
+                c.d.ellipse([(x - 13) * SS, (fy - 26) * SS, (x + 13) * SS, (fy + 22) * SS], fill=(255, 214, 120, int(255 * fl)))
+                c.d.ellipse([(x - 6) * SS, (fy - 8) * SS, (x + 6) * SS, (fy + 16) * SS], fill=(255, 250, 230, int(255 * fl)))
+            c.text((x, by + 50), str(k + 1), 46, col=GOLD if on else (150, 150, 160, 255), font=GAE, alpha=ease(t * 2))
+        c.text((cx, 70), E("CTXT", "영혼의 거울"), 96 if not VERT else 80, col=GOLD, frac=ease((t - 1.3) / .7) * 1.01)
+    elif MODE == "mirrors":
+        b = E("MB", "화|걱정|미룸").split("|"); wv = E("MW", "용기|다정함|끝까지").split("|")
+        for side in (0, 1):
+            x = BW * (.27 + .46 * side); y = cy + 20
+            rw, rh = (240, 320) if not VERT else (200, 280)
+            a = ease((t - side * .6) / .6)
+            if a <= 0:
+                continue
+            fill = (18, 18, 24, int(255 * a)) if side == 0 else (245, 242, 235, int(255 * a))
+            c.d.ellipse([(x - rw) * SS, (y - rh) * SS, (x + rw) * SS, (y + rh) * SS], fill=fill)
+            c.d.ellipse([(x - rw) * SS, (y - rh) * SS, (x + rw) * SS, (y + rh) * SS], outline=GOLD, width=int(8 * SS))
+            c.text((x, y - rh - 50), "검은 거울" if side == 0 else "하얀 거울", 56, col=GOLD, alpha=a)
+            words = b if side == 0 else wv
+            for k, wd in enumerate(words):
+                t0 = 1.4 + side * 1.2 + k * .45
+                c.text((x, y - rh * .45 + k * rh * .45), wd, 60, col=LIGHT if side == 0 else DARKINK, alpha=ease((t - t0) * 2.5))
+    elif MODE == "tarot":
+        descs = E("TDESC", "난로|강물|바람|땅").split("|")
+        n = 4; cw, ch = ((BW - 120) / 4 - 30, 520) if not VERT else (210, 380)
+        for k in range(n):
+            x = 60 + (BW - 120) / 4 * (k + .5); y = cy + 10
+            t0 = .3 + k * .9
+            p = ease((t - t0) / .5)
+            sx = abs(math.cos(math.pi * p))
+            front = p > .5
+            w2 = cw / 2 * max(sx, .02)
+            col = (36, 30, 52, 255) if not front else (252, 247, 236, 255)
+            c.d.rounded_rectangle([(x - w2) * SS, (y - ch / 2) * SS, (x + w2) * SS, (y + ch / 2) * SS], int(16 * SS), fill=col, outline=GOLD, width=int(5 * SS))
+            if not front and sx > .3:
+                c.d.ellipse([(x - 30 * sx) * SS, (y - 30) * SS, (x + 30 * sx) * SS, (y + 30) * SS], outline=GOLD, width=int(4 * SS))
+            if front and sx > .5:
+                el = ELS[k]
+                elsym(c, x, y - ch * .18, 62 if not VERT else 46, el, 1, w=7)
+                c.text((x, y + ch * .14), el, 66 if not VERT else 50, col=DARKINK)
+                c.text((x, y + ch * .32), descs[k], 44 if not VERT else 34, col=ELC[el][:3] + (255,))
+    elif MODE == "bodymap":
+        hx = cx - (260 if not VERT else 0); top = 40
+        a = ease(t / .6)
+        c.line(circle_pts(hx, top + 80, 62, 400, 1.02), a, w=6, raw=True)
+        body = [(hx - 70, top + 160), (hx - 120, top + 380), (hx - 70, top + 400), (hx - 60, top + 640), (hx + 60, top + 640), (hx + 70, top + 400), (hx + 120, top + 380), (hx + 70, top + 160), (hx - 70, top + 160)]
+        c.line(body, ease((t - .2) / .8), w=6, seed=401)
+        spots = [("공기", hx, top + 80, "머리가 바쁘면"), ("불", hx - 22, top + 250, "가슴이 뜨거우면"), ("물", hx + 26, top + 300, "가슴이 젖어 들면"), ("흙", hx, top + 560, "몸이 무겁거나 꾸준하면")]
+        for k, (el, x, y, lb) in enumerate(spots):
+            t0 = 1.1 + k * .9
+            g = ease((t - t0) / .4)
+            soft(c, x, y, 70, ELC[el], g * (0.75 + .25 * math.sin(t * 5)))
+            if g > 0:
+                tx = hx + 230 if not VERT else (60 if k % 2 == 0 else BW - 60)
+                ty = 90 + k * 165 if not VERT else (top + 40 + k * 160)
+                ty = 120 + k * 170
+                c.line([(x + 40, y), (tx - 20, ty)], g, col=ELC[el], w=3, seed=410 + k)
+                c.text((tx, ty), lb, 50, anchor="lm", alpha=g)
+                c.text((tx + c.tw(lb, 50) + 30, ty), "→ " + el, 60, col=ELC[el], anchor="lm", alpha=g)
+    elif MODE == "cross":
+        items = [x.split(":") for x in E("ITEMS", "욱했다:0|걱정:2|곱씹기:2|계획만:2").split("|")]
+        pw, ph = (1100, 640) if not VERT else (900, 600)
+        x0, y0 = cx - pw / 2, cy - ph / 2 + 55
+        papercard(c, x0, y0, x0 + pw, y0 + ph, 16)
+        c.line([(cx, y0 + 20), (cx, y0 + ph - 20)], ease(t / .5), col=DARKINK, w=5, seed=420)
+        c.line([(x0 + 20, y0 + ph / 2), (x0 + pw - 20, y0 + ph / 2)], ease((t - .2) / .5), col=DARKINK, w=5, seed=421)
+        c.text((cx, y0 - 50), E("XTITLE", "검은 거울"), 60, col=GOLD, alpha=ease(t * 2))
+        cnt = [0] * 4
+        for k, el in enumerate(ELS):
+            qx = x0 + pw * (.25 + .5 * (k % 2)); qy = y0 + ph * (.12 + .5 * (k // 2))
+            c.text((qx, qy), el, 50, col=ELC[el][:3] + (255,), alpha=ease((t - .5) * 2))
+        for j, (tx, q) in enumerate(items):
+            q = int(q); t0 = 1.0 + j * .9
+            a = ease((t - t0) / .5)
+            if a <= 0:
+                continue
+            ex = x0 + pw * (.25 + .5 * (q % 2)); ey = y0 + ph * (.24 + .5 * (q // 2)) + cnt[q] * 70
+            sx_, sy_ = cx, y0 - 120
+            c.text((sx_ + (ex - sx_) * a, sy_ + (ey - sy_) * a), tx, 48, col=DARKINK, alpha=min(1, a * 2))
+            cnt[q] += 1
+    elif MODE == "potions":
+        lv = [float(x) for x in E("LEVELS", ".35,.45,1.0,.05").split(",")]
+        gap = BW / 4.4
+        for k, el in enumerate(ELS):
+            x = gap * (k + .7); yb = BH - 120; h = 420 if not VERT else 360; w = 130 if not VERT else 110
+            a = ease((t - k * .2) / .5)
+            c.line([(x - w / 2, yb - h * .55), (x - w / 2, yb), (x + w / 2, yb), (x + w / 2, yb - h * .55)], a, w=6, seed=430 + k)
+            c.line([(x - w / 2, yb - h * .55), (x - w * .2, yb - h * .78), (x - w * .2, yb - h), (x + w * .2, yb - h), (x + w * .2, yb - h * .78), (x + w / 2, yb - h * .55)], a, w=6, seed=440 + k)
+            L = lv[k] * ease((t - 1.0 - k * .3) / 1.2)
+            if L > 0:
+                top = yb - 6 - (h * .55 - 12) * min(L, 1)
+                ov = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
+                ImageDraw.Draw(ov).rectangle([(x - w / 2 + 7) * SS, top * SS, (x + w / 2 - 7) * SS, (yb - 6) * SS], fill=ELC[el][:3] + (200,))
+                c.im = Image.alpha_composite(c.im, ov); c.d = ImageDraw.Draw(c.im)
+                if lv[k] >= 1 and t > 2.6:
+                    for q in range(5):
+                        by_ = yb - h - ((t * 120 + q * 60) % 160)
+                        c.d.ellipse([(x - 10 + q * 5 - 12) * SS, (by_ - 9) * SS, (x - 10 + q * 5 + 2) * SS, (by_ + 5) * SS], fill=ELC[el][:3] + (200,))
+            c.text((x, yb + 50), el, 54, col=ELC[el], alpha=a)
+        c.text((cx, 40), E("PTXT", "넘치는 공기, 텅 빈 흙"), 70, col=GOLD, frac=ease((t - 3.4) / .7) * 1.01)
+    elif MODE == "scale":
+        T = 2.6
+        ang = (-0.28 if t < T else -0.28 * (1 - ease((t - T) / 1.2)))
+        px, py = cx, cy - 80; L = 420 if not VERT else 360
+        c.line([(px, py), (px, BH - 60)], 1, w=7, seed=450)
+        c.line([(px - 120, BH - 60), (px + 120, BH - 60)], 1, w=7, seed=451)
+        lx, ly = px - L * math.cos(ang), py - L * math.sin(ang)
+        rx, ry = px + L * math.cos(ang), py + L * math.sin(ang)
+        c.d.line([lx * SS, ly * SS, rx * SS, ry * SS], fill=INK, width=int(7 * SS))
+        for (x, y, lab, el) in ((lx, ly, E("SL", "공기"), "공기"), (rx, ry, E("SR", "흙"), "흙")):
+            c.line([(x, y), (x - 70, y + 140), (x + 70, y + 140), (x, y)], 1, w=4, seed=int(x) % 97)
+            c.d.ellipse([(x - 90) * SS, (y + 134) * SS, (x + 90) * SS, (y + 150) * SS], fill=(200, 200, 210, 255))
+            if el == "공기" or t > T - .4:
+                aa = 1 if el == "공기" else ease((t - T + .4) / .4)
+                drop = 0 if el == "공기" else (1 - aa) * -160
+                c.d.ellipse([(x - 55) * SS, (y + 70 + drop) * SS, (x + 55) * SS, (y + 134 + drop) * SS], fill=ELC[el][:3] + (int(230 * aa),))
+                c.text((x, y + 102 + drop), lab, 44, col=DARKINK, alpha=aa)
+        c.text((cx, 40), E("STXT", "안과 같이, 밖도"), 80, col=GOLD, frac=ease((t - 3.8) / .7) * 1.01)
+    elif MODE == "stairs":
+        steps = E("STEPS3", "참았던 말 하기|미뤄 둔 도전|거절당할 수도 있는 시도").split("|")
+        el = E("SEL", "불")
+        sw = (BW - 160) / 3; sh = 150 if not VERT else 140
+        for k, lb in enumerate(steps):
+            x0 = 80 + sw * k; y0 = BH - 40 - sh * (k + 1)
+            a = ease((t - .3 - k * .9) / .5)
+            if a <= 0:
+                continue
+            c.d.rectangle([x0 * SS, y0 * SS, (x0 + sw - 10) * SS, (BH - 40) * SS], fill=ELC[el][:3] + (int(60 + 50 * k),))
+            c.d.rectangle([x0 * SS, y0 * SS, (x0 + sw - 10) * SS, (y0 + 8) * SS], fill=ELC[el])
+            c.text((x0 + sw / 2, y0 - 60), lb, fit(c, lb, 46, sw - 20), alpha=a)
+            c.text((x0 + sw / 2, y0 + 50), f"{k + 1}", 60, col=LIGHT, font=GAE, alpha=a)
+        k = min(2, int(max(0, t - .5) / .9))
+        fx = 80 + sw * (k + .5); fy = BH - 40 - sh * (k + 1) - 130
+        soft(c, fx, fy, 50, ELC[el], .8)
+        elsym(c, fx, fy, 34, el, 1, w=6)
+        c.text((cx, 34), E("STITLE3", "불을 키우는 세 걸음"), 66, col=GOLD, alpha=ease(t * 2))
+    elif MODE == "path":
+        ms = E("MILES", "1월~15분 걷기|봄~주 3번 30분|여름~5km 완주").split("|")
+        pts = [(100 + (BW - 200) * q / 60, BH * .75 - (BH * .5) * (q / 60) + 60 * math.sin(q / 60 * math.pi * 2)) for q in range(61)]
+        fr = ease((t - .2) / 3.2)
+        n = int(60 * fr)
+        for q in range(0, n, 2):
+            c.d.line([pts[q][0] * SS, pts[q][1] * SS, pts[q + 1][0] * SS, pts[q + 1][1] * SS], fill=GOLD, width=int(6 * SS))
+        for k, m in enumerate(ms):
+            q = int(60 * (k + 1) / len(ms)) - (1 if k == len(ms) - 1 else 0)
+            if n >= q:
+                x, y = pts[q]
+                c.d.ellipse([(x - 16) * SS, (y - 16) * SS, (x + 16) * SS, (y + 16) * SS], fill=ELC["흙"])
+                hd, sub = m.split("~")
+                c.text((x, y - 110), hd, 50, col=GOLD)
+                c.text((x, y - 58), sub, 44)
+        c.d.ellipse([(pts[0][0] - 12) * SS, (pts[0][1] - 12) * SS, (pts[0][0] + 12) * SS, (pts[0][1] + 12) * SS], fill=LIGHT)
+    elif MODE == "river":
+        words = E("LEAVES", "걱정|할 일|그 말|내일 일").split("|")
+        yb = cy + 40
+        for band in range(5):
+            yy = yb - 90 + band * 45
+            pts = [(x, yy + 10 * math.sin(x / 90 + t * 2 + band)) for x in range(0, int(BW) + 20, 20)]
+            c.line(pts, 1, col=(90, 150, 210, 140), w=3, seed=460 + band, raw=True)
+        for k, wd in enumerate(words):
+            x = ((t * 230 + k * BW / len(words)) % (BW + 300)) - 150
+            y = yb + 20 * math.sin(t * 2 + k) - 10
+            c.d.ellipse([(x - 70) * SS, (y - 28) * SS, (x + 70) * SS, (y + 28) * SS], fill=(130, 170, 90, 230))
+            c.text((x, y - 70), wd, 46)
+        c.text((cx, 40), E("RTXT", "나는 강가에 앉은 사람"), 70, col=GOLD, frac=ease((t - 1.5) / .8) * 1.01)
+    elif MODE == "breath":
+        cyc = 5.0
+        ph = (t % cyc) / cyc
+        r = 120 + 150 * (math.sin(ph * math.pi) if True else 0)
+        inhale = ph < .5
+        soft(c, cx, cy + 20, r * 1.25, ELC[E("BEL", "흙")], .6)
+        c.line(circle_pts(cx, cy + 20, r, 480, 1.0), 1, col=GOLD, w=6, raw=True)
+        c.text((cx, cy + 20), "들이쉬기" if inhale else "내쉬기", 76, col=LIGHT)
+        c.text((cx, cy + 110), E("BIN", "꾸준함") if inhale else E("BOUT", "미루는 마음"), 50, col=GOLD if inhale else (180, 180, 190, 255))
+        c.text((cx, 40), "7번 따라 하기", 56, col=GOLD, alpha=ease(t * 2))
+    elif MODE == "vessel":
+        bowl = E("VTYPE", "glass") == "bowl"
+        words = E("VWORDS", "꾸준함").split("|")
+        x, yb = cx, BH - 90
+        if bowl:
+            arc = [(x + 230 * math.cos(math.pi * q / 30), yb - 160 + 150 * math.sin(math.pi * q / 30)) for q in range(31)]
+            c.line(arc, ease(t / .7), w=7, seed=490)
+            c.line([(x - 230, yb - 160), (x + 230, yb - 160)], ease((t - .3) / .5), w=6, seed=491)
+            c.d.ellipse([(x - 80) * SS, (yb - 10) * SS, (x + 80) * SS, (yb + 10) * SS], fill=INK)
+            top = yb - 170
+        else:
+            c.line([(x - 110, yb - 360), (x - 85, yb), (x + 85, yb), (x + 110, yb - 360)], ease(t / .7), w=7, seed=492)
+            ov = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
+            ImageDraw.Draw(ov).polygon([((x - 100) * SS, (yb - 260) * SS), ((x + 100) * SS, (yb - 260) * SS), ((x + 85) * SS, (yb - 6) * SS), ((x - 85) * SS, (yb - 6) * SS)], fill=(120, 170, 230, 110))
+            c.im = Image.alpha_composite(c.im, ov); c.d = ImageDraw.Draw(c.im)
+            top = yb - 280
+        for q in range(4):
+            sy = top - ((t * 70 + q * 55) % 220)
+            sx = x - 90 + q * 60 + 14 * math.sin(t * 2 + q)
+            soft(c, sx, sy, 26, (255, 230, 170), .6 * (1 - ((t * 70 + q * 55) % 220) / 220))
+        for k, wd in enumerate(words):
+            t0 = 1.4 + k * .8
+            c.text((x + (k - (len(words) - 1) / 2) * 260, top - 260), wd, 74, col=GOLD, frac=ease((t - t0) / .6) * 1.01)
+    elif MODE == "akasha":
+        R = 300 if not VERT else 260
+        T = 3.0
+        conv = ease((t - T) / 1.0)
+        for k, el in enumerate(ELS):
+            ang = t * .9 + k * math.pi / 2
+            rr = R * (1 - conv)
+            x, y = cx + rr * math.cos(ang), cy + 20 + rr * math.sin(ang)
+            soft(c, x, y, 60, ELC[el], .7)
+            elsym(c, x, y, 50, el, ease((t - k * .3) / .5), w=6)
+        c.line(circle_pts(cx, cy + 20, R, 500, 1.0), ease(t / 1.2), col=(255, 214, 120, 160), w=3, raw=True)
+        if conv > 0:
+            soft(c, cx, cy + 20, 120 + 160 * conv, (255, 245, 210), conv)
+        c.text((cx, BH - 50), E("ATXT", "아카샤, 모든 것을 품는 근원"), 70, col=GOLD, frac=ease((t - 4.0) / .7) * 1.01)
 
 
 p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",

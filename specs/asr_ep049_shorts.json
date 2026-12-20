@@ -1,1 +1,7 @@
-{"id": "asr_ep049_shorts", "status": "ready-check2", "shorts": ["specs/pyog_sh140_fire.json"]}
+{
+  "id": "asr_ep049_shorts",
+  "status": "done-ep049",
+  "shorts": [
+    "specs/pyog_sh140_fire.json"
+  ]
+}

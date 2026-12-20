@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh140_fire",
- "status": "ready-ep049-redraw",
+ "status": "ready-ep049-revoice",
  "hook": "거절이 두렵다면|불이 모자란 거예요",
  "hook_size": 88,
  "hook_hi": 1,
@@ -80,9 +80,9 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "익숙해지면 미뤄 둔 도전 하나를 시작해요. 숨겨 둔 내 글이나 작품을 처음 보여 주는 것처럼요.",
-    "caption": "익숙해지면 미뤄 둔 도전 하나를 시작해요. 숨겨 둔 내 글이나 작품을 처음 보여 주는 것처럼요.",
-    "skip": true
+    "text": "익숙해지면 그동안 미룬 도전 하나를 시작해요. 숨겨 둔 내 글이나 작품을 처음 보여 주는 것처럼요.",
+    "caption": "익숙해지면 그동안 미룬 도전 하나를 시작해요. 숨겨 둔 내 글이나 작품을 처음 보여 주는 것처럼요.",
+    "skip": false
    },
    {
     "name": "l05",
@@ -117,8 +117,7 @@
   ],
   "images": [
    {
-    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh139_tteok/img_00.jpg",
-    "prompt": "In a cozy cafe at night he sits across the table from a blurred friend, not smiling, his lips pressed tightly together and eyes lowered to the table, an uneasy hesitant expression of someone swallowing the words he wants to say, both hands resting around a coffee cup."
+    "skip": true
    },
    {
     "skip": true

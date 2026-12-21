@@ -1076,7 +1076,7 @@
   "id": "pyog_ep050",
   "script": "pyog/ep050_rauhnacht.md",
   "seed": 501,
-  "status": "ready-ep050-fix5",
+  "status": "done-ep050",
   "voice_id": "Korean_IntellectualMan",
   "speed": 1.14,
   "preview": false,

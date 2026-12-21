@@ -1,6 +1,6 @@
 {
   "id": "pyog_sh142_rules",
-  "status": "ready-ep050-revoice",
+  "status": "done-ep050",
   "hook": "소원, 이렇게 쓰면|결핍이 됩니다",
   "hook_size": 88,
   "hook_hi": 1,

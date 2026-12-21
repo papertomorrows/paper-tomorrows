@@ -1,6 +1,6 @@
 {
   "id": "pyog_sh142_rules",
-  "status": "ready-ep050",
+  "status": "ready-ep050-revoice",
   "hook": "소원, 이렇게 쓰면|결핍이 됩니다",
   "hook_size": 88,
   "hook_hi": 1,
@@ -42,7 +42,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "소원을 이렇게 쓰면, 쓰는 순간 결핍이 될 수 있어요.",
-        "caption": "소원을 이렇게 쓰면, 쓰는 순간 결핍이 될 수 있어요."
+        "caption": "소원을 이렇게 쓰면, 쓰는 순간 결핍이 될 수 있어요.",
+        "skip": true
       },
       {
         "name": "l01",
@@ -51,7 +52,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "돈을 많이 벌고 싶다. 이 문장에는 아직 없다는 느낌이 같이 담기거든요.",
-        "caption": "돈을 많이 벌고 싶다. 이 문장에는 아직 없다는 느낌이 같이 담기거든요."
+        "caption": "돈을 많이 벌고 싶다. 이 문장에는 아직 없다는 느낌이 같이 담기거든요.",
+        "skip": true
       },
       {
         "name": "l02",
@@ -60,7 +62,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "그래서 규칙 하나, 이미 이룬 것처럼 써요. 나는 지금보다 한 달에 백만 원을 더 벌고 있다처럼요.",
-        "caption": "그래서 규칙 하나, 이미 이룬 것처럼 써요. 나는 지금보다 한 달에 백만 원을 더 벌고 있다처럼요."
+        "caption": "그래서 규칙 하나, 이미 이룬 것처럼 써요. 나는 지금보다 한 달에 100만 원을 더 벌고 있다처럼요.",
+        "skip": true
       },
       {
         "name": "l03",
@@ -68,8 +71,9 @@
         "voice_id": "Korean_IntellectualMan",
         "speed": 1.15,
         "lang": "Korean",
-        "text": "규칙 둘, 눈에 보이게 써요. 행복해지고 싶다 대신, 나는 아침에 눈 뜨면 오늘이 기대된다.",
-        "caption": "규칙 둘, 눈에 보이게 써요. 행복해지고 싶다 대신, 나는 아침에 눈 뜨면 오늘이 기대된다."
+        "text": "규칙 둘, 눈에 그려지게 써요. 행복해지고 싶다 대신, 나는 아침에 눈 뜨면 오늘이 기대된다.",
+        "caption": "규칙 둘, 눈에 그려지게 써요. 행복해지고 싶다 대신, 나는 아침에 눈 뜨면 오늘이 기대된다.",
+        "skip": false
       },
       {
         "name": "l04",
@@ -78,7 +82,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "이뤄진 하루가 그려져야, 진짜 왔을 때 내가 알아볼 수 있어요.",
-        "caption": "이뤄진 하루가 그려져야, 진짜 왔을 때 내가 알아볼 수 있어요."
+        "caption": "이뤄진 하루가 그려져야, 진짜 왔을 때 내가 알아볼 수 있어요.",
+        "skip": true
       },
       {
         "name": "l05",
@@ -87,7 +92,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "규칙 셋, 쓰고 나서 가슴에 손을 올려 봐요. 마음이 설레면 진짜 내 소원이에요.",
-        "caption": "규칙 셋, 쓰고 나서 가슴에 손을 올려 봐요. 마음이 설레면 진짜 내 소원이에요."
+        "caption": "규칙 셋, 쓰고 나서 가슴에 손을 올려 봐요. 마음이 설레면 진짜 내 소원이에요.",
+        "skip": true
       },
       {
         "name": "l06",
@@ -96,7 +102,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "숨이 답답하고 해야만 할 것 같다면, 남이 바라는 내 모습일 수 있어요.",
-        "caption": "숨이 답답하고 해야만 할 것 같다면, 남이 바라는 내 모습일 수 있어요."
+        "caption": "숨이 답답하고 해야만 할 것 같다면, 남이 바라는 내 모습일 수 있어요.",
+        "skip": true
       },
       {
         "name": "l07",
@@ -105,37 +112,31 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "이번 주 24일부터, 이렇게 쓴 소원 열세 개로 열두 밤의 마법을 시작해요. 당신의 첫 번째 소원은 뭔가요?",
-        "caption": "이번 주 24일부터, 이렇게 쓴 소원 열세 개로 열두 밤의 마법을 시작해요. 당신의 첫 번째 소원은 뭔가요?"
+        "caption": "이번 주 24일부터, 이렇게 쓴 소원 13개로 12밤의 마법을 시작해요. 당신의 첫 번째 소원은 뭔가요?",
+        "skip": true
       }
     ],
     "images": [
       {
-        "ref_url": "outputs/shorts/pyog_sh141_ritual/img_00.jpg",
-        "prompt": "She sits at a candlelit desk at night holding a small paper slip and a pen, frowning slightly with a doubtful thoughtful look at what she wrote."
+        "skip": true
       },
       {
-        "ref_url": "outputs/shorts/pyog_sh141_ritual/img_00.jpg",
-        "prompt": "She writes carefully on a small paper slip with a pen in her right hand, her left hand holding the paper flat, focused and hopeful expression, candlelight."
+        "skip": true
       },
       {
-        "ref_url": "outputs/shorts/pyog_sh141_ritual/img_00.jpg",
-        "prompt": "In soft morning sunlight she sits up in a cozy bed under a white duvet, stretching her arms up and smiling brightly, excited for the day."
+        "skip": true
       },
       {
-        "ref_url": "outputs/shorts/pyog_sh141_ritual/img_00.jpg",
-        "prompt": "She walks happily down a bright city sidewalk on a crisp winter morning in a camel coat and scarf, sunlight on her face, relaxed confident smile."
+        "skip": true
       },
       {
-        "ref_url": "outputs/shorts/pyog_sh141_ritual/img_00.jpg",
-        "prompt": "She sits with her eyes closed and her right hand resting on her chest over her heart, a soft warm smile, candlelight glowing around her."
+        "skip": true
       },
       {
-        "ref_url": "outputs/shorts/pyog_sh141_ritual/img_00.jpg",
-        "prompt": "She sits at a desk with a heavy tired expression, looking down at a paper slip and sighing, shoulders slightly slumped, dim cool light."
+        "skip": true
       },
       {
-        "ref_url": "outputs/shorts/pyog_sh141_ritual/img_00.jpg",
-        "prompt": "She gently places a folded paper slip into a small ceramic bowl full of folded slips with her right hand, candles glowing, calm hopeful face."
+        "skip": true
       }
     ],
     "animate": [],

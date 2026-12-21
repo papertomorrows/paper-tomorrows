@@ -1,0 +1,5 @@
+{
+  "id": "asr_ep050_shorts",
+  "status": "ready-asr",
+  "shorts": ["specs/pyog_sh141_ritual.json", "specs/pyog_sh142_rules.json"]
+}

@@ -125,6 +125,11 @@ def main(spec_path, out, music=None):
         bounds = [0.0] + [events[i][0] - gap / 2 for i in range(1, len(events))] + [total]
         groups = []
         for i, v in enumerate(lv):
+            if isinstance(v, list):  # one line, several pictures in turn
+                a0, a1 = bounds[i], bounds[i + 1]
+                for j, vv in enumerate(v):
+                    groups.append([vv, a0 + (a1 - a0) * j / len(v), a0 + (a1 - a0) * (j + 1) / len(v)])
+                continue
             if groups and groups[-1][0] == v:
                 groups[-1][2] = bounds[i + 1]
             else:

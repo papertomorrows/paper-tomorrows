@@ -9,11 +9,14 @@
     0,
     1,
     2,
-    3,
-    4,
+    [
+      3,
+      4
+    ],
     5,
     6,
-    7
+    7,
+    8
   ],
   "cap_pause": 0.45,
   "min_tempo": 0.93,
@@ -22,6 +25,7 @@
     "img_00.jpg",
     "img_08.jpg",
     "img_01.jpg",
+    "img_02.jpg",
     "img_03.jpg",
     "img_04.jpg",
     "img_05.jpg",

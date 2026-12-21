@@ -1,18 +1,19 @@
-voice check: 8/16 lines flagged
+voice check: 6/16 lines flagged
 
 ok pyog_sh141_ritual l00 match=1.000
   SAY: 24일 밤부터 열두 밤 동안, 매일 딱 5분만 이렇게 해 보세요.
   HEARD: 24일 밤부터 열두 밤 동안 매일 딱 5분만 이렇게 해보세요.
 
-!! pyog_sh141_ritual l01 match=1.000
+!! pyog_sh141_ritual l01 match=0.928
   SAY: 독일과 오스트리아에서 내려오는 라우흐나흐트, 소원을 태우는 열두 밤의 의식이에요.
-  HEARD: 독일과 오스트리아에서 내려오는 라우흐나흐트 소원을 태우는 열두밤의 의식이에요
-  PAUSE 0.58s between [내려오는] and [소원을]
+  HEARD: 독일과 오스트리아에서 내려오는 라우훈아트. 소원을 태우는 열두밤의 의식이에요.
+  DIFF replace: [오는라우|흐나흐|트소원을] -> [훈아]
 
-!! pyog_sh141_ritual l02 match=0.917
-  SAY: 먼저 소원 열세 개를 써서, 전부 똑같이 접어 그릇에 담아 둬요.
-  HEARD: 먼저 소원 열쇠기를 써서 전부 똑같이 접어 그릇에 담아둬요.
-  DIFF replace: [저소원열|세개|를써서전] -> [쇠기]
+!! pyog_sh141_ritual l02 match=0.933
+  SAY: 먼저 종이 열세 장에 소원을 하나씩 써서, 전부 똑같이 접어 그릇에 담아 둬요.
+  HEARD: 먼저 종이 13장에 소원을 하나씩 써서 전부 똑같이 접어 그릇에 담아둬요.
+  DIFF replace: [먼저종이|열세|장에소원] -> [13]
+  PAUSE 0.58s between [먼저] and [13장에]
 
 ok pyog_sh141_ritual l03 match=1.000
   SAY: 밤이 되면 창문을 살짝 열고, 그릇에서 한 장을 뽑아요. 펼쳐 보지는 마세요.
@@ -22,20 +23,19 @@ ok pyog_sh141_ritual l04 match=1.000
   SAY: 오늘 밤이 새해 몇 월인지 떠올리고, 속으로 말해요. 새해 1월, 잘 부탁해.
   HEARD: 오늘 밤이 새해 몇 월인지 떠올리고 속으로 말해요. 새해 1월 잘 부탁해.
 
-!! pyog_sh141_ritual l05 match=1.000
+ok pyog_sh141_ritual l05 match=1.000
   SAY: 그리고 쇠 그릇 위에서 안전하게 태워요. 내 손에서 놓아 우주에 맡기는 거예요.
   HEARD: 그리고 쇠 그릇 위에서 안전하게 태워요. 내 손에서 놓아 우주에 맡기는 거예요.
-  PAUSE 0.43s between [그리고] and [그릇]
 
 !! pyog_sh141_ritual l06 match=0.964
   SAY: 연기가 올라가면 감사합니다 한마디. 열고, 뽑고, 태우고, 감사하기예요.
-  HEARD: 연기가 올라가면 감사합니다 한마디. 열고 뽑고 태우고 감사하기에요.
-  DIFF replace: [감사하기|예|요] -> [에]
+  HEARD: 연기가 올라가면 감사합니다 하마디. 열고 뽑고 태우고 감사하기예요.
+  DIFF replace: [사합니다|한|마디열고] -> [하]
+  PAUSE 0.53s between [올라가면] and [하마디.]
 
-!! pyog_sh141_ritual l07 match=1.000
+ok pyog_sh141_ritual l07 match=1.000
   SAY: 마지막에 남는 한 장의 비밀은 전체 영상에서 알려 드릴게요. 당신은 어떤 소원부터 쓸 건가요?
   HEARD: 마지막에 남는 한 장의 비밀은 전체 영상에서 알려드릴게요. 당신은 어떤 소원부터 쓸 건가요?
-  PAUSE 0.47s between [당신은] and [소원부터]
 
 ok pyog_sh142_rules l00 match=1.000
   SAY: 소원을 이렇게 쓰면, 쓰는 순간 결핍이 될 수 있어요.
@@ -49,10 +49,11 @@ ok pyog_sh142_rules l02 match=1.000
   SAY: 그래서 규칙 하나, 이미 이룬 것처럼 써요. 나는 지금보다 한 달에 백만 원을 더 벌고 있다처럼요.
   HEARD: 그래서 규칙 하나 이미 이룬 것처럼 써요. 나는 지금보다 한 달에 백만 원을 더 벌고 있다처럼요.
 
-!! pyog_sh142_rules l03 match=0.941
-  SAY: 규칙 둘, 눈에 보이게 써요. 행복해지고 싶다 대신, 나는 아침에 눈 뜨면 오늘이 기대된다.
-  HEARD: 규칙 둘, 눈에 보이겠어요. 행복해지고 싶다 대신, 나는 아침에 눈 뜨면 오늘이 기대된다.
-  DIFF replace: [눈에보이|게써|요행복해] -> [겠어]
+!! pyog_sh142_rules l03 match=0.943
+  SAY: 규칙 둘, 눈에 그려지게 써요. 행복해지고 싶다 대신, 나는 아침에 눈 뜨면 오늘이 기대된다.
+  HEARD: 규칙 둘. 눈에 그려지겠어요. 행복해지고 싶다 대신 나는 아침에 눈 뜨면 오늘이 기대된다.
+  DIFF replace: [에그려지|게써|요행복해] -> [겠어]
+  PAUSE 0.45s between [뜨면] and [기대된다.]
 
 ok pyog_sh142_rules l04 match=1.000
   SAY: 이뤄진 하루가 그려져야, 진짜 왔을 때 내가 알아볼 수 있어요.

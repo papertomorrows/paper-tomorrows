@@ -896,8 +896,10 @@ def draw50(c, t, cx, cy):
             a = ease((t - t0) / .5)
             if a <= 0:
                 continue
-            x = gap * (k + .5); y = BH * .42
-            r = min(gap * .40, 150)
+            if VERT:
+                x = BW * (.27 + .46 * (k % 2)); y = BH * (.22 + .50 * (k // 2)); r = 105
+            else:
+                x = gap * (k + .5); y = BH * .42; r = min(gap * .40, 150)
             hot = int(min(n - 1, max(0, (t - .3) / 1.0))) == k and t < .3 + n * 1.0
             soft(c, x, y, r * 1.1, (255, 200, 110), (.8 if hot else .35) * a)
             c.line(circle_pts(x, y, r, 700 + k, 1.03), a, col=GOLD, w=6, raw=True)
@@ -910,10 +912,10 @@ def draw50(c, t, cx, cy):
             elif k == 2:
                 flame(c, x, y + r * .25, r / 80, a, t)
             else:
-                heart(c, x, y, r * .55, a, col=RED, seed=720)
-            c.text((x, y + r + 70), wd, 74 if VERT else 80, col=GOLD if hot or t > .3 + n * 1.0 else LIGHT, frac=ease((t - t0 - .2) / .5) * 1.01)
+                heart(c, x, y + 4, r * .032, a, col=RED, seed=720)
+            c.text((x, y + r + (50 if VERT else 70)), wd, 70 if VERT else 80, col=GOLD if hot or t > .3 + n * 1.0 else LIGHT, frac=ease((t - t0 - .2) / .5) * 1.01)
         if t > .3 + n * 1.0:
-            c.text((cx, 40 if VERT else 50), E("FTOP", "매일 밤 5분"), 66, col=GOLD, frac=ease((t - .3 - n) / .6) * 1.01)
+            if not VERT: c.text((cx, 50), E("FTOP", "매일 밤 5분"), 66, col=GOLD, frac=ease((t - .3 - n) / .6) * 1.01)
     elif MODE == "gap":
         x0, x1 = BW * .12, BW * .88
         L1 = x1 - x0
@@ -929,9 +931,9 @@ def draw50(c, t, cx, cy):
             gx0 = x0 + moon_len
             soft(c, (gx0 + x1) / 2, (y1 + y2) / 2, 120, (255, 220, 150), g)
             rect(c, gx0 - 8, y1 - 40, x1 + 8, y2 + 40, g, 730, col=RED, w=5)
-            c.text(((gx0 + x1) / 2, y2 + 110), E("GTXT", "남는 틈 = 12밤"), 72, col=RED, frac=ease((t - 3.2) / .6) * 1.01)
+            c.text((x1 - 220, y2 + 110), E("GTXT", "남는 틈 = 12밤"), 72, col=RED, frac=ease((t - 3.2) / .6) * 1.01)
     elif MODE == "nights":
-        R = (BH * .36) if not VERT else 250
+        R = (BH * .36) if not VERT else 260
         oy = cy + 10
         for k in range(12):
             ang = -math.pi / 2 + k * math.pi * 2 / 12
@@ -943,9 +945,9 @@ def draw50(c, t, cx, cy):
             soft(c, x, y, 40, (200, 210, 255), .5 * a)
             c.d.ellipse([(x - 22) * SS, (y - 22) * SS, (x + 22) * SS, (y + 22) * SS], fill=(235, 232, 210, int(255 * a)))
             c.d.ellipse([(x - 12) * SS, (y - 26) * SS, (x + 28) * SS, (y + 16) * SS], fill=(46, 41, 37, int(255 * a)))
-            c.text((x * 1.0 + (x - cx) * .32, y + (y - oy) * .32), f"{k + 1}월", 44, col=GOLD, font=GAE, alpha=ease((t - t0 - .2) / .4))
-        c.text((cx, oy - 30), E("NT1", "열두 밤"), 86, col=LIGHT, frac=ease((t - 3.6) / .6) * 1.01)
-        c.text((cx, oy + 50), E("NT2", "= 새해 열두 달"), 60, col=GOLD, frac=ease((t - 4.1) / .6) * 1.01)
+            c.text((x + (x - cx) * .24, y + (y - oy) * .22), f"{k + 1}월", 44, col=GOLD, font=GAE, alpha=ease((t - t0 - .2) / .4))
+        c.text((cx, oy - 30), E("NT1", "열두 밤"), 66, col=LIGHT, frac=ease((t - 3.6) / .6) * 1.01)
+        c.text((cx, oy + 40), E("NT2", "= 새해 열두 달"), 46, col=GOLD, frac=ease((t - 4.1) / .6) * 1.01)
     elif MODE == "ladder":
         n = 12
         lx0, lx1 = cx - (150 if VERT else 120), cx + (150 if VERT else 120)
@@ -980,7 +982,7 @@ def draw50(c, t, cx, cy):
         c.text((cx, ya), A, sa, col=DARKINK, frac=ease((t - .3) / .8) * 1.01)
         wa = c.tw(A, sa)
         c.line([(cx - wa / 2 - 10, ya + 6), (cx + wa / 2 + 10, ya + 2)], ease((t - 1.5) / .4), col=RED, w=7, seed=760)
-        c.text((cx + wa / 2 + 30, ya - 60), E("WAN", "아직 없다는 느낌"), 40, col=RED, frac=ease((t - 1.8) / .5) * 1.01)
+        c.text((cx + wa / 2 - 20, ya - 80), E("WAN", "아직 없다는 느낌"), 40, col=RED, frac=ease((t - 1.8) / .5) * 1.01)
         c.line([(cx, ya + 60), (cx, yb - 70)], ease((t - 2.4) / .4), col=DARKINK, w=5, seed=761)
         c.line([(cx - 18, yb - 92), (cx, yb - 70), (cx + 18, yb - 92)], ease((t - 2.7) / .3), col=DARKINK, w=5, seed=762)
         if t > 3.6:
@@ -1020,7 +1022,7 @@ def draw50(c, t, cx, cy):
             yy = wy - 260 + k * 60
             xs = 60 + ((t * 120 + k * 80) % 200)
             c.line([(xs, yy), (xs + 140, yy - 10)], ease((t - 1.4) / .4), col=GOLD, w=5, seed=783 + k)
-        c.text((150, wy - 340), E("BW", "바람은 우주가"), 60, col=GOLD, frac=ease((t - 1.8) / .6) * 1.01)
+        c.text((260, wy - 340), E("BW", "바람은 우주가"), 60, col=GOLD, frac=ease((t - 1.8) / .6) * 1.01)
         ox = bx + 120; oa = .5 * math.sin(t * 2.4)
         c.line([(ox, wy - 60), (ox + 110 * math.cos(1.0 + oa), wy - 60 + 110 * math.sin(1.0 + oa))], ease((t - 2.4) / .4), col=RED, w=8, seed=786)
         c.text((BW - 230, wy - 340), E("BO", "노는 내가"), 60, col=RED, frac=ease((t - 2.8) / .6) * 1.01)

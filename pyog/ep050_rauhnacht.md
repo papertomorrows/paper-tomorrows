@@ -17,7 +17,7 @@
 왜 굳이 한 장을 남길까요? 그리고 그 한 장을 1년 동안 어떻게 써야 진짜 내 것이 될까요? 이게 오늘 영상의 핵심이에요.
 그 12밤이, 이번 주 24일 밤에 시작돼요. 지금 종이 13장이랑 펜 하나 옆에 두고, 같이 준비해 봐요.
 
-<!-- section: r1 | visuals: incense smoke, snow night window | title: 라우흐나흐트 | ai: an empty wooden clothesline in a snowy farmhouse yard at night under a pale moon, mist drifting, eerie and mysterious, cinematic photoreal film still, mystical warm candlelit winter atmosphere, shallow depth of field, subtle film grain, no people, no text, no letters; fragrant herb incense smoke curling through an old wooden alpine farmhouse room lit by a lantern, cinematic photoreal film still, mystical warm candlelit winter atmosphere, shallow depth of field, subtle film grain, no people, no text, no letters -->
+<!-- section: r1 | visuals: snow night window, candle smoke | title: 라우흐나흐트 | ai: an empty wooden clothesline in a snowy farmhouse yard at night under a pale moon, mist drifting, eerie and mysterious, cinematic photoreal film still, mystical warm candlelit winter atmosphere, shallow depth of field, subtle film grain, no people, no text, no letters; fragrant herb incense smoke curling through an old wooden alpine farmhouse room lit by a lantern, cinematic photoreal film still, mystical warm candlelit winter atmosphere, shallow depth of field, subtle film grain, no people, no text, no letters -->
 이 12밤의 이름은 라우흐나흐트예요. 향 연기로 집을 맑게 하던 밤이라서 이런 이름이 붙었다고 해요.
 이 기간엔 밖에 빨래도 안 널었대요. 널어 둔 빨래에 떠도는 혼령이 걸려 든다고요.
 그리고 이 밤들에 꾸는 꿈은, 그 밤이 뜻하는 달의 예고편이라고 했어요.
@@ -30,7 +30,7 @@
 태운다는 건, 이 소원을 내 손에서 놓아서 우주에 맡긴다는 뜻이에요. 잊어버리는 게 아니라 믿고 맡기는 거예요.
 택배 주문해 놓고 한 시간마다 물류 창고에 전화하지는 않잖아요? 주문했으면, 이제 기다리는 마음으로 내 할 일을 하면 돼요. 딱 그 느낌이에요.
 
-<!-- section: w2 | visuals: fire flames dark, smoke rising dark -->
+<!-- section: w2 | visuals: fire flames dark -->
 그리고 하필 불인 데도 이유가 있어요. 불은 모양을 바꾸는 원소예요. 손에 잡히던 종이가 눈에 안 보이는 연기가 되는 순간, 소원도 보이는 세계에서 보이지 않는 세계로 건너가요. 그리고 보이지 않는 곳에서 먼저 만들어진 것들이, 나중에 현실로 모습을 드러내요.
 
 <!-- section: p1 | visuals: notebook writing, pen paper | title: 준비 하나, 소원 13가지 쓰기 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and long dark wavy hair, wearing a cream cable-knit sweater, sitting at a candlelit desk with a stack of small blank paper slips and a pen, ready to write, an excited hopeful smile, cinematic photoreal film still, mystical warm candlelit winter night atmosphere, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
@@ -67,7 +67,7 @@
 다음은 뽑기. 그릇에서 종이 한 장을 뽑아요. 펼쳐 보지 마세요. 궁금해도 꾹 참아요. 이게 바로 맡기는 연습이에요. 그리고 오늘 밤이 새해 몇 월인지 떠올려요. 첫날 밤이면 1월이죠. 속으로 말해요. 새해 1월, 잘 부탁해.
 그리고 태우기. 꼭 안전하게요. 싱크대나 쇠 그릇 위에서, 주변에 타는 물건 없이요. 불 쓰기가 어려운 집이라면 잘게 찢어서 화분 흙에 묻어도 돼요. 중요한 건 불이 아니라, 내 손에서 놓아 보내는 마음이에요.
 
-<!-- section: n3 | visuals: smoke rising dark, incense smoke | ai: a metal bowl placed safely inside a stone kitchen sink with a small burning paper inside, nothing else nearby, calm warm light, cinematic photoreal film still, mystical warm candlelit winter atmosphere, shallow depth of field, subtle film grain, no people, no text, no letters; small torn pieces of paper being pressed into the soil of a terracotta flower pot by the window at night, cinematic photoreal film still, mystical warm candlelit winter atmosphere, shallow depth of field, subtle film grain, no people, no text, no letters -->
+<!-- section: n3 | visuals: smoke rising dark | ai: a metal bowl placed safely inside a stone kitchen sink with a small burning paper inside, nothing else nearby, calm warm light, cinematic photoreal film still, mystical warm candlelit winter atmosphere, shallow depth of field, subtle film grain, no people, no text, no letters; small torn pieces of paper being pressed into the soil of a terracotta flower pot by the window at night, cinematic photoreal film still, mystical warm candlelit winter atmosphere, shallow depth of field, subtle film grain, no people, no text, no letters -->
 마지막은 감사하기. 연기가 올라가거나 종이가 사라지는 걸 바라보면서, 감사합니다 하고 한 번 말해요. 아직 안 이뤄졌는데 왜 감사하냐고요? 주문이 들어갔으니까요.
 열고, 뽑고, 태우고, 감사하기. 이게 매일 밤 5분이에요.
 그런데 이 12밤엔, 소원을 보내는 것 말고 받아 오는 것도 있어요.
@@ -84,7 +84,7 @@
 <!-- section: t1b | visuals: sailing boat sea, wind waves -->
 그럼 왜 굳이 한 장을 남길까요? 소원을 전부 우주에 맡기면, 우리는 기다리기만 하는 사람이 돼요. 반대로 전부 내 힘으로만 하려고 하면, 혼자 다 짊어지다 지쳐 버리고요. 배를 탈 때 바람은 우주가 불어 주지만, 노는 내가 저어야 하잖아요. 그래서 12개는 맡기고, 하나는 내가 해내는 거예요. 맡길 줄도 알고, 움직일 줄도 아는 사람. 이 마법이 마지막 한 장으로 알려 주는 게 바로 이거예요.
 
-<!-- section: t2 | visuals: stone stairs, staircase light | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and long dark wavy hair, wearing a cream cable-knit sweater, drawing a small twelve-step ladder of boxes on the back of a paper slip with a pen at her desk, concentrating, cinematic photoreal film still, mystical warm candlelit winter night atmosphere, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: t2 | visuals: stone stairs | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and long dark wavy hair, wearing a cream cable-knit sweater, drawing a small twelve-step ladder of boxes on the back of a paper slip with a pen at her desk, concentrating, cinematic photoreal film still, mystical warm candlelit winter night atmosphere, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 그런데 이 한 장, 그냥 지갑에 넣어 두면 1년 내내 그대로예요. 그래서 이 종이를 1년짜리 계단으로 바꿔 볼 거예요. 12밤이 12달이었던 것처럼요.
 종이 뒷면에 칸을 12개 그려요. 사다리처럼 아래에서 위로요. 맨 아래가 1월, 맨 위가 12월이에요.
 맨 위 칸에는, 이 소원을 이룬 내 모습을 써요.
@@ -100,7 +100,7 @@
 <!-- section: b1 | visuals: winter city lights night, street lights snow | title: 태운 소원은 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and long dark wavy hair, wearing a cream cable-knit sweater, stopping on a winter street at dusk with a delighted surprised smile, as if a little miracle just happened, cinematic photoreal film still, mystical warm candlelit winter night atmosphere, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 그럼 태운 12개는요? 잊어도 돼요.
 
-<!-- section: b1b | visuals: winter city lights night, street lights snow -->
+<!-- section: b1b | visuals: city lights bokeh night, snowflakes falling -->
 대신 새해에 문득, 어 이거 내가 빌었던 건데 싶은 일이 생기면 그냥 지나치지 말고 알아봐 주세요. 소원은 생각보다 조용하게, 전혀 다른 모양으로 오기도 하거든요. 우연처럼 보이는데 너무 딱 맞는 일, 이런 걸 동시성이라고 해요. 마음이 맑고 깨어 있을수록, 그리고 알아봐 줄수록 이런 순간이 더 자주 보여요.
 
 <!-- section: l1 | visuals: candle lighting match, snow night window | title: 늦게 봤다면 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and long dark wavy hair, wearing a cream cable-knit sweater, lighting a single candle late at night with a long match held in her right hand, a gentle determined face, cinematic photoreal film still, mystical warm candlelit winter night atmosphere, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
@@ -115,7 +115,7 @@
 <!-- section: s1b | visuals: candle flame closeup, snow falling night -->
 첫째, 소원 13가지를 써요. 이미 이룬 것처럼, 눈에 그려지게, 가슴이 설레는 것만요. 그래야 종이에 결핍이 아니라 이미 가진 느낌이 담겨요. 둘째, 전부 똑같이 접어서 그릇에 넣어요. 무엇을 맡길지 내가 아니라 우주가 고르게 하려고요. 그리고 뽑을 때 마음이 쏠리는 소원이 있다면, 그게 지금 내 진짜 마음일 수 있어요.
 
-<!-- section: s2 | visuals: candle lantern snow, snow falling night -->
+<!-- section: s2 | visuals: candle flame closeup -->
 셋째, 24일 밤부터 12밤 동안 매일 5분, 열고, 뽑고, 태우고, 감사하기. 꽉 붙잡고 있던 소원을 손에서 놓는 연습이에요.
 넷째, 아침마다 꿈이나 기분을 한 줄 적어요. 새해 12달의 예고편을 미리 보고, 힘든 달엔 미리 나를 챙기려고요.
 다섯째, 마지막 한 장은 12칸 계단으로 바꿔서, 매달 한 칸씩 올라가요. 맡길 건 맡기고, 내 몫은 내가 해내는 거예요.

@@ -1,0 +1,152 @@
+{
+  "id": "pyog_sh141_ritual",
+  "status": "ready-ep050",
+  "hook": "매일 밤 5분|소원을 태우는 마법",
+  "hook_size": 88,
+  "hook_hi": 1,
+  "gap": 0.3,
+  "line_vis": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "cap_pause": 0.45,
+  "min_tempo": 0.93,
+  "cap_lead": 0.1,
+  "visuals": [
+    "img_00.jpg",
+    "img_08.jpg",
+    "img_01.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "gfx_four.mp4",
+    "img_07.jpg"
+  ],
+  "assets": {
+    "style": "Cinematic photoreal film still, a strikingly beautiful original fictional Korean woman in her late twenties with clear luminous skin, soft gentle eyes, long dark wavy hair falling past her shoulders, wearing a cream cable-knit sweater, cozy winter night room lit by warm candles, mystical golden atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, her face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+    "size": [
+      1080,
+      1920
+    ],
+    "voices": [
+      {
+        "name": "l00",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "24일 밤부터 열두 밤 동안, 매일 딱 5분만 이렇게 해 보세요.",
+        "caption": "24일 밤부터 열두 밤 동안, 매일 딱 5분만 이렇게 해 보세요."
+      },
+      {
+        "name": "l01",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "독일과 오스트리아에서 내려오는 라우흐나흐트, 소원을 태우는 열두 밤의 의식이에요.",
+        "caption": "독일과 오스트리아에서 내려오는 라우흐나흐트, 소원을 태우는 열두 밤의 의식이에요."
+      },
+      {
+        "name": "l02",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "먼저 소원 열세 개를 써서, 전부 똑같이 접어 그릇에 담아 둬요.",
+        "caption": "먼저 소원 열세 개를 써서, 전부 똑같이 접어 그릇에 담아 둬요."
+      },
+      {
+        "name": "l03",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "밤이 되면 창문을 살짝 열고, 그릇에서 한 장을 뽑아요. 펼쳐 보지는 마세요.",
+        "caption": "밤이 되면 창문을 살짝 열고, 그릇에서 한 장을 뽑아요. 펼쳐 보지는 마세요."
+      },
+      {
+        "name": "l04",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "오늘 밤이 새해 몇 월인지 떠올리고, 속으로 말해요. 새해 1월, 잘 부탁해.",
+        "caption": "오늘 밤이 새해 몇 월인지 떠올리고, 속으로 말해요. 새해 1월, 잘 부탁해."
+      },
+      {
+        "name": "l05",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그리고 쇠 그릇 위에서 안전하게 태워요. 내 손에서 놓아 우주에 맡기는 거예요.",
+        "caption": "그리고 쇠 그릇 위에서 안전하게 태워요. 내 손에서 놓아 우주에 맡기는 거예요."
+      },
+      {
+        "name": "l06",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "연기가 올라가면 감사합니다 한마디. 열고, 뽑고, 태우고, 감사하기예요.",
+        "caption": "연기가 올라가면 감사합니다 한마디. 열고, 뽑고, 태우고, 감사하기예요."
+      },
+      {
+        "name": "l07",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "마지막에 남는 한 장의 비밀은 전체 영상에서 알려 드릴게요. 당신은 어떤 소원부터 쓸 건가요?",
+        "caption": "마지막에 남는 한 장의 비밀은 전체 영상에서 알려 드릴게요. 당신은 어떤 소원부터 쓸 건가요?"
+      }
+    ],
+    "images": [
+      {
+        "prompt": "She sits at a dark wooden table in a cozy candlelit room at night, a small ceramic bowl full of folded paper slips in front of her, looking at the camera with a calm mysterious gentle smile, both hands resting on the table."
+      },
+      {
+        "plain": true,
+        "prompt": "A small handmade ceramic bowl filled with thirteen identical small folded white paper slips on a dark wooden table, a single burning candle beside it, warm golden glow. Cinematic photoreal film still, mystical warm candlelit winter night atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "ref": 0,
+        "prompt": "She opens a window slightly at night with one hand, snowy winter night outside, cold blue air meeting the warm candlelit room, her face calm and expectant."
+      },
+      {
+        "ref": 0,
+        "prompt": "She reaches into the ceramic bowl with her right hand and picks one folded paper slip, eyes softly closed, candlelight on her face, her left hand resting on the table."
+      },
+      {
+        "ref": 0,
+        "prompt": "She holds one small folded paper slip close to her chest with both hands, eyes closed, whispering a quiet wish, candles glowing behind her."
+      },
+      {
+        "plain": true,
+        "prompt": "Close-up of a small folded paper slip burning safely inside a dark iron bowl on a stone kitchen counter, orange flame and thin grey smoke rising, candle softly blurred behind. Cinematic photoreal film still, mystical warm candlelit winter night atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "plain": true,
+        "prompt": "Thin wisps of smoke rising from an iron bowl toward a slightly open window, snowflakes and blue night outside, a candle glowing on the windowsill. Cinematic photoreal film still, mystical warm candlelit winter night atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "ref": 0,
+        "prompt": "She watches rising smoke with a soft grateful smile, both hands gently pressed together at her chest, warm candlelight and faint smoke around her."
+      },
+      {
+        "plain": true,
+        "prompt": "A snowy Alpine village at night, old wooden houses with warm glowing windows, thin smoke from chimneys, stars above the mountains, magical quiet winter atmosphere. Cinematic photoreal film still, mystical warm candlelit winter night atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      }
+    ],
+    "animate": [],
+    "music": "Mystical winter night ambient with soft music box, warm pads and distant church bells, gentle and magical, slow 64 bpm, spacious for spoken narration, no vocals, no drums",
+    "music_seconds": 180
+  }
+}

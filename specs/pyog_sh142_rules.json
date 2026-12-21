@@ -1,0 +1,145 @@
+{
+  "id": "pyog_sh142_rules",
+  "status": "wait-ep050",
+  "hook": "소원, 이렇게 쓰면|결핍이 됩니다",
+  "hook_size": 88,
+  "hook_hi": 1,
+  "gap": 0.3,
+  "line_vis": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "cap_pause": 0.45,
+  "min_tempo": 0.93,
+  "cap_lead": 0.1,
+  "visuals": [
+    "img_00.jpg",
+    "gfx_wishfix.mp4",
+    "img_01.jpg",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg"
+  ],
+  "assets": {
+    "style": "Cinematic photoreal film still, a strikingly beautiful original fictional Korean woman in her late twenties with clear luminous skin, soft gentle eyes, long dark wavy hair falling past her shoulders, wearing a cream cable-knit sweater, cozy winter night room lit by warm candles, mystical golden atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, her face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+    "size": [
+      1080,
+      1920
+    ],
+    "voices": [
+      {
+        "name": "l00",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "소원을 이렇게 쓰면, 쓰는 순간 결핍이 될 수 있어요.",
+        "caption": "소원을 이렇게 쓰면, 쓰는 순간 결핍이 될 수 있어요."
+      },
+      {
+        "name": "l01",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "돈을 많이 벌고 싶다. 이 문장에는 아직 없다는 느낌이 같이 담기거든요.",
+        "caption": "돈을 많이 벌고 싶다. 이 문장에는 아직 없다는 느낌이 같이 담기거든요."
+      },
+      {
+        "name": "l02",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그래서 규칙 하나, 이미 이룬 것처럼 써요. 나는 지금보다 한 달에 백만 원을 더 벌고 있다처럼요.",
+        "caption": "그래서 규칙 하나, 이미 이룬 것처럼 써요. 나는 지금보다 한 달에 백만 원을 더 벌고 있다처럼요."
+      },
+      {
+        "name": "l03",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "규칙 둘, 눈에 보이게 써요. 행복해지고 싶다 대신, 나는 아침에 눈 뜨면 오늘이 기대된다.",
+        "caption": "규칙 둘, 눈에 보이게 써요. 행복해지고 싶다 대신, 나는 아침에 눈 뜨면 오늘이 기대된다."
+      },
+      {
+        "name": "l04",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "이뤄진 하루가 그려져야, 진짜 왔을 때 내가 알아볼 수 있어요.",
+        "caption": "이뤄진 하루가 그려져야, 진짜 왔을 때 내가 알아볼 수 있어요."
+      },
+      {
+        "name": "l05",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "규칙 셋, 쓰고 나서 가슴에 손을 올려 봐요. 마음이 설레면 진짜 내 소원이에요.",
+        "caption": "규칙 셋, 쓰고 나서 가슴에 손을 올려 봐요. 마음이 설레면 진짜 내 소원이에요."
+      },
+      {
+        "name": "l06",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "숨이 답답하고 해야만 할 것 같다면, 남이 바라는 내 모습일 수 있어요.",
+        "caption": "숨이 답답하고 해야만 할 것 같다면, 남이 바라는 내 모습일 수 있어요."
+      },
+      {
+        "name": "l07",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "이번 주 24일부터, 이렇게 쓴 소원 열세 개로 열두 밤의 마법을 시작해요. 당신의 첫 번째 소원은 뭔가요?",
+        "caption": "이번 주 24일부터, 이렇게 쓴 소원 열세 개로 열두 밤의 마법을 시작해요. 당신의 첫 번째 소원은 뭔가요?"
+      }
+    ],
+    "images": [
+      {
+        "ref_url": "outputs/shorts/pyog_sh141_ritual/img_00.jpg",
+        "prompt": "She sits at a candlelit desk at night holding a small paper slip and a pen, frowning slightly with a doubtful thoughtful look at what she wrote."
+      },
+      {
+        "ref_url": "outputs/shorts/pyog_sh141_ritual/img_00.jpg",
+        "prompt": "She writes carefully on a small paper slip with a pen in her right hand, her left hand holding the paper flat, focused and hopeful expression, candlelight."
+      },
+      {
+        "ref_url": "outputs/shorts/pyog_sh141_ritual/img_00.jpg",
+        "prompt": "In soft morning sunlight she sits up in a cozy bed under a white duvet, stretching her arms up and smiling brightly, excited for the day."
+      },
+      {
+        "ref_url": "outputs/shorts/pyog_sh141_ritual/img_00.jpg",
+        "prompt": "She walks happily down a bright city sidewalk on a crisp winter morning in a camel coat and scarf, sunlight on her face, relaxed confident smile."
+      },
+      {
+        "ref_url": "outputs/shorts/pyog_sh141_ritual/img_00.jpg",
+        "prompt": "She sits with her eyes closed and her right hand resting on her chest over her heart, a soft warm smile, candlelight glowing around her."
+      },
+      {
+        "ref_url": "outputs/shorts/pyog_sh141_ritual/img_00.jpg",
+        "prompt": "She sits at a desk with a heavy tired expression, looking down at a paper slip and sighing, shoulders slightly slumped, dim cool light."
+      },
+      {
+        "ref_url": "outputs/shorts/pyog_sh141_ritual/img_00.jpg",
+        "prompt": "She gently places a folded paper slip into a small ceramic bowl full of folded slips with her right hand, candles glowing, calm hopeful face."
+      }
+    ],
+    "animate": [],
+    "music": "Dreamy hopeful ambient with soft felt piano, airy strings and twinkling chimes, warm winter night, slow 68 bpm, spacious for spoken narration, no vocals, no drums",
+    "music_seconds": 180
+  }
+}

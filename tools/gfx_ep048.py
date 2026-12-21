@@ -588,6 +588,8 @@ def draw(i):
             c.text((cx, 50), E("BTOP", "나만의 복조리"), 80, col=GOLD, frac=ease((t - 2.8) / .7) * 1.01)
     elif MODE in ("candles", "mirrors", "tarot", "bodymap", "cross", "potions", "scale", "stairs", "path", "river", "breath", "vessel", "akasha"):
         draw49(c, t, cx, cy)
+    elif MODE in ("four", "gap", "nights", "ladder", "wishfix", "rules3", "boat", "smoke", "slips"):
+        draw50(c, t, cx, cy)
     return c.out()
 
 
@@ -608,14 +610,34 @@ def elsym(c, x, y, r, el, frac=1.0, w=6):
         c.line([(x - r * .55, yy), (x + r * .55, yy)], frac, col=col, w=w, seed=int(x * 3 + y) % 997)
 
 
+_SOFT = {}
+
+
 def soft(c, x, y, r, col, a):
+    """blurred glow, drawn on a small patch (cached sprite) instead of the whole canvas"""
     if a <= 0:
         return
-    ov = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
-    ImageDraw.Draw(ov).ellipse([(x - r) * SS, (y - r) * SS, (x + r) * SS, (y + r) * SS], fill=col[:3] + (int(170 * a),))
-    ov = ov.filter(ImageFilter.GaussianBlur(r * SS * .45))
-    c.im = Image.alpha_composite(c.im, ov)
+    key = (int(r), col[:3])
+    spr = _SOFT.get(key)
+    if spr is None:
+        m = int(r * SS * 2.2)
+        spr = Image.new("RGBA", (m * 2, m * 2), (0, 0, 0, 0))
+        ImageDraw.Draw(spr).ellipse([m - r * SS, m - r * SS, m + r * SS, m + r * SS], fill=col[:3] + (170,))
+        spr = spr.filter(ImageFilter.GaussianBlur(r * SS * .45))
+        _SOFT[key] = spr
+    s2 = spr
+    if a < 1:
+        al = s2.getchannel("A").point(lambda v: int(v * a))
+        s2 = s2.copy(); s2.putalpha(al)
+    m = spr.width // 2
+    c.im.alpha_composite(s2, (int(x * SS - m), int(y * SS - m))) if 0 <= int(x * SS - m) and 0 <= int(y * SS - m) and int(x * SS + m) <= c.im.width and int(y * SS + m) <= c.im.height else _soft_clip(c, s2, int(x * SS - m), int(y * SS - m))
     c.d = ImageDraw.Draw(c.im)
+
+
+def _soft_clip(c, s2, ox, oy):
+    lay = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
+    lay.paste(s2, (ox, oy))
+    c.im = Image.alpha_composite(c.im, lay)
 
 
 def draw49(c, t, cx, cy):
@@ -842,6 +864,205 @@ def draw49(c, t, cx, cy):
         if conv > 0:
             soft(c, cx, cy + 20, 120 + 160 * conv, (255, 245, 210), conv)
         c.text((cx, BH - 50), E("ATXT", "아카샤, 모든 것을 품는 근원"), 70, col=GOLD, frac=ease((t - 4.0) / .7) * 1.01)
+
+
+def flame(c, x, y, s, a=1.0, t=0.0):
+    if a <= 0:
+        return
+    fy = y + 3 * math.sin(t * 9)
+    soft(c, x, fy, 55 * s, (255, 170, 70), a)
+    c.d.polygon([((x) * SS, (fy - 60 * s) * SS), ((x + 26 * s) * SS, (fy) * SS), ((x) * SS, (fy + 26 * s) * SS), ((x - 26 * s) * SS, (fy) * SS)], fill=(255, 180, 70, int(255 * a)))
+    c.d.ellipse([(x - 11 * s) * SS, (fy - 14 * s) * SS, (x + 11 * s) * SS, (fy + 18 * s) * SS], fill=(255, 245, 210, int(255 * a)))
+
+
+def slip(c, x, y, s, a=1.0, ang=0.0):
+    if a <= 0:
+        return
+    w, h = 70 * s, 46 * s
+    pts = [(-w / 2, -h / 2), (w / 2, -h / 2), (w / 2, h / 2), (-w / 2, h / 2)]
+    ca, sa = math.cos(ang), math.sin(ang)
+    P = [((x + px * ca - py * sa) * SS, (y + px * sa + py * ca) * SS) for px, py in pts]
+    c.d.polygon(P, fill=(250, 244, 230, int(255 * a)), outline=(120, 100, 80, int(255 * a)))
+    c.d.line([P[0], P[2]], fill=(170, 150, 120, int(200 * a)), width=2 * SS)
+
+
+def draw50(c, t, cx, cy):
+    if MODE == "four":
+        W4 = E("W4", "열고|뽑고|태우고|감사하기").split("|")
+        n = len(W4)
+        gap = BW / n
+        for k, wd in enumerate(W4):
+            t0 = .3 + k * 1.0
+            a = ease((t - t0) / .5)
+            if a <= 0:
+                continue
+            x = gap * (k + .5); y = BH * .42
+            r = min(gap * .40, 150)
+            hot = int(min(n - 1, max(0, (t - .3) / 1.0))) == k and t < .3 + n * 1.0
+            soft(c, x, y, r * 1.1, (255, 200, 110), (.8 if hot else .35) * a)
+            c.line(circle_pts(x, y, r, 700 + k, 1.03), a, col=GOLD, w=6, raw=True)
+            if k == 0:  # window
+                rect(c, x - r * .45, y - r * .5, x + r * .45, y + r * .5, a, 710, col=LIGHT, w=5)
+                c.line([(x, y - r * .5), (x, y + r * .5)], a, col=LIGHT, w=4, seed=711)
+                c.line([(x - r * .45, y), (x + r * .45, y)], a, col=LIGHT, w=4, seed=712)
+            elif k == 1:
+                slip(c, x, y, r / 70, a, -0.2)
+            elif k == 2:
+                flame(c, x, y + r * .25, r / 80, a, t)
+            else:
+                heart(c, x, y, r * .55, a, col=RED, seed=720)
+            c.text((x, y + r + 70), wd, 74 if VERT else 80, col=GOLD if hot or t > .3 + n * 1.0 else LIGHT, frac=ease((t - t0 - .2) / .5) * 1.01)
+        if t > .3 + n * 1.0:
+            c.text((cx, 40 if VERT else 50), E("FTOP", "매일 밤 5분"), 66, col=GOLD, frac=ease((t - .3 - n) / .6) * 1.01)
+    elif MODE == "gap":
+        x0, x1 = BW * .12, BW * .88
+        L1 = x1 - x0
+        y1, y2 = BH * .30, BH * .55
+        a = ease(t / .8)
+        sun_len = L1; moon_len = L1 * 354 / 365
+        c.text((x0 - 10, y1 - 70), "달의 1년  354일", 58, col=(200, 215, 255, 255), anchor="lm", alpha=a)
+        c.d.rounded_rectangle([x0 * SS, (y1 - 18) * SS, (x0 + moon_len * ease((t - .3) / 1.2)) * SS, (y1 + 18) * SS], 14 * SS, fill=(150, 175, 235, 255))
+        c.text((x0 - 10, y2 - 70), "해의 1년  365일", 58, col=GOLD, anchor="lm", alpha=ease((t - 1.0) / .6))
+        c.d.rounded_rectangle([x0 * SS, (y2 - 18) * SS, (x0 + sun_len * ease((t - 1.2) / 1.2)) * SS, (y2 + 18) * SS], 14 * SS, fill=(240, 190, 90, 255))
+        g = ease((t - 2.8) / .6)
+        if g > 0:
+            gx0 = x0 + moon_len
+            soft(c, (gx0 + x1) / 2, (y1 + y2) / 2, 120, (255, 220, 150), g)
+            rect(c, gx0 - 8, y1 - 40, x1 + 8, y2 + 40, g, 730, col=RED, w=5)
+            c.text(((gx0 + x1) / 2, y2 + 110), E("GTXT", "남는 틈 = 12밤"), 72, col=RED, frac=ease((t - 3.2) / .6) * 1.01)
+    elif MODE == "nights":
+        R = (BH * .36) if not VERT else 250
+        oy = cy + 10
+        for k in range(12):
+            ang = -math.pi / 2 + k * math.pi * 2 / 12
+            x, y = cx + R * math.cos(ang), oy + R * math.sin(ang)
+            t0 = .2 + k * .28
+            a = ease((t - t0) / .4)
+            if a <= 0:
+                continue
+            soft(c, x, y, 40, (200, 210, 255), .5 * a)
+            c.d.ellipse([(x - 22) * SS, (y - 22) * SS, (x + 22) * SS, (y + 22) * SS], fill=(235, 232, 210, int(255 * a)))
+            c.d.ellipse([(x - 12) * SS, (y - 26) * SS, (x + 28) * SS, (y + 16) * SS], fill=(46, 41, 37, int(255 * a)))
+            c.text((x * 1.0 + (x - cx) * .32, y + (y - oy) * .32), f"{k + 1}월", 44, col=GOLD, font=GAE, alpha=ease((t - t0 - .2) / .4))
+        c.text((cx, oy - 30), E("NT1", "열두 밤"), 86, col=LIGHT, frac=ease((t - 3.6) / .6) * 1.01)
+        c.text((cx, oy + 50), E("NT2", "= 새해 열두 달"), 60, col=GOLD, frac=ease((t - 4.1) / .6) * 1.01)
+    elif MODE == "ladder":
+        n = 12
+        lx0, lx1 = cx - (150 if VERT else 120), cx + (150 if VERT else 120)
+        ytop, ybot = 40, BH - 30
+        step = (ybot - ytop) / n
+        a = ease(t / .8)
+        c.line([(lx0, ybot), (lx0, ytop)], a, col=LIGHT, w=6, seed=740)
+        c.line([(lx1, ybot), (lx1, ytop)], a, col=LIGHT, w=6, seed=741)
+        climb = min(n, max(0, (t - 1.0) / .3))
+        for k in range(n):
+            y = ybot - (k + .5) * step
+            on = k < climb
+            c.line([(lx0, y), (lx1, y)], ease((t - .5 - k * .05) / .3), col=GOLD if on else LIGHT, w=5, seed=750 + k)
+            if k in (0, 5, 11):
+                c.text((lx0 - 30, y), f"{k + 1}월", 44, col=GOLD if on else LIGHT, font=GAE, anchor="lm" if False else "mm", alpha=a) if False else c.text((lx0 - 70, y), f"{k + 1}월", 42, col=GOLD if on else LIGHT, font=GAE, alpha=a)
+        labs = [E("LB", "매일 5분 한 문장"), E("LM", "한 달에 한 계단"), E("LT", "소원을 이룬 나")]
+        for j, (k, lab) in enumerate(((0, labs[0]), (5, labs[1]), (11, labs[2]))):
+            y = ybot - (k + .5) * step
+            sz = fit(c, lab, 60, BW / 2 - (lx1 - cx) - 60)
+            c.text((lx1 + 40, y), lab, sz, col=GOLD if k == 11 else LIGHT, anchor="lm", frac=ease((t - 1.2 - j * 1.1) / .6) * 1.01) if False else c.text((lx1 + 40 + c.tw(lab, sz) / 2, y), lab, sz, col=GOLD if k == 11 else LIGHT, frac=ease((t - 1.2 - j * 1.1) / .6) * 1.01)
+        if climb > 0:
+            k = min(n - 1, int(climb))
+            y = ybot - (k + .5) * step
+            soft(c, cx, y, 50, (255, 220, 150), 1)
+    elif MODE == "wishfix":
+        A, B = E("WA", "돈을 많이 벌고 싶다"), E("WB", "나는 한 달에 100만 원 더 벌고 있다")
+        pw, ph = (900, 600) if VERT else (1300, 660)
+        x0, y0 = cx - pw / 2, cy - ph / 2
+        papercard(c, x0, y0, x0 + pw, y0 + ph, 16)
+        ya, yb = y0 + ph * .28, y0 + ph * .70
+        sa = fit(c, A, 72, pw - 90); sb = fit(c, B, 72, pw - 90)
+        c.text((cx, ya), A, sa, col=DARKINK, frac=ease((t - .3) / .8) * 1.01)
+        wa = c.tw(A, sa)
+        c.line([(cx - wa / 2 - 10, ya + 6), (cx + wa / 2 + 10, ya + 2)], ease((t - 1.5) / .4), col=RED, w=7, seed=760)
+        c.text((cx + wa / 2 + 30, ya - 60), E("WAN", "아직 없다는 느낌"), 40, col=RED, frac=ease((t - 1.8) / .5) * 1.01)
+        c.line([(cx, ya + 60), (cx, yb - 70)], ease((t - 2.4) / .4), col=DARKINK, w=5, seed=761)
+        c.line([(cx - 18, yb - 92), (cx, yb - 70), (cx + 18, yb - 92)], ease((t - 2.7) / .3), col=DARKINK, w=5, seed=762)
+        if t > 3.6:
+            wb = c.tw(B, sb)
+            c.marker(cx - wb / 2 - 14, yb + 8, cx + wb / 2 + 14, ease((t - 3.6) / .5), h=70)
+        c.text((cx, yb), B, sb, col=(40, 110, 70, 255), frac=ease((t - 2.9) / .8) * 1.01)
+    elif MODE == "rules3":
+        R3 = E("R3", "이미 이룬 것처럼|눈에 보이게|가슴이 설레게").split("|")
+        for k, rl in enumerate(R3):
+            t0 = .3 + k * 1.2
+            a = ease((t - t0) / .5)
+            if a <= 0:
+                continue
+            if VERT:
+                bx, by, bw, bh = cx, 110 + k * 230, 880, 190
+            else:
+                bx, by, bw, bh = cx + (k - 1) * 520, cy, 470, 520
+            papercard(c, bx - bw / 2, by - bh / 2, bx + bw / 2, by + bh / 2, 18, fill=(252, 247, 236, int(255 * a)))
+            nx, ny = (bx - bw / 2 + 80, by) if VERT else (bx, by - bh * .25)
+            c.line(circle_pts(nx, ny, 46, 770 + k, 1.05), a, col=RED, w=6, raw=True)
+            c.text((nx, ny), str(k + 1), 60, col=RED, font=GAE, alpha=a)
+            tx, ty = (bx + 50, by) if VERT else (bx, by + bh * .15)
+            sz = fit(c, rl, 66 if VERT else 70, (bw - 200) if VERT else (bw - 60))
+            c.text((tx, ty), rl, sz, col=DARKINK, frac=ease((t - t0 - .3) / .6) * 1.01)
+    elif MODE == "boat":
+        wy = BH * .72
+        for k in range(3):
+            pts = [(x, wy + 18 * k + 8 * math.sin(x / 40 + t * 2 + k)) for x in range(20, BW - 20, 12)]
+            c.line(pts, ease(t / .8), col=(120, 170, 230, 255), w=4, raw=True)
+        bx = cx - 40 + 30 * math.sin(t * .8)
+        a = ease((t - .4) / .6)
+        c.line([(bx - 170, wy - 10), (bx + 170, wy - 10), (bx + 120, wy + 40), (bx - 120, wy + 40), (bx - 170, wy - 10)], a, col=LIGHT, w=6, seed=780)
+        c.line([(bx, wy - 10), (bx, wy - 300)], a, col=LIGHT, w=6, seed=781)
+        sw = 1 + .12 * math.sin(t * 1.6)
+        c.line([(bx + 8, wy - 290), (bx + 8 + 170 * sw, wy - 120), (bx + 8, wy - 60)], ease((t - .8) / .6), col=LIGHT, w=6, seed=782)
+        for k in range(3):
+            yy = wy - 260 + k * 60
+            xs = 60 + ((t * 120 + k * 80) % 200)
+            c.line([(xs, yy), (xs + 140, yy - 10)], ease((t - 1.4) / .4), col=GOLD, w=5, seed=783 + k)
+        c.text((150, wy - 340), E("BW", "바람은 우주가"), 60, col=GOLD, frac=ease((t - 1.8) / .6) * 1.01)
+        ox = bx + 120; oa = .5 * math.sin(t * 2.4)
+        c.line([(ox, wy - 60), (ox + 110 * math.cos(1.0 + oa), wy - 60 + 110 * math.sin(1.0 + oa))], ease((t - 2.4) / .4), col=RED, w=8, seed=786)
+        c.text((BW - 230, wy - 340), E("BO", "노는 내가"), 60, col=RED, frac=ease((t - 2.8) / .6) * 1.01)
+    elif MODE == "smoke":
+        mid = cx
+        a = ease(t / .6)
+        c.line([(mid, 40), (mid, BH - 40)], a, col=(180, 170, 160, 160), w=3, seed=790)
+        c.text((mid - BW * .25, 60), E("SL", "보이는 세계"), 60, col=LIGHT, alpha=a)
+        c.text((mid + BW * .25, 60), E("SR", "보이지 않는 세계"), 60, col=GOLD, alpha=a)
+        burn = ease((t - 1.0) / 1.2)
+        px, py = mid - BW * .25, BH * .62
+        if burn < 1:
+            slip(c, px, py, 1.6, 1 - burn, -0.1)
+            flame(c, px, py - 10, .9, ease((t - .8) / .3) * (1 - burn), t)
+        for k in range(14):
+            ph = ((t - 1.2) * .45 + k / 14)
+            if t < 1.2:
+                break
+            ph = ph % 1.0
+            x = px + (mid + BW * .25 - px) * ph + 30 * math.sin(ph * 9 + k)
+            y = py - 40 - 260 * math.sin(ph * math.pi) * .8
+            soft(c, x, y, 34 + 20 * ph, (220, 220, 230) if x < mid else (255, 225, 150), .55 * (1 - abs(ph - .5)))
+        g = ease((t - 3.4) / .8)
+        if g > 0:
+            soft(c, mid + BW * .25, BH * .55, 110, (255, 220, 140), g)
+            c.text((mid + BW * .25, BH * .55 + 150), E("ST", "먼저 만들어지는 곳"), 52, col=GOLD, frac=ease((t - 3.8) / .6) * 1.01)
+    elif MODE == "slips":
+        n = 13
+        bxc, byc = cx, BH * .70
+        c.d.chord([(bxc - 260) * SS, (byc - 140) * SS, (bxc + 260) * SS, (byc + 140) * SS], 0, 180, fill=(200, 160, 120, 255))
+        c.d.ellipse([(bxc - 260) * SS, (byc - 40) * SS, (bxc + 260) * SS, (byc + 40) * SS], fill=(150, 110, 80, 255))
+        R = random.Random(5)
+        for k in range(n):
+            t0 = .3 + k * .25
+            f = ease((t - t0) / .5)
+            if f <= 0:
+                continue
+            tx, ty = bxc - 180 + R.random() * 360, byc - 20 + R.random() * 30
+            sx, sy = cx - BW * .4 + (k % 7) * BW * .13, 90 + (k // 7) * 110
+            x, y = sx + (tx - sx) * f, sy + (ty - sy) * f
+            slip(c, x, y, 1.1, 1.0, R.uniform(-.6, .6))
+        c.text((cx, BH * .30), E("STXT", "소원 13장, 똑같이 접기"), 72, col=GOLD, frac=ease((t - 3.8) / .6) * 1.01)
 
 
 p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",

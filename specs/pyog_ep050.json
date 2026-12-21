@@ -1076,7 +1076,7 @@
   "id": "pyog_ep050",
   "script": "pyog/ep050_rauhnacht.md",
   "seed": 501,
-  "status": "ready-ep050-fix4",
+  "status": "ready-ep050-fix5",
   "voice_id": "Korean_IntellectualMan",
   "speed": 1.14,
   "preview": false,
@@ -1143,7 +1143,9 @@
       "outputs/shorts/pyog_sh142_rules/img_05.jpg"
     ],
     "p4": [
-      "outputs/gfx/ep050_cat.mp4"
+      "outputs/gfx/ep050_cat.mp4",
+      "outputs/gfx/ep050_cat2.mp4",
+      "outputs/gfx/ep050_ten.mp4"
     ],
     "f1": [
       "outputs/shorts/pyog_sh142_rules/img_06.jpg",

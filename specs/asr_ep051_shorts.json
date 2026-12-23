@@ -1,0 +1,5 @@
+{
+  "id": "asr_ep051_shorts",
+  "status": "ready-asr",
+  "shorts": ["specs/pyog_sh143_envy.json", "specs/pyog_sh144_door.json", "specs/pyog_sh145_otherlife.json"]
+}

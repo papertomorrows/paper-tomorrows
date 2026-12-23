@@ -1,6 +1,6 @@
 {
   "id": "pyog_sh144_door",
-  "status": "ready-ep051",
+  "status": "ready-ep051-img4",
   "hook": "1분만 따라 해 보세요|문 너머의 나",
   "hook_size": 88,
   "hook_hi": 1,
@@ -42,7 +42,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "지금, 딱 1분만 저랑 같이 해 볼래요?",
-        "caption": "지금, 딱 1분만 저랑 같이 해 볼래요?"
+        "caption": "지금, 딱 1분만 저랑 같이 해 볼래요?",
+        "skip": true
       },
       {
         "name": "l01",
@@ -51,7 +52,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "편하게 앉아서 눈을 감아요. 숨을 깊게 들이쉬고 <#1.5#> 길게 내쉬어요. <#1.5#>",
-        "caption": "편하게 앉아서 눈을 감아요. 숨을 깊게 들이쉬고 길게 내쉬어요."
+        "caption": "편하게 앉아서 눈을 감아요. 숨을 깊게 들이쉬고 길게 내쉬어요.",
+        "skip": true
       },
       {
         "name": "l02",
@@ -60,7 +62,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "한 번 더 들이쉬고 <#1.5#> 내쉬어요. <#1.5#>",
-        "caption": "한 번 더 들이쉬고 내쉬어요."
+        "caption": "한 번 더 들이쉬고 내쉬어요.",
+        "skip": true
       },
       {
         "name": "l03",
@@ -69,7 +72,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "세 번째 숨을 내쉬면서, 내 앞에 문이 하나 있다고 떠올려요. <#1.5#>",
-        "caption": "세 번째 숨을 내쉬면서, 내 앞에 문이 하나 있다고 떠올려요."
+        "caption": "세 번째 숨을 내쉬면서, 내 앞에 문이 하나 있다고 떠올려요.",
+        "skip": true
       },
       {
         "name": "l04",
@@ -78,7 +82,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "그 문을 열면, 내가 되고 싶던 모습의 내가 서 있어요. <#1.2#>",
-        "caption": "그 문을 열면, 내가 되고 싶던 모습의 내가 서 있어요."
+        "caption": "그 문을 열면, 내가 되고 싶던 모습의 내가 서 있어요.",
+        "skip": true
       },
       {
         "name": "l05",
@@ -87,7 +92,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "어떻게 서 있어요? 표정은요? 눈빛은 어때요? <#1.5#>",
-        "caption": "어떻게 서 있어요? 표정은요? 눈빛은 어때요?"
+        "caption": "어떻게 서 있어요? 표정은요? 눈빛은 어때요?",
+        "skip": true
       },
       {
         "name": "l06",
@@ -96,7 +102,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "이제 하나만 물어봐요. 너는 이럴 때 어떻게 해? <#2#>",
-        "caption": "이제 하나만 물어봐요. 너는 이럴 때 어떻게 해?"
+        "caption": "이제 하나만 물어봐요. 너는 이럴 때 어떻게 해?",
+        "skip": true
       },
       {
         "name": "l07",
@@ -105,37 +112,32 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "처음 떠오른 답, 그게 오늘 당신이 따라 할 한 걸음이에요. 눈을 뜨고, 그 답을 바로 적어 보세요.",
-        "caption": "처음 떠오른 답, 그게 오늘 당신이 따라 할 한 걸음이에요. 눈을 뜨고, 그 답을 바로 적어 보세요."
+        "caption": "처음 떠오른 답, 그게 오늘 당신이 따라 할 한 걸음이에요. 눈을 뜨고, 그 답을 바로 적어 보세요.",
+        "skip": true
       }
     ],
     "images": [
       {
-        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
-        "prompt": "He sits cross-legged on a floor cushion in a dim cozy room at night in his grey hoodie, eyes gently closed, hands resting on his knees, calm and peaceful."
+        "skip": true
       },
       {
-        "plain": true,
-        "prompt": "A single candle flame bending softly in a dark calm room, a thin trail of breath-like mist drifting past it. Cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+        "skip": true
       },
       {
-        "plain": true,
-        "prompt": "A mysterious old wooden door standing alone in a misty dark space, warm golden light glowing through the gaps around its edges. Cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+        "skip": true
       },
       {
-        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
-        "prompt": "The same man as his confident self in a sharp charcoal wool coat standing in an open doorway flooded with warm golden light, calm assured expression, arms relaxed at his sides."
+        "skip": true
       },
       {
         "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
-        "prompt": "Close-up portrait of his confident self in a charcoal wool coat, steady warm gaze straight into the camera, golden light behind him."
+        "prompt": "Close-up head and shoulders portrait of his confident self in a charcoal wool coat, steady warm gaze straight into the camera, golden light glowing behind him, hands out of frame."
       },
       {
-        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
-        "prompt": "He meditates on a floor cushion with eyes closed, lips slightly parted as if quietly asking a question, hands resting on his knees, soft golden glow on his face."
+        "skip": true
       },
       {
-        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
-        "prompt": "He opens his eyes and writes in a small notebook on his lap with a pen in his right hand, a hopeful determined little smile, dim warm lamp light."
+        "skip": true
       }
     ],
     "animate": [],

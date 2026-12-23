@@ -1,0 +1,145 @@
+{
+  "id": "pyog_sh145_otherlife",
+  "status": "wait-ep051",
+  "hook": "전생은|끝난 이야기가 아니에요",
+  "hook_size": 88,
+  "hook_hi": 1,
+  "gap": 0.3,
+  "line_vis": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "cap_pause": 0.45,
+  "min_tempo": 0.93,
+  "cap_lead": 0.1,
+  "visuals": [
+    "img_00.jpg",
+    "img_01.jpg",
+    "img_02.jpg",
+    "gfx_dial.mp4",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg"
+  ],
+  "assets": {
+    "style": "Cinematic photoreal film still, a strikingly handsome original fictional Korean man in his late twenties with warm kind eyes, a clean defined jawline and soft tousled black hair, moody cinematic lighting with deep blues and warm amber highlights, dreamy mysterious atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, his face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+    "size": [
+      1080,
+      1920
+    ],
+    "voices": [
+      {
+        "name": "l00",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "전생은 끝난 이야기가 아니에요. 지금 이 순간에도 흐르고 있어요.",
+        "caption": "전생은 끝난 이야기가 아니에요. 지금 이 순간에도 흐르고 있어요."
+      },
+      {
+        "name": "l01",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "우리는 시간이 기차처럼 한 줄로 달린다고 생각하죠. 과거, 현재, 미래.",
+        "caption": "우리는 시간이 기차처럼 한 줄로 달린다고 생각하죠. 과거, 현재, 미래."
+      },
+      {
+        "name": "l02",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그런데 영성에서는 시간을 라디오처럼 봐요.",
+        "caption": "그런데 영성에서는 시간을 라디오처럼 봐요."
+      },
+      {
+        "name": "l03",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "지금 듣는 방송은 하나지만, 그 순간에도 다른 채널들은 전부 동시에 나오고 있어요.",
+        "caption": "지금 듣는 방송은 하나지만, 그 순간에도 다른 채널들은 전부 동시에 나오고 있어요."
+      },
+      {
+        "name": "l04",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "다른 생의 나도 그래요. 다른 채널에서, 지금 이 순간에도 살고 있어요.",
+        "caption": "다른 생의 나도 그래요. 다른 채널에서, 지금 이 순간에도 살고 있어요."
+      },
+      {
+        "name": "l05",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그날 용기를 낸 나와 그냥 참은 나. 이 버전들도 전부 동시에 있어요.",
+        "caption": "그날 용기를 낸 나와 그냥 참은 나. 이 버전들도 전부 동시에 있어요."
+      },
+      {
+        "name": "l06",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그러니까 되고 싶은 나는 새로 만드는 게 아니라, 이미 있는 채널에 다이얼을 맞추는 거예요.",
+        "caption": "그러니까 되고 싶은 나는 새로 만드는 게 아니라, 이미 있는 채널에 다이얼을 맞추는 거예요."
+      },
+      {
+        "name": "l07",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그 다이얼을 맞추는 법은 전체 영상에서 알려 드릴게요. 당신은 어떤 채널의 나를 만나고 싶어요?",
+        "caption": "그 다이얼을 맞추는 법은 전체 영상에서 알려 드릴게요. 당신은 어떤 채널의 나를 만나고 싶어요?"
+      }
+    ],
+    "images": [
+      {
+        "plain": true,
+        "prompt": "Countless glowing doorways floating in a vast starry cosmic void, each door opening onto a different golden scene, mysterious and awe-inspiring. Cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "plain": true,
+        "prompt": "An old railway track stretching straight to the horizon at dusk, a single distant train light, deep blue sky. Cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "plain": true,
+        "prompt": "A vintage wooden radio glowing on a windowsill at night, soft golden light from its dial, rain on the window behind it. Cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
+        "prompt": "The same man in another life, wearing 1920s vintage clothing with a waistcoat, writing a letter with a fountain pen by an oil lamp in an old wooden study, focused gentle face."
+      },
+      {
+        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
+        "prompt": "He stands at a glowing crossroads in a city at night in his grey hoodie, two paths of light splitting in front of him, thoughtful face, arms relaxed at his sides."
+      },
+      {
+        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
+        "prompt": "His confident self in a sharp charcoal wool coat walking toward the camera on a quiet street at dawn, calm assured smile, hands in his coat pockets."
+      },
+      {
+        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
+        "prompt": "He smiles gently at the camera by a window in soft morning light, wearing his grey hoodie, curious hopeful eyes, arms relaxed."
+      }
+    ],
+    "animate": [],
+    "music": "Ethereal cinematic ambient with shimmering glass textures, slow evolving strings and a distant celesta motif, mysterious and vast, 66 bpm, spacious for spoken narration, no vocals, no drums",
+    "music_seconds": 180
+  }
+}

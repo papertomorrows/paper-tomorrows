@@ -590,6 +590,8 @@ def draw(i):
         draw49(c, t, cx, cy)
     elif MODE in ("four", "gap", "nights", "ladder", "wishfix", "rules3", "boat", "smoke", "slips"):
         draw50(c, t, cx, cy)
+    elif MODE in ("dial", "train", "signals", "door", "wear", "muscle"):
+        draw51(c, t, cx, cy)
     return c.out()
 
 
@@ -826,7 +828,7 @@ def draw49(c, t, cx, cy):
         c.line(circle_pts(cx, cy + 20, r, 480, 1.0), 1, col=GOLD, w=6, raw=True)
         c.text((cx, cy + 20), "들이쉬기" if inhale else "내쉬기", 76, col=LIGHT)
         c.text((cx, cy + 110), E("BIN", "꾸준함") if inhale else E("BOUT", "미루는 마음"), 50, col=GOLD if inhale else (180, 180, 190, 255))
-        c.text((cx, 40), "7번 따라 하기", 56, col=GOLD, alpha=ease(t * 2))
+        c.text((cx, 40), E("BTOP", "7번 따라 하기"), 56, col=GOLD, alpha=ease(t * 2))
     elif MODE == "vessel":
         bowl = E("VTYPE", "glass") == "bowl"
         words = E("VWORDS", "꾸준함").split("|")
@@ -1065,6 +1067,137 @@ def draw50(c, t, cx, cy):
             x, y = sx + (tx - sx) * f, sy + (ty - sy) * f
             slip(c, x, y, 1.1, 1.0, R.uniform(-.6, .6))
         c.text((cx, BH * .30), E("STXT", "소원 13장, 똑같이 접기"), 72, col=GOLD, frac=ease((t - 3.8) / .6) * 1.01)
+
+
+def draw51(c, t, cx, cy):
+    if MODE == "dial":
+        CH = E("CH", "이번 생|다른 생|되고 싶은 나").split("|")
+        rw, rh = (940, 640) if VERT else (1100, 560)
+        x0, y0 = cx - rw / 2, cy - rh / 2 + (20 if VERT else 30)
+        a = ease(t / .6)
+        c.d.rounded_rectangle([x0 * SS, y0 * SS, (x0 + rw) * SS, (y0 + rh) * SS], 40 * SS, fill=(92, 62, 44, int(255 * a)), outline=(200, 160, 110, int(255 * a)), width=5 * SS)
+        for i in range(5 if not VERT else 9):
+            for j in range(4 if not VERT else 3):
+                gx, gy = (x0 + 90 + i * 46, y0 + 120 + j * 46) if not VERT else (x0 + 100 + i * 46, y0 + 400 + j * 46)
+                c.d.ellipse([(gx - 12) * SS, (gy - 12) * SS, (gx + 12) * SS, (gy + 12) * SS], fill=(50, 34, 24, int(255 * a)))
+        sx0, sx1, sy = (x0 + 470, x0 + rw - 190, y0 + 170) if not VERT else (x0 + 210, x0 + rw - 210, y0 + 170)
+        c.d.rounded_rectangle([(sx0 - 115) * SS, (sy - 90) * SS, (sx1 + 115) * SS, (sy + 110) * SS], 18 * SS, fill=(245, 225, 170, int(255 * a)))
+        n = len(CH)
+        xs = [sx0 + (sx1 - sx0) * k / (n - 1) for k in range(n)]
+        for k in range(21):
+            x = sx0 + (sx1 - sx0) * k / 20
+            c.d.line([(x * SS, (sy + 30 - (14 if k % 5 == 0 else 6)) * SS), (x * SS, (sy + 30) * SS)], fill=(80, 60, 40, int(255 * a)), width=3 * SS)
+        seg = 1.6
+        ph = max(0, t - .8)
+        k = min(n - 1, int(ph / seg)); f = ease((ph - k * seg) / .7)
+        nx = xs[0] if ph <= 0 else (xs[k - 1] + (xs[k] - xs[k - 1]) * f if k > 0 else xs[0])
+        if ph > 0 and k == 0:
+            nx = xs[0]
+        for j, (x, lab) in enumerate(zip(xs, CH)):
+            on = abs(nx - x) < 8
+            c.text((x, sy - 45), lab, fit(c, lab, 40 if not VERT else 52, (sx1 - sx0) / (n - 1) - 10), col=(214, 92, 70, 255) if on else (80, 60, 40, 255), alpha=a)
+        c.d.line([(nx * SS, (sy - 15) * SS), (nx * SS, (sy + 80) * SS)], fill=(214, 60, 50, int(255 * a)), width=6 * SS)
+        kx, ky = x0 + rw - 170, y0 + rh - 130
+        c.d.ellipse([(kx - 60) * SS, (ky - 60) * SS, (kx + 60) * SS, (ky + 60) * SS], fill=(60, 40, 28, int(255 * a)), outline=(200, 160, 110, int(255 * a)), width=4 * SS)
+        ang = -math.pi / 2 + (nx - sx0) / (sx1 - sx0) * math.pi * 1.5
+        c.d.line([(kx * SS, ky * SS), ((kx + 48 * math.cos(ang)) * SS, (ky + 48 * math.sin(ang)) * SS)], fill=(245, 225, 170, int(255 * a)), width=6 * SS)
+        wy = y0 - 60
+        pts = [(x, wy + 22 * math.sin(x / 30 + t * 5) * (0.4 + 0.6 * (j % 2))) for j, x in enumerate(range(int(x0 + 40), int(x0 + rw - 40), 8))]
+        c.line(pts, a, col=GOLD, w=4, raw=True)
+        c.text((x0 + 230, y0 + rh - 80), E("DT", "다이얼만 돌리면"), 44, col=LIGHT, frac=ease((t - 4.2) / .6) * 1.01)
+    elif MODE == "train":
+        a = ease(t / .6)
+        yl = BH * (.30 if not VERT else .25)
+        x0, x1 = BW * .08, BW * .92
+        c.line([(x0, yl), (x1, yl)], a, col=LIGHT, w=6, seed=800)
+        for k, lab in enumerate(E("TL", "과거|현재|미래").split("|")):
+            x = x0 + (x1 - x0) * (k + .5) / 3
+            c.d.ellipse([(x - 16) * SS, (yl - 16) * SS, (x + 16) * SS, (yl + 16) * SS], fill=GOLD)
+            c.text((x, yl + 60), lab, 50, col=LIGHT, alpha=ease((t - .4 - k * .3) / .4))
+        tx = x0 + (x1 - x0) * min(1, ease((t - .6) / 2.0))
+        c.d.rounded_rectangle([(tx - 60) * SS, (yl - 70) * SS, (tx + 10) * SS, (yl - 20) * SS], 10 * SS, fill=(214, 92, 70, 255))
+        c.text((cx, 40), E("TT1", "기차 = 한 줄"), 56, col=LIGHT, alpha=a)
+        g = ease((t - 2.8) / .6)
+        if g > 0:
+            yb = BH * (.70 if not VERT else .68)
+            c.text((cx, yb - 150), E("TT2", "라디오 = 동시에"), 60, col=GOLD, alpha=g)
+            for k in range(4):
+                yy = yb - 60 + k * 45
+                pts = [(x, yy + 12 * math.sin(x / (25 + k * 7) + t * (3 + k))) for x in range(int(x0), int(x1), 10)]
+                c.line(pts, g, col=[GOLD, RED, (140, 190, 240, 255), LIGHT][k], w=4, raw=True)
+    elif MODE == "signals":
+        S4 = E("S4", "처음인데 잘 되는 것|이유 없이 끌리는 것|처음인데 편한 사람|부러움").split("|")
+        for k, lab in enumerate(S4):
+            t0 = .3 + k * .9
+            a = ease((t - t0) / .5)
+            if a <= 0:
+                continue
+            if VERT:
+                bx, by, bw, bh = cx, 80 + k * 165, 900, 140
+            else:
+                bx, by, bw, bh = cx + ((k % 2) - .5) * 720, cy + ((k // 2) - .5) * 300, 660, 240
+            hot = k == 3 and t > 4.0
+            papercard(c, bx - bw / 2, by - bh / 2, bx + bw / 2, by + bh / 2, 18, fill=(252, 247, 236, int(255 * a)))
+            nx = bx - bw / 2 + 70
+            c.line(circle_pts(nx, by, 40, 810 + k, 1.05), a, col=RED, w=6, raw=True)
+            c.text((nx, by), str(k + 1), 54, col=RED, font=GAE, alpha=a)
+            sz = fit(c, lab, 62, bw - 190)
+            c.text((bx + 40, by), lab, sz, col=RED if hot else DARKINK, frac=ease((t - t0 - .2) / .6) * 1.01)
+            if hot:
+                c.marker(bx + 40 - c.tw(lab, sz) / 2 - 10, by + 8, bx + 40 + c.tw(lab, sz) / 2 + 10, ease((t - 4.0) / .5), h=60)
+    elif MODE == "door":
+        dw, dh = (360, 600) if not VERT else (380, 620)
+        x0, y0 = cx - dw / 2, cy - dh / 2 + 20
+        op = ease((t - 1.2) / 1.6)
+        g = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
+        if op > 0:
+            soft(c, cx, cy + 20, 300 * (.4 + op), (255, 215, 140), op)
+            c.d.rectangle([x0 * SS, y0 * SS, (x0 + dw) * SS, (y0 + dh) * SS], fill=(255, 236, 190, int(255 * op)))
+        c.d.rectangle([(x0 - 14) * SS, (y0 - 14) * SS, (x0 + dw + 14) * SS, (y0 + dh) * SS], outline=(200, 160, 110, 255), width=8 * SS)
+        wv = dw * (1 - .78 * op)
+        c.d.polygon([(x0 * SS, y0 * SS), ((x0 + wv) * SS, (y0 + 30 * op) * SS), ((x0 + wv) * SS, (y0 + dh - 30 * op) * SS), (x0 * SS, (y0 + dh) * SS)], fill=(110, 72, 48, 255), outline=(70, 46, 30, 255))
+        kx = x0 + wv - 40 * (1 - op) - 10
+        c.d.ellipse([(kx - 12) * SS, (cy + 20 - 12) * SS, (kx + 12) * SS, (cy + 20 + 12) * SS], fill=GOLD)
+        f = ease((t - 2.6) / .8)
+        if f > 0:
+            hx, hy = cx + dw * .12, y0 + dh * .30
+            col = (120, 90, 60, int(220 * f))
+            c.d.ellipse([(hx - 40) * SS, (hy - 40) * SS, (hx + 40) * SS, (hy + 40) * SS], fill=col)
+            c.d.polygon([((hx - 75) * SS, (hy + 55) * SS), ((hx + 75) * SS, (hy + 55) * SS), ((hx + 95) * SS, (y0 + dh) * SS), ((hx - 95) * SS, (y0 + dh) * SS)], fill=col)
+        c.text((cx, y0 - 70), E("DTX", "문 너머, 이미 그 능력을 가진 나"), fit(c, E("DTX", "문 너머, 이미 그 능력을 가진 나"), 56, BW - 80), col=GOLD, frac=ease((t - 3.4) / .7) * 1.01)
+    elif MODE == "wear":
+        W3 = E("W3", "1주 자세|2주 말투|3주 선택").split("|")
+        n = len(W3)
+        for k, lab in enumerate(W3):
+            t0 = .3 + k * 1.1
+            a = ease((t - t0) / .5)
+            if a <= 0:
+                continue
+            if VERT:
+                x, y, s_ = cx, 130 + k * 220, 1.0
+            else:
+                x, y, s_ = cx + (k - 1) * 480, cy - 40, 1.25
+            # simple hanger + shirt outline
+            c.line([(x - 70 * s_, y - 40 * s_), (x, y - 80 * s_), (x + 70 * s_, y - 40 * s_)], a, col=GOLD, w=5, seed=830 + k)
+            c.line([(x, y - 80 * s_), (x, y - 100 * s_)], a, col=GOLD, w=5, seed=835 + k)
+            shirt = [(x - 70 * s_, y - 40 * s_), (x - 110 * s_, y), (x - 85 * s_, y + 25 * s_), (x - 62 * s_, y + 5 * s_), (x - 62 * s_, y + 90 * s_), (x + 62 * s_, y + 90 * s_), (x + 62 * s_, y + 5 * s_), (x + 85 * s_, y + 25 * s_), (x + 110 * s_, y), (x + 70 * s_, y - 40 * s_)]
+            c.line(shirt, a, col=[LIGHT, GOLD, RED][k], w=6, seed=840 + k)
+            tx = (x + 160, y + 20) if VERT else (x, y + 160)
+            c.text((tx[0] + (c.tw(lab, 62) / 2 if VERT else 0), tx[1]), lab, 62, col=[LIGHT, GOLD, RED][k], frac=ease((t - t0 - .3) / .6) * 1.01)
+    elif MODE == "muscle":
+        a = ease(t / .6)
+        bx0, bx1 = cx - BW * .32, cx + BW * .32
+        by = BH * .40
+        c.line([(bx0, by), (bx1, by)], a, col=LIGHT, w=10, seed=850)
+        grow = min(1, max(0, (t - .6) / 3.2))
+        for side in (-1, 1):
+            for k in range(1 + int(grow * 3.99)):
+                x = (bx0 if side < 0 else bx1) - side * (20 + k * 34)
+                h = 90 + k * 26
+                c.d.rounded_rectangle([(x - 14) * SS, (by - h / 2) * SS, (x + 14) * SS, (by + h / 2) * SS], 6 * SS, fill=[GOLD, RED, (140, 190, 240, 255), LIGHT][k])
+        days = int(1 + grow * 29)
+        c.text((cx, by + 140), f"{days}일째", 72, col=GOLD, font=GAE, alpha=a)
+        c.text((cx, by + 250), E("MT", "근육도 마음도, 연습할수록"), fit(c, E("MT", "근육도 마음도, 연습할수록"), 60, BW - 60), col=LIGHT, frac=ease((t - 3.8) / .7) * 1.01)
 
 
 p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",

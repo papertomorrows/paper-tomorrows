@@ -1,0 +1,145 @@
+{
+  "id": "pyog_sh144_door",
+  "status": "wait-ep051",
+  "hook": "1분만 따라 해 보세요|문 너머의 나",
+  "hook_size": 88,
+  "hook_hi": 1,
+  "gap": 0.3,
+  "line_vis": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "cap_pause": 0.45,
+  "min_tempo": 0.93,
+  "cap_lead": 0.1,
+  "visuals": [
+    "img_00.jpg",
+    "img_01.jpg",
+    "gfx_breath.mp4",
+    "img_02.jpg",
+    "img_03.jpg",
+    "img_04.jpg",
+    "img_05.jpg",
+    "img_06.jpg"
+  ],
+  "assets": {
+    "style": "Cinematic photoreal film still, a strikingly handsome original fictional Korean man in his late twenties with warm kind eyes, a clean defined jawline and soft tousled black hair, moody cinematic lighting with deep blues and warm amber highlights, dreamy mysterious atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, his face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+    "size": [
+      1080,
+      1920
+    ],
+    "voices": [
+      {
+        "name": "l00",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "지금, 딱 1분만 저랑 같이 해 볼래요?",
+        "caption": "지금, 딱 1분만 저랑 같이 해 볼래요?"
+      },
+      {
+        "name": "l01",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "편하게 앉아서 눈을 감아요. 숨을 깊게 들이쉬고 <#1.5#> 길게 내쉬어요. <#1.5#>",
+        "caption": "편하게 앉아서 눈을 감아요. 숨을 깊게 들이쉬고 길게 내쉬어요."
+      },
+      {
+        "name": "l02",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "한 번 더 들이쉬고 <#1.5#> 내쉬어요. <#1.5#>",
+        "caption": "한 번 더 들이쉬고 내쉬어요."
+      },
+      {
+        "name": "l03",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "세 번째 숨을 내쉬면서, 내 앞에 문이 하나 있다고 떠올려요. <#1.5#>",
+        "caption": "세 번째 숨을 내쉬면서, 내 앞에 문이 하나 있다고 떠올려요."
+      },
+      {
+        "name": "l04",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그 문을 열면, 내가 되고 싶던 모습의 내가 서 있어요. <#1.2#>",
+        "caption": "그 문을 열면, 내가 되고 싶던 모습의 내가 서 있어요."
+      },
+      {
+        "name": "l05",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "어떻게 서 있어요? 표정은요? 눈빛은 어때요? <#1.5#>",
+        "caption": "어떻게 서 있어요? 표정은요? 눈빛은 어때요?"
+      },
+      {
+        "name": "l06",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "이제 하나만 물어봐요. 너는 이럴 때 어떻게 해? <#2#>",
+        "caption": "이제 하나만 물어봐요. 너는 이럴 때 어떻게 해?"
+      },
+      {
+        "name": "l07",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "처음 떠오른 답, 그게 오늘 당신이 따라 할 한 걸음이에요. 눈을 뜨고, 그 답을 바로 적어 보세요.",
+        "caption": "처음 떠오른 답, 그게 오늘 당신이 따라 할 한 걸음이에요. 눈을 뜨고, 그 답을 바로 적어 보세요."
+      }
+    ],
+    "images": [
+      {
+        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
+        "prompt": "He sits cross-legged on a floor cushion in a dim cozy room at night in his grey hoodie, eyes gently closed, hands resting on his knees, calm and peaceful."
+      },
+      {
+        "plain": true,
+        "prompt": "A single candle flame bending softly in a dark calm room, a thin trail of breath-like mist drifting past it. Cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "plain": true,
+        "prompt": "A mysterious old wooden door standing alone in a misty dark space, warm golden light glowing through the gaps around its edges. Cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
+        "prompt": "The same man as his confident self in a sharp charcoal wool coat standing in an open doorway flooded with warm golden light, calm assured expression, arms relaxed at his sides."
+      },
+      {
+        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
+        "prompt": "Close-up portrait of his confident self in a charcoal wool coat, steady warm gaze straight into the camera, golden light behind him."
+      },
+      {
+        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
+        "prompt": "He meditates on a floor cushion with eyes closed, lips slightly parted as if quietly asking a question, hands resting on his knees, soft golden glow on his face."
+      },
+      {
+        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
+        "prompt": "He opens his eyes and writes in a small notebook on his lap with a pen in his right hand, a hopeful determined little smile, dim warm lamp light."
+      }
+    ],
+    "animate": [],
+    "music": "Calm guided meditation ambient with soft singing bowls, warm low drones and slow airy pads, deeply relaxing, 60 bpm, spacious for spoken narration, no vocals, no drums",
+    "music_seconds": 180
+  }
+}

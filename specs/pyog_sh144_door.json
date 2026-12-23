@@ -1,6 +1,6 @@
 {
   "id": "pyog_sh144_door",
-  "status": "ready-ep051-img4",
+  "status": "ready-ep051-face",
   "hook": "1분만 따라 해 보세요|문 너머의 나",
   "hook_size": 88,
   "hook_hi": 1,
@@ -15,7 +15,7 @@
     6,
     7
   ],
-  "cap_pause": 0.45,
+  "cap_pause": 3.0,
   "min_tempo": 0.93,
   "cap_lead": 0.1,
   "visuals": [
@@ -131,13 +131,14 @@
       },
       {
         "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
-        "prompt": "Close-up head and shoulders portrait of his confident self in a charcoal wool coat, steady warm gaze straight into the camera, golden light glowing behind him, hands out of frame."
+        "prompt": "Head and shoulders portrait of him as his confident self in a charcoal wool coat, steady warm gaze into the camera, golden light glowing behind him, hands out of frame. Keep exactly the same face as the reference: the same young soft-featured face, same eyes, same eyebrows, same hairstyle, looking like the same person in his late twenties."
       },
       {
         "skip": true
       },
       {
-        "skip": true
+        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
+        "prompt": "He opens his eyes and writes in a small notebook on his lap with a pen in his right hand, wearing his grey hoodie, a hopeful little smile, dim warm lamp light. Keep exactly the same face as the reference: the same young soft-featured face, same eyes, same eyebrows, same hairstyle, looking like the same person in his late twenties."
       }
     ],
     "animate": [],

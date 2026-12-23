@@ -1,6 +1,6 @@
 {
   "id": "pyog_sh145_otherlife",
-  "status": "ready-ep051-img5",
+  "status": "ready-ep051-face",
   "hook": "전생은|끝난 이야기가 아니에요",
   "hook_size": 88,
   "hook_hi": 1,
@@ -134,7 +134,7 @@
       },
       {
         "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
-        "prompt": "Medium shot from the waist up of his confident self in a sharp charcoal wool coat on a quiet street at dawn, his face in the center of the frame, calm assured smile, hands in his coat pockets, soft blue morning light."
+        "prompt": "Medium shot from the waist up of him as his confident self in a sharp charcoal wool coat on a quiet street at dawn, his face in the lower middle of the frame with empty sky above his head, calm assured smile, hands in his coat pockets. Keep exactly the same face as the reference: the same young soft-featured face, same eyes, same eyebrows, same hairstyle, looking like the same person in his late twenties."
       },
       {
         "skip": true

@@ -242,9 +242,9 @@ def m_chalk(c, t):
             col, ln = CYEL, ln[1:]
         elif ln.startswith("!"):
             col, ln = CPINK, ln[1:]
-        y = BH * .30 + k * gap * (.95 if VERT else .85)
-        t0 = 1.4 + k * 1.3
-        sz = ch.fit(ln, 74 if not VERT else 80, BW - 120)
+        y = BH * float(E("CY0", .30)) + k * gap * (.95 if VERT else .85)
+        t0 = 1.4 + k * float(E("CDT", 1.3))
+        sz = ch.fit(ln, float(E("CSZ", 74 if not VERT else 80)), BW - 120)
         if " > " in ln:  # drawn arrow (pen font has no arrow glyph)
             a_, b_ = ln.split(" > ")
             wa, wb = ch.tw(a_, sz), ch.tw(b_, sz)
@@ -530,7 +530,7 @@ def m_sigil(c, t):
     tl = .8 + n * .75 + .4
     g = ease((t - tl) / .6)
     if g > 0:
-        c.text((BW / 2, y0 + ph - 50), E("SL", "나만의 시길 완성"), 54, col=RED, frac=g * 1.01)
+        c.text((BW / 2, y0 + ph - 50), E("SL", "나만의 시길 완성"), c.fit(E("SL", "나만의 시길 완성"), 54, pw - 80), col=RED, frac=g * 1.01)
 
 
 def m_breath(c, t):
@@ -571,12 +571,196 @@ def soft_disc(c, x, y, r, col, a):
     c.d = ImageDraw.Draw(c.im)
 
 
-MODES = {"chalk": m_chalk, "split": m_split, "chat": m_chat, "jamo": m_jamo, "soil": m_soil, "sigil": m_sigil, "breath2": m_breath}
+def m_thought(c, t):
+    """worry bubbles growing around a head. env: TB bubbles '|', TT bottom text"""
+    bub = E("TB", "아직 없어|아직 안 됐어|왜 안 오지?").split("|")
+    hx, hy = BW / 2, BH * .62
+    r = 120 if VERT else 140
+    # head + shoulders silhouette
+    c.ell(hx, hy - r * .2, r * .8, fill=(90, 80, 72, 255))
+    c.d.chord([*c.P(hx - r * 1.6, hy + r * .7), *c.P(hx + r * 1.6, hy + r * 3.2)], 180, 360, fill=(90, 80, 72, 255))
+    pos = [(-1, -.9), (1, -1.05), (0, -1.75)] if not VERT else [(-.9, -1.3), (.9, -1.45), (0, -2.1)]
+    for k, b in enumerate(bub):
+        t0 = .5 + k * 1.0
+        g = pop((t - t0) / .4)
+        if g <= 0:
+            continue
+        grow = 1 + .25 * ease((t - t0 - .4) / 3.0)
+        px, py = pos[k % 3]
+        bx, by = hx + px * BW * (.30 if not VERT else .26), hy + py * r * 1.6
+        sz = 58 * g * grow
+        w_ = c.tw(b, sz, GAE) + 70 * g
+        h_ = 100 * g * grow * K
+        c.rrect(bx - w_ / 2, by - h_ / 2, bx + w_ / 2, by + h_ / 2, h_ / 2, fill=(252, 247, 236, 255))
+        for q, rr in enumerate((14, 9)):
+            tx = bx + (hx - bx) * (.55 + q * .2)
+            ty = by + h_ / 2 + 20 + q * 26
+            c.ell(tx, ty, rr * g, fill=(252, 247, 236, 255))
+        c.text((bx, by), b, sz, col=(200, 70, 55, 255), f=GAE)
+    tt = E("TT", "소원이 걱정이 되는 순간")
+    c.text((BW / 2, BH * .96 if not VERT else BH * .98), tt, 56, col=GOLD, frac=ease((t - 3.8) / .7) * 1.01)
+
+
+def m_iceberg(c, t):
+    """iceberg: small 'head' above water, huge 'deep mind' below. env: IA above label, IB below label, IC sub"""
+    wy = BH * .34
+    # water
+    c.rrect(0, wy, BW, BH, 30, fill=(28, 60, 90, int(255 * ease(t / .5))))
+    for k in range(4):
+        pts = [(x, wy + 6 * math.sin(x / 40 + t * 2 + k)) for x in range(0, int(BW), 12)]
+        c.line(pts, 1, col=(120, 180, 220, 140), w=3, raw=True)
+    cx = BW / 2
+    up = ease((t - .4) / .8)
+    top = [(cx - 110, wy), (cx - 50, wy - 150 * up), (cx + 10, wy - 110 * up), (cx + 60, wy - 170 * up), (cx + 120, wy)]
+    c.d.polygon([c.P(*p) for p in top], fill=(235, 245, 252, 255))
+    dn = ease((t - 1.6) / 1.2)
+    deep = BH * .62 * dn
+    Sx = 1.0 if VERT else 1.75
+    body = [(cx - 110, wy), (cx - 330 * Sx, wy + deep * .45), (cx - 260 * Sx, wy + deep * .9), (cx - 60 * Sx, wy + deep), (cx + 200 * Sx, wy + deep * .85), (cx + 340 * Sx, wy + deep * .4), (cx + 120, wy)]
+    if dn > 0:
+        c.d.polygon([c.P(*p) for p in body], fill=(150, 195, 225, 200))
+    c.text((cx + 300 if not VERT else cx + 250, wy - 90), E("IA", "머리 (생각)"), 56, col=LIGHT, f=GAE, alpha=ease((t - 1.0) / .5))
+    c.text((cx, wy + deep * .5 if dn > 0 else wy + 50), E("IB", "무의식"), 84, col=(20, 40, 70, 255), f=GAE, alpha=ease((t - 2.6) / .5))
+    c.text((cx, wy + deep * .5 + 90 * K), E("IC", "잠잘 때도 일하는 또 다른 나"), 48, col=(20, 40, 70, 255), frac=ease((t - 3.3) / .8) * 1.01)
+
+
+def m_notebook(c, t):
+    """lined notebook page with numbered rules ticked off. env: NT title, NL lines '|'"""
+    title = E("NT", "소원 문장 규칙")
+    lines = E("NL", "짧게, 한 줄로|이미 이뤄진 것처럼 (현재형)|안, 못 빼기").split("|")
+    pw, ph = (860, 660) if VERT else (1100, 720)
+    x0, y0 = BW / 2 - pw / 2, BH / 2 - ph / 2
+    c.shadow(x0, y0, x0 + pw, y0 + ph, 12)
+    c.rrect(x0, y0, x0 + pw, y0 + ph, 12, fill=(250, 248, 240, 255))
+    for k in range(9):
+        y = y0 + 150 + k * 64
+        if y < y0 + ph - 30:
+            c.d.line([c.P(x0 + 30, y), c.P(x0 + pw - 30, y)], fill=(170, 200, 230, 255), width=2 * SS)
+    c.d.line([c.P(x0 + 110, y0 + 20), c.P(x0 + 110, y0 + ph - 20)], fill=(235, 140, 140, 255), width=3 * SS)
+    for k in range(5):  # spiral holes
+        c.ell(x0 + 45, y0 + 90 + k * (ph - 180) / 4, 12, fill=(46, 41, 37, 255))
+    c.text((x0 + pw / 2 + 40, y0 + 85), title, 70, col=INK, frac=ease(t / .8) * 1.01)
+    for k, ln in enumerate(lines):
+        y = y0 + 230 + k * 150 * (1 if not VERT else .95)
+        t0 = 1.0 + k * 1.4
+        c.text((x0 + 150, y), f"{k + 1}.", 62, col=RED, f=PEN, anchor="lm", alpha=ease((t - t0) / .3))
+        c.text((x0 + 220, y), ln, c.fit(ln, 62, pw - 320), col=INK, anchor="lm", frac=ease((t - t0) / .7) * 1.01)
+        mark(c, "v", x0 + pw - 80, y, 26, ease((t - t0 - .8) / .4), col=(70, 160, 90, 255), w=8, seed=30 + k)
+        if E("NHI", "") == str(k + 1):
+            w_ = c.tw(ln, c.fit(ln, 62, pw - 320))
+            if t > t0 + 1.0:
+                lay = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
+                ImageDraw.Draw(lay).rounded_rectangle([*c.P(x0 + 210, y - 30), *c.P(x0 + 230 + w_ * ease((t - t0 - 1.0) / .5), y + 30)], 10 * SS, fill=(255, 210, 80, 120))
+                c.im = Image.alpha_composite(c.im, lay); c.d = ImageDraw.Draw(c.im)
+
+
+def m_phone(c, t):
+    """phone lock screen with the sigil as wallpaper; daily glances counter. env: PT caption"""
+    pw, ph = (420, 820) if not VERT else (400, 700)
+    x0, y0 = BW / 2 - pw / 2, BH / 2 - ph / 2 + (0 if not VERT else 0)
+    sl = ease(t / .6)
+    y0 += (1 - sl) * 300
+    c.shadow(x0, y0, x0 + pw, y0 + ph, 56)
+    c.rrect(x0, y0, x0 + pw, y0 + ph, 56, fill=(20, 20, 24, 255))
+    c.rrect(x0 + 14, y0 + 14, x0 + pw - 14, y0 + ph - 14, 44, fill=(40, 34, 70, 255))
+    glow = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
+    c.rrect(x0 + pw / 2 - 60, y0 + 28, x0 + pw / 2 + 60, y0 + 56, 14, fill=(10, 10, 12, 255))
+    wake = .55 + .45 * abs(math.sin(t * 1.2))
+    c.text((x0 + pw / 2, y0 + 150), "7:30", 96, col=(255, 255, 255, int(255 * wake)), f=UIB)
+    for s_ in sigil_pts(x0 + pw / 2, y0 + ph * .6, 95):
+        c.line(s_, 1, col=(255, 214, 120, int(255 * wake)), w=6, raw=True)
+    day = 1 + int(min(1, t / (SEC * .8)) * 29)
+    c.text((x0 + pw + (230 if not VERT else 0), y0 + ph / 2 if not VERT else y0 - 50), f"{day}일째", 64, col=GOLD, f=GAE, alpha=sl) if not VERT else c.text((BW / 2, y0 - 40), f"{day}일째", 56, col=GOLD, f=GAE, alpha=sl)
+    if not VERT:
+        c.text((x0 - 260, y0 + ph / 2), E("PT", "그냥 익숙한 무늬"), 56, col=LIGHT, frac=ease((t - 3.0) / .8) * 1.01)
+
+
+def m_stamp(c, t):
+    """a note card gets a big stamp. env: ST card text, SP stamp text"""
+    cw, ch = (900, 520) if not VERT else (860, 520)
+    x0, y0 = BW / 2 - cw / 2, BH / 2 - ch / 2
+    c.shadow(x0, y0, x0 + cw, y0 + ch, 16)
+    c.rrect(x0, y0, x0 + cw, y0 + ch, 16, fill=PAPER)
+    lines = E("ST", "이뤄졌나?|아직인가?|오늘은?").split("|")
+    tl = Cv()
+    for k, ln in enumerate(lines):
+        tl.text((x0 + cw / 2, y0 + 110 + k * 140), ln, 66, col=INK, alpha=ease((t - .3 - k * .5) / .4))
+    c.paste(tl, alpha=1 - .8 * ease((t - 2.2) / .3))
+    g = (t - 2.2) / .25
+    if g > 0:
+        sc = 1 + 1.6 * max(0, 1 - g)
+        a_ = min(1, g)
+        sp = E("SP", "확인 금지")
+        lay = Cv()
+        rw, rh = 560 * sc, 200 * sc
+        lay.rrect(BW / 2 - rw / 2, BH / 2 - rh / 2, BW / 2 + rw / 2, BH / 2 + rh / 2, 30 * sc, outline=(214, 60, 50, 255), w=12 * sc)
+        lay.text((BW / 2, BH / 2), sp, 110 * sc, col=(214, 60, 50, 255), f=GAE)
+        im = lay.im.rotate(-8, center=c.P(BW / 2, BH / 2), resample=Image.BICUBIC)
+        a = np.asarray(im.getchannel("A"), np.float32) * a_
+        a *= (noise(im.width, im.height, 31, 2, 60) * 1.2 + 215).clip(80, 255) / 255.0
+        im.putalpha(Image.fromarray(a.clip(0, 255).astype(np.uint8)))
+        c.im = Image.alpha_composite(c.im, im); c.d = ImageDraw.Draw(c.im)
+
+
+def m_sticky(c, t):
+    """sticky notes popping onto a cork board. env: SN notes '|', STT title"""
+    notes = E("SN", "오늘 발표 편안하게 잘한다|이번 주 잠을 푹 잔다|소원 하나에 시길 하나").split("|")
+    cols = [(255, 236, 140, 255), (190, 230, 200, 255), (250, 200, 210, 255), (190, 215, 245, 255)]
+    c.rrect(20, 20, BW - 20, BH - 20, 24, fill=(160, 120, 80, 255))
+    rnd = random.Random(5)
+    for _ in range(300):
+        c.ell(rnd.uniform(40, BW - 40), rnd.uniform(40, BH - 40), rnd.uniform(1.5, 4), fill=(130, 95, 60, 255))
+    n = len(notes)
+    for k, nt in enumerate(notes):
+        t0 = .4 + k * 1.1
+        g = pop((t - t0) / .35)
+        if g <= 0:
+            continue
+        if VERT:
+            cx, cy = BW / 2 + (k % 2 - .5) * 260, 140 + k * 200
+        else:
+            cx, cy = BW * (k + .5) / n, BH / 2 + (k % 2 - .5) * 120
+        sz = 470 * g if not VERT else 400 * g
+        lay = Cv()
+        lay.shadow(cx - sz / 2, cy - sz / 2 * .8, cx + sz / 2, cy + sz / 2 * .8, 4, a=90, off=8, blur=8)
+        lay.rrect(cx - sz / 2, cy - sz / 2 * .8, cx + sz / 2, cy + sz / 2 * .8, 4, fill=cols[k % 4])
+        lay.ell(cx, cy - sz * .34, 12 * g, fill=(214, 60, 50, 255))
+        ws = nt.split(" ")
+        half = (len(ws) + 1) // 2
+        l1, l2 = " ".join(ws[:half]), " ".join(ws[half:])
+        fs = lay.fit(max(l1, l2, key=len), 74 * g, sz - 60)
+        lay.text((cx, cy - 30 * g), l1, fs, col=INK)
+        lay.text((cx, cy + 70 * g), l2, fs, col=INK)
+        im = lay.im.rotate((k % 3 - 1) * 4, center=lay.P(cx, cy), resample=Image.BICUBIC)
+        c.im = Image.alpha_composite(c.im, im); c.d = ImageDraw.Draw(c.im)
+
+
+def m_comments(c, t):
+    """comment list filling with the same one-liner. env: CM comment, CN count"""
+    cm = E("CM", "시길 완성")
+    names = ["별빛", "하루", "숲길", "온기", "새벽"]
+    pw = 1000 if not VERT else 900
+    x0 = BW / 2 - pw / 2
+    c.text((x0 + 20, 70), E("CH", "댓글"), 56, col=LIGHT, f=UIB, anchor="lm", alpha=ease(t / .4))
+    for k, nm in enumerate(names):
+        t0 = .6 + k * .7
+        g = ease((t - t0) / .35)
+        if g <= 0:
+            continue
+        y = 190 + k * 128 + (1 - g) * 30
+        c.ell(x0 + 50, y, 42, fill=[(120, 96, 160, 255), (200, 120, 90, 255), (90, 150, 120, 255), (90, 130, 190, 255), (190, 150, 80, 255), (160, 90, 130, 255)][k])
+        c.text((x0 + 50, y), nm[0], 34, col=(255, 255, 255, 255), f=UIB)
+        c.text((x0 + 120, y - 24), nm, 30, col=(190, 182, 170, int(255 * g)), f=UI, anchor="lm")
+        c.text((x0 + 120, y + 24), cm, 46, col=(246, 238, 222, int(255 * g)), f=UI, anchor="lm")
+        c.text((x0 + pw - 40, y + 5), "♡", 46, col=(238, 116, 92, int(255 * g)), f=UI)
+
+
+MODES = {"chalk": m_chalk, "split": m_split, "chat": m_chat, "jamo": m_jamo, "soil": m_soil, "sigil": m_sigil, "breath2": m_breath, "thought": m_thought, "iceberg": m_iceberg, "notebook": m_notebook, "phone": m_phone, "stamp": m_stamp, "sticky": m_sticky, "comments": m_comments}
 
 
 def frame(t):
     c = Cv()
-    MODES[MODE](c, t)
+    MODES[MODE](c, t * float(E("SPEED", 1)))
     out = BG.copy()
     out.alpha_composite(c.im.resize((W, H), Image.LANCZOS))
     return out.convert("RGB")

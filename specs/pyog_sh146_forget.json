@@ -1,0 +1,140 @@
+{
+  "id": "pyog_sh146_forget",
+  "status": "ready-ep052",
+  "hook": "소원을 이루고 싶다면|잊어버리세요",
+  "hook_size": 88,
+  "hook_hi": 1,
+  "gap": 0.3,
+  "line_vis": [
+    0,
+    1,
+    2,
+    3,
+    [
+      4,
+      5
+    ],
+    6,
+    7,
+    8
+  ],
+  "cap_pause": 0.45,
+  "min_tempo": 0.93,
+  "cap_lead": 0.1,
+  "visuals": [
+    "img_00.jpg",
+    "img_01.jpg",
+    "gfx_split.mp4",
+    "gfx_chat.mp4",
+    "img_02.jpg",
+    "gfx_sigil.mp4",
+    "img_03.jpg",
+    "gfx_soil.mp4",
+    "img_04.jpg"
+  ],
+  "assets": {
+    "style": "Cinematic photoreal film still, a strikingly beautiful original fictional Korean woman in her late twenties with clear luminous skin, soft gentle eyes, long dark wavy hair falling past her shoulders, wearing a soft ivory knit cardigan over a black top, intimate night room lit by warm candlelight, mystical deep indigo and gold atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, her face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+    "size": [
+      1080,
+      1920
+    ],
+    "animate": [],
+    "music": "Mysterious dark-fantasy ambient with a soft music box melody, warm low cello drones and a gentle distant choir pad, magical candlelit secret feeling, 64 bpm, spacious for spoken narration, no vocals, no drums",
+    "music_seconds": 180,
+    "images": [
+      {
+        "prompt": "She sits alone by a dark window at night holding a small folded piece of paper between both hands near her chest, a faint knowing mysterious smile, a single candle beside her."
+      },
+      {
+        "ref": 0,
+        "prompt": "She lies awake in bed at night clutching the small folded paper tightly against her chest with both hands, eyes open, worried and restless, cool blue moonlight."
+      },
+      {
+        "plain": true,
+        "prompt": "An abstract hand-drawn magical sigil glyph made of simple circles and straight lines glowing softly gold on an old cream parchment, candle beside it on a dark wooden desk. Cinematic photoreal film still, mystical deep indigo and gold candlelit atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "ref": 0,
+        "prompt": "She gently places the small folded paper into an old wooden drawer and is closing it, a calm peaceful relieved expression, warm candlelight."
+      },
+      {
+        "ref": 0,
+        "prompt": "She stands by a large window at dawn with a light relaxed smile, soft morning blue and gold light on her face, arms relaxed at her sides."
+      }
+    ],
+    "voices": [
+      {
+        "name": "l00",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "소원을 이루고 싶으면, 그 소원을 잊어버리세요. 백 년 넘게 마법사들이 써 온 방법이에요.",
+        "caption": "소원을 이루고 싶으면, 그 소원을 잊어버리세요. 100년 넘게 마법사들이 써 온 방법이에요."
+      },
+      {
+        "name": "l01",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "원하는 걸 꽉 붙잡고 있으면, 마음속에서 이런 말이 같이 커져요. 아직 없어. 왜 안 와?",
+        "caption": "원하는 걸 꽉 붙잡고 있으면, 마음속에서 이런 말이 같이 커져요. 아직 없어. 왜 안 와?"
+      },
+      {
+        "name": "l02",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그러다 보면 소원이 어느새 걱정이 되고, 결핍이 돼요.",
+        "caption": "그러다 보면 소원이 어느새 걱정이 되고, 결핍이 돼요."
+      },
+      {
+        "name": "l03",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "머리로 나는 부자다, 아무리 되뇌어도, 마음 깊은 곳은 그 말보다 아직 없다는 느낌을 더 크게 받아들일 수 있거든요.",
+        "caption": "머리로 나는 부자다, 아무리 되뇌어도, 마음 깊은 곳은 그 말보다 아직 없다는 느낌을 더 크게 받아들일 수 있거든요."
+      },
+      {
+        "name": "l04",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그래서 마법사들은 소원을 아무도 못 읽는 그림 암호로 바꿨어요. 이걸 시길이라고 해요.",
+        "caption": "그래서 마법사들은 소원을 아무도 못 읽는 그림 암호로 바꿨어요. 이걸 시길이라고 해요."
+      },
+      {
+        "name": "l05",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그림으로 마음 깊은 곳에 건네주고, 나는 그 소원을 놓아주는 거예요.",
+        "caption": "그림으로 마음 깊은 곳에 건네주고, 나는 그 소원을 놓아주는 거예요."
+      },
+      {
+        "name": "l06",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "씨앗을 심고 매일 흙을 파 보면, 자랄 수가 없잖아요. 심었으면, 덮어 두는 거예요.",
+        "caption": "씨앗을 심고 매일 흙을 파 보면, 자랄 수가 없잖아요. 심었으면, 덮어 두는 거예요."
+      },
+      {
+        "name": "l07",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "한글로 시길 만드는 법은 긴 영상에 다 담았어요. 오늘 놓아주고 싶은 소원이 있다면, 댓글에 놓아줄게, 한마디만 남겨 주세요.",
+        "caption": "한글로 시길 만드는 법은 긴 영상에 다 담았어요. 오늘 놓아주고 싶은 소원이 있다면, 댓글에 놓아줄게, 한마디만 남겨 주세요."
+      }
+    ]
+  }
+}

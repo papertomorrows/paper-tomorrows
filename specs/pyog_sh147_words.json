@@ -1,6 +1,6 @@
 {
   "id": "pyog_sh147_words",
-  "status": "done-ep052",
+  "status": "ready-ep052-revoice",
   "hook": "소원 쓸 때|이 말은 빼세요",
   "hook_size": 88,
   "hook_hi": 1,
@@ -35,9 +35,88 @@
       1920
     ],
     "animate": [],
-    "music": "Whimsical mystical ambient with soft harp arpeggios, an airy wooden flute and warm glowing pads, curious light and hopeful, 70 bpm, spacious for spoken narration, no vocals, no drums",
     "music_seconds": 180,
-    "images": [
+    "voices": [
+      {
+        "name": "l00",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "소원 쓸 때 이 말을 넣으면, 오히려 그게 남아요.",
+        "caption": "소원 쓸 때 이 말을 넣으면, 오히려 그게 남아요.",
+        "skip": true
+      },
+      {
+        "name": "l01",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "바로 안 또는 못 같은 말이에요.",
+        "caption": "바로 안 또는 못 같은 말이에요."
+      },
+      {
+        "name": "l02",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "불안하지 않다고 쓰면, 문장 안에 불안이라는 말이 그대로 남거든요.",
+        "caption": "불안하지 않다고 쓰면, 문장 안에 불안이라는 말이 그대로 남거든요.",
+        "skip": true
+      },
+      {
+        "name": "l03",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "코끼리를 생각하지 마세요, 하면 코끼리가 먼저 떠오르는 것처럼요.",
+        "caption": "코끼리를 생각하지 마세요, 하면 코끼리가 먼저 떠오르는 것처럼요.",
+        "skip": true
+      },
+      {
+        "name": "l04",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그러니까 불안하지 않다 대신, 나는 편안하다. 원하는 쪽만 쓰는 거예요.",
+        "caption": "그러니까 불안하지 않다 대신, 나는 편안하다. 원하는 쪽만 쓰는 거예요.",
+        "skip": true
+      },
+      {
+        "name": "l05",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "하나 더, 이미 이뤄진 것처럼 현재형으로 써요. 자유로워지고 싶다가 아니라, 나는 자유롭다.",
+        "caption": "하나 더, 이미 이뤄진 것처럼 현재형으로 써요. 자유로워지고 싶다가 아니라, 나는 자유롭다.",
+        "skip": true
+      },
+      {
+        "name": "l06",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "이렇게 쓴 문장 하나로, 마법사들은 나만 아는 소원 암호를 만들어요. 그게 시길이에요.",
+        "caption": "이렇게 쓴 문장 하나로, 마법사들은 나만 아는 소원 암호를 만들어요. 그게 시길이에요.",
+        "skip": true
+      },
+      {
+        "name": "l07",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "지금 소원 하나를, 안 또는 못 없이 현재형으로 바꿔서 댓글에 남겨 보세요.",
+        "caption": "지금 소원 하나를, 안 또는 못 없이 현재형으로 바꿔서 댓글에 남겨 보세요."
+      }
+    ],
+    "_images": [
       {
         "ref_url": "(sh146 img_00)",
         "prompt": "She sits at a wooden desk at night with an open notebook and a pen in her right hand, about to write, pausing thoughtfully, a candle beside her."
@@ -59,79 +138,6 @@
         "prompt": "She smiles softly while writing a single line in her notebook at the desk, pen in her right hand, warm candlelight."
       }
     ],
-    "voices": [
-      {
-        "name": "l00",
-        "provider": "minimax",
-        "voice_id": "Korean_IntellectualMan",
-        "speed": 1.15,
-        "lang": "Korean",
-        "text": "소원 쓸 때 이 말을 넣으면, 오히려 그게 남아요.",
-        "caption": "소원 쓸 때 이 말을 넣으면, 오히려 그게 남아요."
-      },
-      {
-        "name": "l01",
-        "provider": "minimax",
-        "voice_id": "Korean_IntellectualMan",
-        "speed": 1.15,
-        "lang": "Korean",
-        "text": "바로 안이나 못 같은 말이에요.",
-        "caption": "바로 안이나 못 같은 말이에요."
-      },
-      {
-        "name": "l02",
-        "provider": "minimax",
-        "voice_id": "Korean_IntellectualMan",
-        "speed": 1.15,
-        "lang": "Korean",
-        "text": "불안하지 않다고 쓰면, 문장 안에 불안이라는 말이 그대로 남거든요.",
-        "caption": "불안하지 않다고 쓰면, 문장 안에 불안이라는 말이 그대로 남거든요."
-      },
-      {
-        "name": "l03",
-        "provider": "minimax",
-        "voice_id": "Korean_IntellectualMan",
-        "speed": 1.15,
-        "lang": "Korean",
-        "text": "코끼리를 생각하지 마세요, 하면 코끼리가 먼저 떠오르는 것처럼요.",
-        "caption": "코끼리를 생각하지 마세요, 하면 코끼리가 먼저 떠오르는 것처럼요."
-      },
-      {
-        "name": "l04",
-        "provider": "minimax",
-        "voice_id": "Korean_IntellectualMan",
-        "speed": 1.15,
-        "lang": "Korean",
-        "text": "그러니까 불안하지 않다 대신, 나는 편안하다. 원하는 쪽만 쓰는 거예요.",
-        "caption": "그러니까 불안하지 않다 대신, 나는 편안하다. 원하는 쪽만 쓰는 거예요."
-      },
-      {
-        "name": "l05",
-        "provider": "minimax",
-        "voice_id": "Korean_IntellectualMan",
-        "speed": 1.15,
-        "lang": "Korean",
-        "text": "하나 더, 이미 이뤄진 것처럼 현재형으로 써요. 자유로워지고 싶다가 아니라, 나는 자유롭다.",
-        "caption": "하나 더, 이미 이뤄진 것처럼 현재형으로 써요. 자유로워지고 싶다가 아니라, 나는 자유롭다."
-      },
-      {
-        "name": "l06",
-        "provider": "minimax",
-        "voice_id": "Korean_IntellectualMan",
-        "speed": 1.15,
-        "lang": "Korean",
-        "text": "이렇게 쓴 문장 하나로, 마법사들은 나만 아는 소원 암호를 만들어요. 그게 시길이에요.",
-        "caption": "이렇게 쓴 문장 하나로, 마법사들은 나만 아는 소원 암호를 만들어요. 그게 시길이에요."
-      },
-      {
-        "name": "l07",
-        "provider": "minimax",
-        "voice_id": "Korean_IntellectualMan",
-        "speed": 1.15,
-        "lang": "Korean",
-        "text": "지금 소원 하나를, 안이나 못 없이 현재형으로 바꿔서 댓글에 남겨 보세요.",
-        "caption": "지금 소원 하나를, 안이나 못 없이 현재형으로 바꿔서 댓글에 남겨 보세요."
-      }
-    ]
+    "_music": "Whimsical mystical ambient with soft harp arpeggios, an airy wooden flute and warm glowing pads, curious light and hopeful, 70 bpm, spacious for spoken narration, no vocals, no drums"
   }
 }

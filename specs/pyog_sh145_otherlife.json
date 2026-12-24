@@ -1,6 +1,6 @@
 {
   "id": "pyog_sh145_otherlife",
-  "status": "ready-ep051-revoice",
+  "status": "ready-ep051-revoice2",
   "hook": "전생은|끝난 이야기가 아니에요",
   "hook_size": 88,
   "hook_hi": 1,
@@ -62,7 +62,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "그런데 영적인 관점에서는 시간을 라디오처럼 봐요.",
-        "caption": "그런데 영적인 관점에서는 시간을 라디오처럼 봐요."
+        "caption": "그런데 영적인 관점에서는 시간을 라디오처럼 봐요.",
+        "skip": true
       },
       {
         "name": "l03",
@@ -90,8 +91,9 @@
         "voice_id": "Korean_IntellectualMan",
         "speed": 1.15,
         "lang": "Korean",
-        "text": "그날 용기를 낸 나와 그냥 참고 넘어간 나. 이 버전들도 전부 동시에 있어요.",
-        "caption": "그날 용기를 낸 나와 그냥 참고 넘어간 나. 이 버전들도 전부 동시에 있어요."
+        "text": "그날 용기를 냈던 나와, 그냥 참고 넘어갔던 나. 이 버전들도 전부 동시에 있어요.",
+        "caption": "그날 용기를 냈던 나와, 그냥 참고 넘어갔던 나. 이 버전들도 전부 동시에 있어요.",
+        "skip": false
       },
       {
         "name": "l06",

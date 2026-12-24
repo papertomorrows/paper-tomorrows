@@ -1,4 +1,4 @@
-<!-- section: h1 | visuals: deja vu hallway light, old street dusk | ai: @man the strikingly handsome Korean man in his late twenties with warm kind eyes, a clean defined jawline and soft tousled black hair, pausing in surprise on an unfamiliar old cobblestone street at dusk, as if he has been here before, a puzzled wondering look, cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: h1 | visuals: cobblestone street night, lantern alley night | ai: @man the strikingly handsome Korean man in his late twenties with warm kind eyes, a clean defined jawline and soft tousled black hair, pausing in surprise on an unfamiliar old cobblestone street at dusk, as if he has been here before, a puzzled wondering look, cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 이런 경험 있어요? 처음 해 보는 건데 이상하게 손에 익은 느낌. 처음 가 본 곳인데 왠지 와 본 것 같은 느낌.
 그냥 기분 탓일까요?
 만약에요, 지금 이 순간에도 어딘가에서, 내가 그렇게 되고 싶던 바로 그 모습으로 살고 있는 또 다른 내가 있다면요?
@@ -13,13 +13,13 @@
 우리는 보통 시간이 기차처럼 한 줄로 달린다고 생각해요. 지나간 역은 과거, 지금 서 있는 역은 현재, 아직 안 간 역은 미래.
 그런데 영적인 관점에서는 시간을 라디오처럼 봐요.
 
-<!-- section: t2 | visuals: vintage radio, radio dial | ai: @man the strikingly handsome Korean man in his late twenties with warm kind eyes, a clean defined jawline and soft tousled black hair, in vintage 1920s clothing with a waistcoat reading a letter by an oil lamp in an old wooden study, cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: t2 | visuals: night sky stars, city lights bokeh night | ai: @man the strikingly handsome Korean man in his late twenties with warm kind eyes, a clean defined jawline and soft tousled black hair, in vintage 1920s clothing with a waistcoat reading a letter by an oil lamp in an old wooden study, cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 라디오를 켜면 지금 들리는 방송은 하나죠. 그런데 바로 그 순간에도, 다른 채널에서는 다른 방송들이 전부 동시에 나오고 있어요. 안 들릴 뿐이지 없어진 게 아니에요. 다이얼만 살짝 돌리면 들려요.
 우리 삶도 그래요. 지금 내가 듣고 있는 채널이 이번 생이에요. 그리고 다른 채널에서는 다른 생의 내가, 지금 이 순간에도 동시에 살고 있어요.
 그래서 저는 전생이라는 말 대신 다른 생이라고 불러요. 전생은 이미 끝난 옛날 이야기처럼 들리잖아요. 그런데 그게 아니라, 지금도 다른 채널에서 흐르고 있는 거니까요.
 
 <!-- section: t3 | visuals: crossroads night city, fork in road -->
-이번 생 안에도 채널은 여러 개예요. 그날 용기를 낸 나와 그냥 참고 넘어간 나. 그 길로 간 나와 안 간 나. 이 버전들이 전부 동시에 있어요.
+이번 생 안에도 채널은 여러 개예요. 그날 용기를 냈던 나와, 그냥 참고 넘어갔던 나. 그 길로 갔던 나와, 가지 않았던 나. 이 버전들이 전부 동시에 있어요.
 그러니까 되고 싶은 나는 없는 걸 새로 만들어야 하는 게 아니에요. 이미 어딘가에 있는 그 채널에, 다이얼을 맞추면 되는 거예요.
 
 <!-- section: s0 | visuals: radio static night, starry night sky | title: 다른 생이 보내는 신호 | ai: @man the strikingly handsome Korean man in his late twenties with warm kind eyes, a clean defined jawline and soft tousled black hair, listening closely to a softly glowing vintage radio at night, head tilted, curious, cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
@@ -92,7 +92,7 @@
 셋째 주에는 선택을 입어 봐요. 고민될 때마다 속으로 물어봐요. 그 사람이라면 뭘 고를까?
 거절이 두렵지 않은 나라면 이렇게 돼요. 첫 주에는 사람 앞에서 어깨를 펴고 한 박자 쉬고 말하기. 둘째 주에는 부탁할 때 미안하다는 말을 빼고 또박또박 말하기. 셋째 주에는 망설이던 제안 하나를 직접 해 보기.
 
-<!-- section: w3 | visuals: gym dumbbell training, morning run sunrise | ai: @man the strikingly handsome Korean man in his late twenties with warm kind eyes, a clean defined jawline and soft tousled black hair, writing one line in a small journal in bed before sleep, soft lamp light, peaceful satisfied smile, cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: w3 | visuals: sunrise forest, morning sky clouds | ai: @man the strikingly handsome Korean man in his late twenties with warm kind eyes, a clean defined jawline and soft tousled black hair, writing one line in a small journal in bed before sleep, soft lamp light, peaceful satisfied smile, cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 그리고 밤에 자기 전에 딱 한 줄만 적어요. 오늘 그 사람처럼 한 순간. 아주 작아도 돼요.
 이건 운동이랑 똑같아요. 근육은 한 번 들었다고 생기지 않잖아요. 매일 조금씩 쓰고 훈련해야 늘어요. 마음도 그래요. 그 사람을 떠올리고, 그 사람처럼 서 보고, 말해 보고, 골라 보는 걸 계속 연습할수록, 다이얼이 그 채널에 점점 맞춰져요.
 하나만 기억해 주세요. 이건 지금의 나를 버리는 게 아니에요. 지금의 나도 틀린 버전이 아니라, 지금 이 단계를 살고 있는 소중한 나예요. 그 위에 한 조각씩 더 입는 거예요.

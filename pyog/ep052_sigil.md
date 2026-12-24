@@ -73,7 +73,7 @@
 딱 하나만 기억하세요. 다 그렸을 때, 이게 원래 무슨 글자였는지 알아보기 어려울수록 좋아요. 그래야 머리가 읽으려고 하지 않고, 그림 그대로 마음 깊은 곳에 들어가거든요.
 마지막으로, 다 그린 기호를 깨끗한 종이에 한 번 더 또박또박 옮겨 그려요. 이게 나만의 시길이에요.
 
-<!-- section: s4 | visuals: candle flame dark, smoke dark | title: 4단계, 텅 빈 순간에 새기기 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and long dark wavy hair, wearing a soft ivory knit cardigan over a black top, sitting calmly cross-legged on the floor gazing at a paper with a drawn symbol propped against a candle, both hands resting on her knees, serene focus, cinematic photoreal film still, mystical deep indigo and gold candlelit atmosphere, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: s4 | visuals: candle flame dark, night sky stars | title: 4단계, 텅 빈 순간에 새기기 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and long dark wavy hair, wearing a soft ivory knit cardigan over a black top, sitting calmly cross-legged on the floor gazing at a paper with a drawn symbol propped against a candle, both hands resting on her knees, serene focus, cinematic photoreal film still, mystical deep indigo and gold candlelit atmosphere, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 자, 이제 이 기호에 힘을 불어넣을 차례예요. 4단계는 마음에 새기기예요.
 스페어는 머릿속이 텅 빈 순간에 시길을 바라보라고 했어요. 생각이 멈춘 그 틈으로, 기호가 쏙 들어간다고요.
 그 텅 빈 순간을 만드는 방법은 여러 가지가 있어요. 제일 쉬운 걸 알려 드릴게요.

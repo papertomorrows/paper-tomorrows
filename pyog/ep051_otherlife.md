@@ -11,7 +11,7 @@
 <!-- section: t1 | visuals: railway track dusk, train night lights | title: 시간은 라디오예요 -->
 먼저 다른 생이 뭔지, 아주 쉽게 말해 볼게요.
 우리는 보통 시간이 기차처럼 한 줄로 달린다고 생각해요. 지나간 역은 과거, 지금 서 있는 역은 현재, 아직 안 간 역은 미래.
-그런데 영성에서는 시간을 라디오처럼 봐요.
+그런데 영적인 관점에서는 시간을 라디오처럼 봐요.
 
 <!-- section: t2 | visuals: vintage radio, radio dial | ai: @man the strikingly handsome Korean man in his late twenties with warm kind eyes, a clean defined jawline and soft tousled black hair, in vintage 1920s clothing with a waistcoat reading a letter by an oil lamp in an old wooden study, cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 라디오를 켜면 지금 들리는 방송은 하나죠. 그런데 바로 그 순간에도, 다른 채널에서는 다른 방송들이 전부 동시에 나오고 있어요. 안 들릴 뿐이지 없어진 게 아니에요. 다이얼만 살짝 돌리면 들려요.
@@ -19,7 +19,7 @@
 그래서 저는 전생이라는 말 대신 다른 생이라고 불러요. 전생은 이미 끝난 옛날 이야기처럼 들리잖아요. 그런데 그게 아니라, 지금도 다른 채널에서 흐르고 있는 거니까요.
 
 <!-- section: t3 | visuals: crossroads night city, fork in road -->
-이번 생 안에도 채널은 여러 개예요. 그날 용기를 낸 나와 그냥 참은 나. 그 길로 간 나와 안 간 나. 이 버전들이 전부 동시에 있어요.
+이번 생 안에도 채널은 여러 개예요. 그날 용기를 낸 나와 그냥 참고 넘어간 나. 그 길로 간 나와 안 간 나. 이 버전들이 전부 동시에 있어요.
 그러니까 되고 싶은 나는 없는 걸 새로 만들어야 하는 게 아니에요. 이미 어딘가에 있는 그 채널에, 다이얼을 맞추면 되는 거예요.
 
 <!-- section: s0 | visuals: radio static night, starry night sky | title: 다른 생이 보내는 신호 | ai: @man the strikingly handsome Korean man in his late twenties with warm kind eyes, a clean defined jawline and soft tousled black hair, listening closely to a softly glowing vintage radio at night, head tilted, curious, cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->

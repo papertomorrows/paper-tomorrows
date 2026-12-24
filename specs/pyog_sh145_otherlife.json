@@ -1,6 +1,6 @@
 {
   "id": "pyog_sh145_otherlife",
-  "status": "done-ep051",
+  "status": "ready-ep051-revoice",
   "hook": "전생은|끝난 이야기가 아니에요",
   "hook_size": 88,
   "hook_hi": 1,
@@ -42,7 +42,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "전생은 끝난 이야기가 아니에요. 지금 이 순간에도 흐르고 있어요.",
-        "caption": "전생은 끝난 이야기가 아니에요. 지금 이 순간에도 흐르고 있어요."
+        "caption": "전생은 끝난 이야기가 아니에요. 지금 이 순간에도 흐르고 있어요.",
+        "skip": true
       },
       {
         "name": "l01",
@@ -51,7 +52,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "우리는 시간이 기차처럼 한 줄로 달린다고 생각하죠. 과거, 현재, 미래.",
-        "caption": "우리는 시간이 기차처럼 한 줄로 달린다고 생각하죠. 과거, 현재, 미래."
+        "caption": "우리는 시간이 기차처럼 한 줄로 달린다고 생각하죠. 과거, 현재, 미래.",
+        "skip": true
       },
       {
         "name": "l02",
@@ -59,8 +61,8 @@
         "voice_id": "Korean_IntellectualMan",
         "speed": 1.15,
         "lang": "Korean",
-        "text": "그런데 영성에서는 시간을 라디오처럼 봐요.",
-        "caption": "그런데 영성에서는 시간을 라디오처럼 봐요."
+        "text": "그런데 영적인 관점에서는 시간을 라디오처럼 봐요.",
+        "caption": "그런데 영적인 관점에서는 시간을 라디오처럼 봐요."
       },
       {
         "name": "l03",
@@ -69,7 +71,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "지금 듣는 방송은 하나지만, 그 순간에도 다른 채널들은 전부 동시에 나오고 있어요.",
-        "caption": "지금 듣는 방송은 하나지만, 그 순간에도 다른 채널들은 전부 동시에 나오고 있어요."
+        "caption": "지금 듣는 방송은 하나지만, 그 순간에도 다른 채널들은 전부 동시에 나오고 있어요.",
+        "skip": true
       },
       {
         "name": "l04",
@@ -78,7 +81,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "다른 생의 나도 그래요. 다른 채널에서, 지금 이 순간에도 살고 있어요.",
-        "caption": "다른 생의 나도 그래요. 다른 채널에서, 지금 이 순간에도 살고 있어요."
+        "caption": "다른 생의 나도 그래요. 다른 채널에서, 지금 이 순간에도 살고 있어요.",
+        "skip": true
       },
       {
         "name": "l05",
@@ -86,8 +90,8 @@
         "voice_id": "Korean_IntellectualMan",
         "speed": 1.15,
         "lang": "Korean",
-        "text": "그날 용기를 낸 나와 그냥 참은 나. 이 버전들도 전부 동시에 있어요.",
-        "caption": "그날 용기를 낸 나와 그냥 참은 나. 이 버전들도 전부 동시에 있어요."
+        "text": "그날 용기를 낸 나와 그냥 참고 넘어간 나. 이 버전들도 전부 동시에 있어요.",
+        "caption": "그날 용기를 낸 나와 그냥 참고 넘어간 나. 이 버전들도 전부 동시에 있어요."
       },
       {
         "name": "l06",
@@ -96,7 +100,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "그러니까 되고 싶은 나는 새로 만드는 게 아니라, 이미 있는 채널에 다이얼을 맞추는 거예요.",
-        "caption": "그러니까 되고 싶은 나는 새로 만드는 게 아니라, 이미 있는 채널에 다이얼을 맞추는 거예요."
+        "caption": "그러니까 되고 싶은 나는 새로 만드는 게 아니라, 이미 있는 채널에 다이얼을 맞추는 거예요.",
+        "skip": true
       },
       {
         "name": "l07",
@@ -105,37 +110,31 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "그 다이얼을 맞추는 법은 전체 영상에서 알려 드릴게요. 당신은 어떤 채널의 나를 만나고 싶어요?",
-        "caption": "그 다이얼을 맞추는 법은 전체 영상에서 알려 드릴게요. 당신은 어떤 채널의 나를 만나고 싶어요?"
+        "caption": "그 다이얼을 맞추는 법은 전체 영상에서 알려 드릴게요. 당신은 어떤 채널의 나를 만나고 싶어요?",
+        "skip": true
       }
     ],
     "images": [
       {
-        "plain": true,
-        "prompt": "Countless glowing doorways floating in a vast starry cosmic void, each door opening onto a different golden scene, mysterious and awe-inspiring. Cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+        "skip": true
       },
       {
-        "plain": true,
-        "prompt": "An old railway track stretching straight to the horizon at dusk, a single distant train light, deep blue sky. Cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+        "skip": true
       },
       {
-        "plain": true,
-        "prompt": "A vintage wooden radio glowing on a windowsill at night, soft golden light from its dial, rain on the window behind it. Cinematic photoreal film still, dreamy mysterious atmosphere with deep blues and warm amber light, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+        "skip": true
       },
       {
-        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
-        "prompt": "The same man in another life, wearing 1920s vintage clothing with a waistcoat, writing a letter with a fountain pen by an oil lamp in an old wooden study, focused gentle face."
+        "skip": true
       },
       {
-        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
-        "prompt": "He stands at a glowing crossroads in a city at night in his grey hoodie, two paths of light splitting in front of him, thoughtful face, arms relaxed at his sides."
+        "skip": true
       },
       {
-        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
-        "prompt": "His confident self in a sharp charcoal wool coat walking toward the camera on a quiet street at dawn, calm assured smile, hands in his coat pockets."
+        "skip": true
       },
       {
-        "ref_url": "outputs/shorts/pyog_sh143_envy/img_00.jpg",
-        "prompt": "He smiles gently at the camera by a window in soft morning light, wearing his grey hoodie, curious hopeful eyes, arms relaxed."
+        "skip": true
       }
     ],
     "animate": [],

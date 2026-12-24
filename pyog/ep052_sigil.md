@@ -15,7 +15,7 @@
 이걸 지금 우리가 아는 방식으로 만든 사람이 오스틴 오스먼 스페어라는 영국 화가예요. 1913년에 낸 책에서, 소원 문장을 그림 같은 기호로 바꾸는 방법을 처음 소개했어요.
 지금도 전 세계 수많은 사람이 이 방법으로 자기만의 시길을 만들고 있어요.
 
-<!-- section: w1 | visuals: clock night | title: 왜 잊어야 할까 -->
+<!-- section: w1 | visuals: hourglass sand | title: 왜 잊어야 할까 -->
 그런데 왜 하필 잊어야 할까요?
 원하는 걸 꽉 붙잡고 있으면, 마음속에서는 이런 말이 같이 커져요. 아직 없어. 아직 안 됐어. 왜 안 오지?
 소원이 어느새 걱정이 되고, 결핍이 되는 거예요.
@@ -38,7 +38,7 @@
 자, 이제 같이 만들어 볼게요. 딱 다섯 단계예요. 지금 종이가 없다면, 머릿속으로 그림을 그리면서 따라와도 괜찮아요.
 1단계는 소원을 한 문장으로 쓰는 거예요. 여기엔 규칙이 세 가지 있어요.
 
-<!-- section: s1b | visuals: notebook pen writing, ink pen writing -->
+<!-- section: s1b | visuals: ink pen writing, candle flame dark -->
 첫째, 짧게 써요. 한 줄 정도로요. 길어지면 기호가 너무 복잡해져요.
 둘째, 이미 이뤄진 것처럼 현재형으로 써요. 자유로워지고 싶다가 아니라, 나는 자유롭다.
 
@@ -58,16 +58,18 @@
 그럼 니은, 지읒, 이응, 리을, 비읍, 디귿. 이렇게 여섯 개가 남아요.
 여기까지 오면 벌써 신기한 일이 생겨요. 이 자음들만 보면, 원래 무슨 문장이었는지 잘 안 보이죠? 그게 바로 우리가 원하는 거예요.
 
-<!-- section: s3 | visuals: pencil drawing sketch, ink pen writing | title: 3단계, 기호 그리기 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and long dark wavy hair, wearing a soft ivory knit cardigan over a black top, drawing a simple abstract symbol with a pen on a sheet of paper at a wooden desk, pen in her right hand, focused and delighted, cinematic photoreal film still, mystical deep indigo and gold candlelit atmosphere, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: s3 | visuals: ink pen writing, candle flame dark | title: 3단계, 기호 그리기 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and long dark wavy hair, wearing a soft ivory knit cardigan over a black top, drawing a simple abstract symbol with a pen on a sheet of paper at a wooden desk, pen in her right hand, focused and delighted, cinematic photoreal film still, mystical deep indigo and gold candlelit atmosphere, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 3단계는 남은 자음들로 그림을 그리는 거예요. 여기가 제일 재밌어요.
 남은 자음들을 서로 겹치고, 붙이고, 돌리고, 뒤집어서 하나의 그림으로 합쳐요.
 
 <!-- section: s3a | stock: no | clip: 40 -->
 제일 쉬운 방법은 이거예요. 이응을 가운데에 커다란 동그라미로 그리고, 나머지 자음들을 그 동그라미에 하나씩 붙이는 거예요. 위에도 붙이고, 옆에도 붙이고, 아래에도 붙이고요.
 
-<!-- section: s3b | visuals: pencil drawing sketch, candle flame dark | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and long dark wavy hair, wearing a soft ivory knit cardigan over a black top, laughing softly at a messy doodle on her paper, holding the paper up with both hands, cozy candlelit room, cinematic photoreal film still, mystical deep indigo and gold candlelit atmosphere, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: s3b | visuals: candle flame dark, night sky stars | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and long dark wavy hair, wearing a soft ivory knit cardigan over a black top, laughing softly at a messy doodle on her paper, holding the paper up with both hands, cozy candlelit room, cinematic photoreal film still, mystical deep indigo and gold candlelit atmosphere, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 그림 못 그려도 괜찮아요. 예쁠 필요가 전혀 없어요. 나만 알아보면 되는 암호니까요.
 정답도 없어요. 그리다가 마음에 드는 모양이 나올 때까지 몇 번이고 다시 그려도 괜찮아요.
+
+<!-- section: s3c | visuals: candle flame dark -->
 딱 하나만 기억하세요. 다 그렸을 때, 이게 원래 무슨 글자였는지 알아보기 어려울수록 좋아요. 그래야 머리가 읽으려고 하지 않고, 그림 그대로 마음 깊은 곳에 들어가거든요.
 마지막으로, 다 그린 기호를 깨끗한 종이에 한 번 더 또박또박 옮겨 그려요. 이게 나만의 시길이에요.
 
@@ -83,7 +85,7 @@
 <!-- section: s4c | visuals: night sky stars | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and long dark wavy hair, wearing a soft ivory knit cardigan over a black top, lying in bed drowsy and smiling, glancing at a small paper with a drawn symbol in her hand just before falling asleep, soft lamp light, cinematic photoreal film still, mystical deep indigo and gold candlelit atmosphere, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 숨 참기가 힘들면 다른 방법도 있어요. 실컷 웃고 난 직후나, 잠들기 직전 멍한 순간에 시길을 잠깐 바라봐도 좋아요.
 
-<!-- section: s5 | visuals: fire flame dark, candle flame dark | title: 5단계, 잊어버리기 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and long dark wavy hair, wearing a soft ivory knit cardigan over a black top, safely burning a small paper in a metal bowl inside a kitchen sink, a small gentle flame, calm letting-go expression, both hands away from the flame, cinematic photoreal film still, mystical deep indigo and gold candlelit atmosphere, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: s5 | visuals: fire flame dark, candle flame dark | title: 5단계, 잊어버리기 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and long dark wavy hair, wearing a soft ivory knit cardigan over a black top, standing a step back from a kitchen sink watching a small paper burn safely in a metal bowl inside the sink, a small gentle flame, both arms relaxed down at her sides far from the fire, calm letting-go expression, cinematic photoreal film still, mystical deep indigo and gold candlelit atmosphere, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 그리고 마지막 5단계. 이게 진짜 핵심이에요. 잊어버리기.
 시길을 새겼으면, 이제 소원은 놓아줘요. 방법은 두 가지예요.
 하나는 아예 안 보이게 두는 거예요. 시길을 태우거나, 접어서 잘 안 여는 서랍 깊숙이 넣어 두는 거예요. 태울 때는 싱크대나 쇠 그릇 위에서, 주변에 타는 물건 없이 안전하게요.

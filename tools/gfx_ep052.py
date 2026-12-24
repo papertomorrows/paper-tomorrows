@@ -243,7 +243,7 @@ def m_chalk(c, t):
         elif ln.startswith("!"):
             col, ln = CPINK, ln[1:]
         y = BH * float(E("CY0", .30)) + k * gap * (.95 if VERT else .85)
-        t0 = 1.4 + k * float(E("CDT", 1.3))
+        t0 = [float(x) for x in E("CTS").split(",")][k] if E("CTS") else 1.4 + k * float(E("CDT", 1.3))
         sz = ch.fit(ln, float(E("CSZ", 74 if not VERT else 80)), BW - 120)
         if " > " in ln:  # drawn arrow (pen font has no arrow glyph)
             a_, b_ = ln.split(" > ")
@@ -330,6 +330,8 @@ def m_chat(c, t):
             tt += .7
         T.append(tt)
         tt += 1.0
+    if E("CHT"):
+        T = [float(x) for x in E("CHT").split(",")]
     # stack from bottom, scroll up as new messages arrive
     bubbles = []
     for (side, msg), t0 in zip(msgs, T):
@@ -403,7 +405,9 @@ def m_jamo(c, t):
     y2 = BH * (.42 if VERT else .44)
     y3 = BH * (.82 if VERT else .84)
     # phase timings
-    T1, T2, T3, T4, T5 = .3, 1.6, 3.0, 4.4, 5.6
+    T1, T2, T3, T4, T5 = [float(x) for x in E("JT", ".3,1.6,3.0,4.4,5.6").split(",")]
+    JC = [float(x) for x in E("JC", "").split(",")] if E("JC") else None
+    JD = float(E("JD", .9))
     for i, ch in enumerate(syl):
         x = colw * (i + .5)
         f = pop((t - T1 - i * .12) / .4)
@@ -426,16 +430,16 @@ def m_jamo(c, t):
             vowel = jj in JUNG
             dup = (not vowel) and jj in seen
             keep = (not vowel) and not dup
-            dim = ease((t - T3 - (0 if vowel else .7)) / .4) if not keep else 0
+            dim = ease((t - T3 - (0 if vowel else JD - .2)) / .4) if not keep else 0
             col = LIGHT if keep else tuple(int(LIGHT[q] * (1 - dim) + GREY[q] * dim * .7) for q in range(3)) + (255,)
             c.text((x, yy), jj, js * 1.7, col=col, f=GAE, alpha=fa)
             if vowel:
                 fx = ease((t - T3 - i * .08) / .35)
                 c.line([(x - 26, yy + 26), (x + 26, yy - 26)], fx, col=(238, 116, 92, 255), w=6, seed=100 + i * 7 + j, raw=True)
             elif dup:
-                mark(c, "x", x, yy, 22, ease((t - T3 - .9) / .5), col=(238, 116, 92, 255), w=6, seed=200 + i)
+                mark(c, "x", x, yy, 22, ease((t - T3 - JD) / .5), col=(238, 116, 92, 255), w=6, seed=200 + i)
             else:
-                c.line(circ(x, yy, 38, 300 + i, 1.08), ease((t - T4 - len(survivors) * .12) / .4), col=GOLD, w=5, raw=True)
+                c.line(circ(x, yy, 38, 300 + i, 1.08), ease((t - (JC[len(survivors)] if JC else T4 + len(survivors) * .12)) / .4), col=GOLD, w=5, raw=True)
                 survivors.append((x, yy, jj))
             if not vowel:
                 seen.add(jj)
@@ -537,9 +541,11 @@ def m_breath(c, t):
     """breath gauge around the sigil: inhale (fill) - hold (pulse) - exhale (burst). env: B1 B2 B3"""
     lab = [E("B1", "깊게 들이마시고"), E("B2", "멈추고, 바라보기"), E("B3", "후-")]
     cx, cy, R = BW / 2, BH * .52, (250 if VERT else 270)
-    T1, T2, T3 = 2.2, 4.6, 5.6
-    if t < T1:
-        fill, k = ease(t / T1), 0
+    T0, T1, T2 = [float(x) for x in E("BT", "0,2.2,4.6").split(",")]
+    if t < T0:
+        fill, k = 0.0, -1
+    elif t < T1:
+        fill, k = ease((t - T0) / (T1 - T0)), 0
     elif t < T2:
         fill, k = 1.0, 1
     else:
@@ -557,6 +563,8 @@ def m_breath(c, t):
     for i, L in enumerate(lab):
         on = i == k
         c.text((BW / 2, BH * .07 if VERT else BH * .06), L, 66, col=GOLD if i < 2 else CBLUE, f=GAE, alpha=1.0 if on else 0)
+    if k == -1:
+        c.text((BW / 2, BH * .07 if VERT else BH * .06), E("B0", "시길을 눈앞에"), 66, col=LIGHT, f=GAE, alpha=ease(t / .5))
     if k == 1:
         c.text((cx, cy + R + 70), E("B4", "편하게 참을 수 있는 만큼만"), 44, col=LIGHT, alpha=ease((t - T1) / .5))
 

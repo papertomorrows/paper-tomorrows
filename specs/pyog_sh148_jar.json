@@ -1,6 +1,6 @@
 {
   "id": "pyog_sh148_jar",
-  "status": "ready-ep053-revoice",
+  "status": "done-ep053",
   "hook": "현관에 이 병|하나만 두세요",
   "hook_size": 88,
   "hook_hi": 1,
@@ -69,8 +69,7 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "사백 년 전 영국 사람들이 집을 지키려고 만들던, 마녀의 병이에요.",
-        "caption": "400년 전 영국 사람들이 집을 지키려고 만들던, 마녀의 병이에요.",
-        "skip": true
+        "caption": "400년 전 영국 사람들이 집을 지키려고 만들던, 마녀의 병이에요."
       },
       {
         "name": "l02",
@@ -79,8 +78,7 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "뚜껑이 꽉 닫히는 작은 유리병 하나면 돼요. 이 병은 아래에서 위로, 층층이 쌓아요.",
-        "caption": "뚜껑이 꽉 닫히는 작은 유리병 하나면 돼요. 이 병은 아래에서 위로, 층층이 쌓아요.",
-        "skip": true
+        "caption": "뚜껑이 꽉 닫히는 작은 유리병 하나면 돼요. 이 병은 아래에서 위로, 층층이 쌓아요."
       },
       {
         "name": "l03",
@@ -89,8 +87,7 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "맨 아래에는 막고 싶은 걸 쓴 쪽지. 걱정, 다툼, 피곤함. 접어서 바닥에 놓아요.",
-        "caption": "맨 아래에는 막고 싶은 걸 쓴 쪽지. 걱정, 다툼, 피곤함. 접어서 바닥에 놓아요.",
-        "skip": true
+        "caption": "맨 아래에는 막고 싶은 걸 쓴 쪽지. 걱정, 다툼, 피곤함. 접어서 바닥에 놓아요."
       },
       {
         "name": "l04",
@@ -99,8 +96,7 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "그 위를 굵은 소금으로 꾹 덮어요. 소금이 나쁜 기운을 꽉 가둬 두는 감옥이에요.",
-        "caption": "그 위를 굵은 소금으로 꾹 덮어요. 소금이 나쁜 기운을 꽉 가둬 두는 감옥이에요.",
-        "skip": true
+        "caption": "그 위를 굵은 소금으로 꾹 덮어요. 소금이 나쁜 기운을 꽉 가둬 두는 감옥이에요."
       },
       {
         "name": "l05",
@@ -109,8 +105,7 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "그 위에 팥 한 줌, 그리고 로즈마리 같은 말린 허브. 팥이 없으면 쌀, 허브가 없으면 녹차 티백도 괜찮아요.",
-        "caption": "그 위에 팥 한 줌, 그리고 로즈마리 같은 말린 허브. 팥이 없으면 쌀, 허브가 없으면 녹차 티백도 괜찮아요.",
-        "skip": true
+        "caption": "그 위에 팥 한 줌, 그리고 로즈마리 같은 말린 허브. 팥이 없으면 쌀, 허브가 없으면 녹차 티백도 괜찮아요."
       },
       {
         "name": "l06",
@@ -119,8 +114,7 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "마지막으로 맨 위에는, 들이고 싶은 걸 현재형으로 써서 올려요. 우리 집에는 웃음이 가득하다.",
-        "caption": "마지막으로 맨 위에는, 들이고 싶은 걸 현재형으로 써서 올려요. 우리 집에는 웃음이 가득하다.",
-        "skip": true
+        "caption": "마지막으로 맨 위에는, 들이고 싶은 걸 현재형으로 써서 올려요. 우리 집에는 웃음이 가득하다."
       },
       {
         "name": "l07",
@@ -129,11 +123,10 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "뚜껑 닫고 현관에 두면 끝이에요. 여러분은 맨 위 쪽지에 뭐라고 쓸 거예요? 한 단어만 댓글로 남겨 주세요.",
-        "caption": "뚜껑 닫고 현관에 두면 끝이에요. 여러분은 맨 위 쪽지에 뭐라고 쓸 거예요? 한 단어만 댓글로 남겨 주세요.",
-        "skip": true
+        "caption": "뚜껑 닫고 현관에 두면 끝이에요. 여러분은 맨 위 쪽지에 뭐라고 쓸 거예요? 한 단어만 댓글로 남겨 주세요."
       }
     ],
-    "_images": [
+    "images": [
       {
         "prompt": "She stands in the entryway of her apartment near the front door holding a small corked glass jar filled with neat layers of white salt, red beans and green herbs in both hands, a warm knowing smile."
       },
@@ -150,6 +143,6 @@
         "prompt": "She gently places the small layered glass jar on a wooden shelf right beside the front door of her apartment, a peaceful satisfied smile, warm evening light."
       }
     ],
-    "_music": "Cozy whimsical folk-magic ambient with soft acoustic guitar fingerpicking, warm celesta and light chimes, homey and hopeful, 76 bpm, spacious for spoken narration, no vocals, no drums"
+    "music": "Cozy whimsical folk-magic ambient with soft acoustic guitar fingerpicking, warm celesta and light chimes, homey and hopeful, 76 bpm, spacious for spoken narration, no vocals, no drums"
   }
 }

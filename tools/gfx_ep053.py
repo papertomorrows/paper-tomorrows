@@ -262,14 +262,15 @@ def m_museum(c, t):
     cx = BW / 2
     a = ease(t / .8)
     glow(c, cx, BH * .30, 300, (255, 230, 170), .55 * a)
+    PY = 0 if VERT else -BH * .06
     # pedestal
-    c.rrect(cx - 170, BH * .52, cx + 170, BH * .60, 8, fill=(70, 62, 56, int(255 * a)))
-    c.rrect(cx - 140, BH * .60, cx + 140, BH * .66, 6, fill=(56, 50, 45, int(255 * a)))
+    c.rrect(cx - 170, BH * .52 + PY, cx + 170, BH * .60 + PY, 8, fill=(70, 62, 56, int(255 * a)))
+    c.rrect(cx - 140, BH * .60 + PY, cx + 140, BH * .66 + PY, 6, fill=(56, 50, 45, int(255 * a)))
     up = ease((t - .4) / .9)
-    jug(c, cx, BH * .52 - 150 * .9 + (1 - up) * 40, .9, alpha=up)
+    jug(c, cx, BH * .52 + PY - 150 * .9 + (1 - up) * 40, .9, alpha=up)
     # placard
     pw, ph = (760, 230) if VERT else (900, 230)
-    px0, py0 = cx - pw / 2, BH * .70
+    px0, py0 = cx - pw / 2, BH * (.70 if VERT else .63)
     f = ease((t - 1.3) / .5)
     if f > 0:
         fast_shadow(c, px0, py0, px0 + pw, py0 + ph, 10, a=90, off=8, blur=10)

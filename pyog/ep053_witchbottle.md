@@ -4,7 +4,7 @@
 그리고 마지막 한 가지는, 좋은 걸 불러와요.
 재밌는 건, 그 마지막 한 가지가 400년 전 원래의 마녀의 병에는 없던 거라는 거예요.
 
-<!-- section: h2 | visuals: candle flame dark, old stone cottage -->
+<!-- section: h2 | visuals: old stone cottage -->
 마녀의 병은 17세기 영국 사람들이 집을 지키려고 문지방 아래 몰래 묻던 병이에요. 지금도 오래된 집 바닥을 뜯으면 녹슨 못이랑 머리카락이 든 채로 나와요.
 오늘은 1년 동안 우리 집 문을 지켜 줄 이 병을, 무섭지 않게, 예쁘게, 우리 집 부엌 재료로 만들어 볼 거예요. 요즘 집에 와도 왠지 쉬어지지 않았다면, 더 반가운 이야기일 거예요.
 네 가지는 하나씩 같이 넣어 보고, 마지막 한 가지는, 맨 마지막 순서에 공개할게요.
@@ -32,7 +32,7 @@
 집은 내가 매일 돌아와서 충전하는 곳이에요. 밖에서 아무리 지쳐도, 집에 오면 다시 채워져야 하잖아요.
 그런데 집이 어수선하고 무거우면, 충전기가 고장 난 것처럼 쉬어도 쉬어지지 않아요.
 
-<!-- section: w2 | visuals: window curtain breeze, sunlight room | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and shoulder-length dark brown hair with soft wispy bangs, wearing a cream oversized knit sweater, opening a big window wide on a bright clean morning, fresh breeze moving her hair, a relieved happy smile, cozy modern Korean apartment with warm wood tones, cinematic photoreal film still, soft warm light with a gentle magical golden glow, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: w2 | stock: no | clip: 40 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and shoulder-length dark brown hair with soft wispy bangs, wearing a cream oversized knit sweater, opening a big window wide on a bright clean morning, fresh breeze moving her hair, a relieved happy smile, cozy modern Korean apartment with warm wood tones, cinematic photoreal film still, soft warm light with a gentle magical golden glow, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters; @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and shoulder-length dark brown hair with soft wispy bangs, wearing a cream oversized knit sweater, wiping a clean wooden table with a cloth in a bright tidy room, sunlight, cheerful smile, cozy modern Korean apartment with warm wood tones, cinematic photoreal film still, soft warm light with a gentle magical golden glow, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 반대로 대청소하고 난 날 떠올려 보세요. 창문 열고, 바닥 닦고, 쌓인 물건 정리하고 나면 괜히 기분이 좋아지죠? 숨이 탁 트이는 그 느낌, 다들 한 번쯤 느껴 봤을 거예요.
 영적인 관점에서는 그 상쾌함을, 집의 기운이 바뀌었다는 신호로 봐요.
 
@@ -40,9 +40,9 @@
 우리나라에도 비슷한 마음이 있었어요. 옛날 사람들은 동짓날, 붉은 팥죽을 끓여서 대문이랑 담에 뿌렸어요. 붉은 팥이 나쁜 기운을 쫓는다고 믿었거든요.
 영국은 병으로, 우리나라는 팥으로. 방법은 달라도, 우리 집을 나쁜 기운에서 지키고 싶은 마음은 똑같았던 거예요.
 
-<!-- section: p1 | visuals: window curtain breeze | title: 준비, 묵은 기운 비우기 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and shoulder-length dark brown hair with soft wispy bangs, wearing a cream oversized knit sweater, neatly lining up shoes in her apartment entryway, crouching down, calm and tidy, soft daylight, cozy modern Korean apartment with warm wood tones, cinematic photoreal film still, soft warm light with a gentle magical golden glow, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: p1 | stock: no | clip: 40 | title: 준비, 묵은 기운 비우기 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and shoulder-length dark brown hair with soft wispy bangs, wearing a cream oversized knit sweater, standing in her tidy apartment entryway holding a pair of white sneakers, about to place them neatly on a shoe rack, calm smile, cozy modern Korean apartment with warm wood tones, cinematic photoreal film still, soft warm light with a gentle magical golden glow, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters; @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and shoulder-length dark brown hair with soft wispy bangs, wearing a cream oversized knit sweater, opening her front door wide to let fresh air and morning light into the entryway, eyes closed, breathing in, cozy modern Korean apartment with warm wood tones, cinematic photoreal film still, soft warm light with a gentle magical golden glow, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 병을 만들기 전에, 먼저 할 게 하나 있어요. 묵은 기운 비우기예요.
-새 물을 담으려면 먼저 컵을 비워야 하잖아요. 집도 똑같아요.
+컵에 물을 새로 담으려면, 먼저 비워야 하잖아요. 집도 똑같아요.
 딱 세 가지만 하면 돼요.
 
 <!-- section: p1b | stock: no | clip: 40 -->
@@ -73,7 +73,7 @@
 작은 종이에, 우리 집에 들어오지 않았으면 하는 걸 써요. 걱정, 다툼, 이유 없는 피곤함. 이런 거요. 긴 문장이 아니어도 돼요. 딱 떠오르는 단어만 써도 괜찮아요.
 다 썼으면 작게 접어서, 빈 병 바닥에 놓아요.
 
-<!-- section: s3 | visuals: sea salt | clip: 15 | title: 3단계, 소금으로 덮기 -->
+<!-- section: s3 | visuals: salt pouring | clip: 15 | title: 3단계, 소금으로 덮기 -->
 3단계는 그 쪽지 위에 굵은 소금을 붓는 거예요. 김장할 때 쓰는, 알갱이가 큰 소금이요. 쪽지가 안 보이게, 병의 3분의 1 정도까지 부어 주세요.
 소금은 동양에서도 서양에서도 오래전부터 깨끗하게 하는 힘이 있다고 여겨 왔어요. 우리도 안 좋은 일 있으면 소금 뿌리라고 하잖아요.
 옛날 병에서 못이랑 핀이 저주를 가두는 감옥이었다면, 우리 병에서는 이 소금이 감옥이에요. 쪽지를 위에서 꾹 눌러서, 꽉 붙잡아 두는 거예요.
@@ -87,7 +87,7 @@
 허브는 로즈마리나 월계수잎이 좋아요. 마트 향신료 코너에 작은 통으로 팔아요. 서양에서는 로즈마리를 문 앞에 심어 두면 집을 지켜 준다고 믿기도 했어요.
 허브가 없으면 녹차 티백 하나를 뜯어서 넣어도 돼요. 중요한 건 좋은 향이 나는 걸 하나 넣는 거예요. 향은 기분을 가장 빨리 바꿔 주거든요.
 
-<!-- section: s5 | visuals: notebook pen writing | clip: 10 | title: 5단계, 맨 위의 비밀 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and shoulder-length dark brown hair with soft wispy bangs, wearing a cream oversized knit sweater, smiling softly while writing a short line on a small yellow note with a pen in her right hand at the kitchen table, a layered glass jar beside her, cozy modern Korean apartment with warm wood tones, cinematic photoreal film still, soft warm light with a gentle magical golden glow, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: s5 | visuals: writing letter | clip: 10 | title: 5단계, 맨 위의 비밀 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and shoulder-length dark brown hair with soft wispy bangs, wearing a cream oversized knit sweater, smiling softly while writing a short line on a small yellow note with a pen in her right hand at the kitchen table, a layered glass jar beside her, cozy modern Korean apartment with warm wood tones, cinematic photoreal film still, soft warm light with a gentle magical golden glow, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 그리고 마지막 5단계. 이게 오늘의 핵심이에요. 처음에 말한 다섯 번째, 원래 마녀의 병에는 없던 그 한 가지예요.
 바로 두 번째 쪽지예요. 이번엔 우리 집에 들어왔으면 하는 걸 써요. 웃음, 편안한 잠, 좋은 소식, 넉넉함.
 
@@ -107,11 +107,11 @@
 <!-- section: d1b | stock: no | clip: 40 | ai: a small pretty corked glass jar with layers of white salt, red beans and green herbs standing on a wooden shelf right beside an apartment front door, soft daylight, cinematic photoreal film still, soft warm light with a gentle magical atmosphere, shallow depth of field, subtle film grain, no people, no text, no letters -->
 첫 번째는 보이게 두기예요. 현관 옆 선반이나 신발장 위처럼, 집에 들어올 때 눈에 들어오는 자리에 둬요. 예쁜 병을 골랐다면 이쪽이 딱이에요. 현관에 작은 소품 하나 둔 것처럼 보이거든요.
 
-<!-- section: d1c | visuals: potted plant | clip: 8 | ai: a small corked glass jar with layered salt, red beans and herbs half-buried in the soil of a leafy potted plant in an apartment entryway, soft daylight, cinematic photoreal film still, soft warm light with a gentle magical atmosphere, shallow depth of field, subtle film grain, no people, no text, no letters -->
+<!-- section: d1c | visuals: houseplant leaves | clip: 8 | ai: a small corked glass jar with layered salt, red beans and herbs half-buried in the soil of a leafy potted plant in an apartment entryway, soft daylight, cinematic photoreal film still, soft warm light with a gentle magical atmosphere, shallow depth of field, subtle film grain, no people, no text, no letters -->
 두 번째는 숨겨 두기예요. 옛날 사람들이 문지방 아래 몰래 묻었던 것처럼요. 신발장 안쪽 구석에 넣어 두거나, 현관 근처에 화분이 있다면 흙에 반쯤 묻어 둬요. 옛날 방식이랑 제일 비슷해요.
 어느 쪽이든, 아이나 반려동물 손이 닿지 않고 떨어질 걱정 없는 곳이면 돼요.
 
-<!-- section: u1 | visuals: sunlight room | title: 이렇게 써 보세요 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and shoulder-length dark brown hair with soft wispy bangs, wearing a cream oversized knit sweater, walking in through her front door and glancing at a small layered glass jar on the entryway shelf with a warm smile, cozy modern Korean apartment with warm wood tones, cinematic photoreal film still, soft warm light with a gentle magical golden glow, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
+<!-- section: u1 | stock: no | clip: 40 | title: 이렇게 써 보세요 | ai: @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and shoulder-length dark brown hair with soft wispy bangs, wearing a cream oversized knit sweater, walking in through her front door and glancing at a small layered glass jar on the entryway shelf with a warm smile, cozy modern Korean apartment with warm wood tones, cinematic photoreal film still, soft warm light with a gentle magical golden glow, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters; @woman the strikingly beautiful Korean woman in her late twenties with clear luminous skin, soft gentle eyes and shoulder-length dark brown hair with soft wispy bangs, wearing a cream oversized knit sweater, crouching by an open wooden shoe cabinet in the entryway, smiling softly at a small layered glass jar tucked inside, cozy modern Korean apartment with warm wood tones, cinematic photoreal film still, soft warm light with a gentle magical golden glow, shallow depth of field, subtle film grain, anatomically correct, exactly two arms and two hands, natural hands, no text, no letters -->
 병을 두고 나면, 사실 할 일은 거의 없어요.
 보이게 뒀다면, 현관을 지나갈 때 한 번씩 병에 눈으로 인사해 주세요.
 숨겨 뒀다면, 현관문을 열고 들어올 때 속으로 한 번만 떠올려 주세요. 우리 집 문지기, 잘 있지?

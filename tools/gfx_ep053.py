@@ -466,7 +466,7 @@ def m_cards(c, t):
     for k, it in enumerate(items):
         cx = BW * (k + .5) / n
         cy = BH * .52
-        t0 = .5 + k * 1.2
+        t0 = [float(x) for x in E("CFT").split(",")][k] if E("CFT") else .5 + k * 1.2
         ph = min(1, max(0, (t - t0) / .5))
         sx = abs(math.cos(ph * math.pi))
         front = ph < .5
@@ -480,7 +480,7 @@ def m_cards(c, t):
             sz = c.fit(it, 54, cw - 50, GAE)
             c.text((cx, cy + ch_ * .30), it, sz * sx, col=INK, f=GAE)
             if k == 0:
-                prog = min(1, max(0, (t - t0 - .6) / 3.0))
+                prog = min(1, max(0, (t - t0 - .6) / float(E("CTM", 3.0))))
                 r = 70 * sx
                 c.ell(cx, cy, r, outline=(200, 190, 175, 255), w=8)
                 arc = [(cx + r * math.cos(-math.pi / 2 + 6.283 * q), cy + r * math.sin(-math.pi / 2 + 6.283 * q)) for q in np.linspace(0, prog, 60)]
@@ -548,7 +548,9 @@ def draw_jar(c, cx, cy, jw, jh, n_full, frac_last, labels=None, lab_alpha=None, 
         hh = jh * hfrac * fr
         ya = ybot - hh
         xa, xb = x0 + 18, x1 - 18
-        if nm in ("note1", "note2"):
+        if nm in ("note1", "note2") and hh < 10:
+            pass
+        elif nm in ("note1", "note2"):
             w_ = (xb - xa) * .62
             c.rrect(cx - w_ / 2, ya + 4, cx + w_ / 2, ybot - 2, 6, fill=col)
             c.d.line([c.P(cx - w_ / 2 + 10, (ya + ybot) / 2), c.P(cx + w_ / 2 - 10, (ya + ybot) / 2)], fill=(200, 170, 120, 255), width=2 * SS)
@@ -763,7 +765,42 @@ def m_words(c, t):
     c.text((BW / 2, BH * .06), E("WT", "우리 집에 들이고 싶은 것"), 56, col=LIGHT, f=GAE, alpha=ease(t / .4))
 
 
-MODES = {"museum": m_museum, "trap": m_trap, "blueprint": m_blueprint, "battery": m_battery, "map": m_map, "cards": m_cards,
+def m_prison(c, t):
+    """curse trapped inside the bottle among pins; lid clicks shut with a padlock"""
+    cx, cy = BW / 2, BH * .68
+    bw_, bh_ = (380, 420) if VERT else (420, 440)
+    x0, y0 = cx - bw_ / 2, cy - bh_ / 2
+    c.rrect(x0, y0, x0 + bw_, y0 + bh_, 60, fill=(200, 225, 235, 60), outline=(225, 240, 250, 255), w=6)
+    rnd = random.Random(4)
+    pins = []
+    for k in range(14):
+        px = rnd.uniform(x0 + 50, x0 + bw_ - 50); py = rnd.uniform(y0 + 120, y0 + bh_ - 40)
+        ang = rnd.uniform(-1.2, 1.2)
+        pins.append((px, py, ang))
+        L_ = 70
+        c.d.line([c.P(px, py), c.P(px + L_ * math.sin(ang), py - L_ * math.cos(ang))], fill=(170, 170, 180, 255), width=4 * SS)
+        c.ell(px + L_ * math.sin(ang), py - L_ * math.cos(ang), 6, fill=(200, 80, 80, 255))
+    # curse blob bouncing inside
+    ent = ease(t / 1.0)
+    bx = cx + (bw_ * .32) * math.sin(t * 2.3) * ent
+    by = (y0 - 200) * (1 - ent) + (cy + (bh_ * .25) * math.sin(t * 3.1)) * ent
+    r = 34
+    c.ell(bx, by, r, fill=PURP)
+    c.ell(bx - 10, by - 6, 6, fill=(255, 255, 255, 255)); c.ell(bx + 10, by - 6, 6, fill=(255, 255, 255, 255))
+    if t > 1.6 and int(t * 3) % 2 == 0:
+        c.text((bx + 60, by - 50), "콕!", 40, col=(255, 210, 120, 255), f=GAE)
+    # lid closes
+    lf = ease((t - 1.2) / .4)
+    ly = y0 - 80 - 120 * (1 - lf)
+    c.rrect(cx - bw_ * .3, ly, cx + bw_ * .3, ly + 76, 16, fill=(170, 125, 80, 255))
+    if lf >= 1:
+        g = pop((t - 1.7) / .3)
+        c.rrect(cx - 30 * g, ly - 50 * g, cx + 30 * g, ly + 10 * g, 8, fill=GOLD)
+        c.d.arc([*c.P(cx - 20 * g, ly - 86 * g), *c.P(cx + 20 * g, ly - 34 * g)], 180, 360, fill=GOLD, width=int(8 * g * SS))
+    c.text((BW / 2, BH * .05), E("PRT", "들어가면 못 나와요"), 58, col=GOLD, f=GAE, alpha=ease((t - .3) / .4))
+
+
+MODES = {"prison": m_prison, "museum": m_museum, "trap": m_trap, "blueprint": m_blueprint, "battery": m_battery, "map": m_map, "cards": m_cards,
          "receipt": m_receipt, "jar": m_jar, "jarsum": m_jarsum, "swap": m_swap, "note": m_note, "convert": m_convert,
          "choice": m_choice, "calendar": m_calendar, "words": m_words}
 

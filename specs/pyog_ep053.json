@@ -1112,7 +1112,7 @@
   "id": "pyog_ep053",
   "script": "pyog/ep053_witchbottle.md",
   "seed": 531,
-  "status": "ready-ep053-fix2",
+  "status": "ready-ep053-fix3",
   "voice_id": "Korean_IntellectualMan",
   "speed": 1.14,
   "preview": false,
@@ -1240,9 +1240,7 @@
   "voice_only": false,
   "cap_lead": 0.1,
   "own_first": [
-    "s4",
-    "s5",
-    "d1c"
+    "s5"
   ],
   "title_in_section": true,
   "short_focus": {

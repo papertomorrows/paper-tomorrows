@@ -684,7 +684,7 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
                     mixed.append(group[j])
         sec["clips"] = mixed
         sec["n_base"] = len(mixed)
-        sec["special"] = list(reuse) + list(own)  # the episode's own pictures, in script order
+        sec["special"] = (list(own) + list(reuse)) if sec["name"] in spec.get("own_first", []) else (list(reuse) + list(own))  # the episode's own pictures, in script order
         clip_files += sec["clips"]
         sec["stock_ids"] = picked_ids
         for k in range(need - len(picked)):  # not enough stock: calm AI image instead

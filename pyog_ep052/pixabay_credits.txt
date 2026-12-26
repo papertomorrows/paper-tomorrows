@@ -1,0 +1,31 @@
+h1: https://pixabay.com/videos/id-8625/
+h2: https://pixabay.com/videos/id-111281/, https://pixabay.com/videos/id-115930/, https://pixabay.com/videos/id-56285/
+t1: 
+t1b: https://pixabay.com/videos/id-107242/, https://pixabay.com/videos/id-100584/
+w1: https://pixabay.com/videos/id-21549/
+w2: https://pixabay.com/videos/id-275633/, https://pixabay.com/videos/id-199001/
+w2b: 
+w3: https://pixabay.com/videos/id-90875/
+w3b: 
+s1: https://pixabay.com/videos/id-10813/
+s1b: 
+s1c: 
+s2: 
+s2b: 
+s3: 
+s3a: 
+s3b: https://pixabay.com/videos/id-137009/
+s3c: 
+s4: https://pixabay.com/videos/id-249590/, https://pixabay.com/videos/id-128010/
+s4b: 
+s4c: 
+s5: https://pixabay.com/videos/id-3612/, https://pixabay.com/videos/id-150540/, https://pixabay.com/videos/id-140379/
+s5b: 
+s5c: 
+s5d: https://pixabay.com/videos/id-189813/, https://pixabay.com/videos/id-227567/, https://pixabay.com/videos/id-203449/
+u1: 
+u1b: 
+r1: 
+r1b: 
+e1: https://pixabay.com/videos/id-169443/
+e1b: 

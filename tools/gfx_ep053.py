@@ -598,10 +598,10 @@ def m_jarsum(c, t):
     """summary: all five layers, numbered labels pop one by one. env: JST timings"""
     labs = L("JLB", "막고 싶은 쪽지 = 미끼|굵은 소금 = 감옥|팥 = 액막이|허브 = 좋은 향|들이고 싶은 쪽지")
     ts = [float(x) for x in E("JST", "0.8,1.8,2.8,3.8,4.8").split(",")]
-    jw, jh = (300, 560) if VERT else (340, 620)
-    cx, cy = BW * (.30 if not VERT else .26), BH * .55
+    jw, jh = (300, 560) if VERT else (340 * float(E("JSC", 1)), 620 * float(E("JSC", 1)))
+    cx, cy = BW * (.30 if not VERT else .26), BH * (.55 if VERT else float(E("JCY", .55)))
     la = [ease((t - x) / .4) for x in ts]
-    draw_jar(c, cx, cy, jw, jh, 5, 1, labels=labs, lab_alpha=la, nums=True)
+    draw_jar(c, cx, cy, jw, jh, 5, 1, labels=labs, lab_alpha=la, nums=E("JNUM", "1") == "1")
     c.text((BW / 2, BH * .05), E("JT", "아래에서 위로, 층층이"), 58, col=GOLD, f=GAE, alpha=ease(t / .4))
 
 
@@ -651,7 +651,7 @@ def m_note(c, t):
     if fold < .3:
         for k, ln in enumerate(lines):
             y = y0 + 150 + k * (ph - 200) / max(1, len(lines))
-            c.text((cx, y), ln, c.fit(ln, 76, pw - 80), col=INK, frac=ease((t - .5 - k * 1.1) / .8) * 1.01, alpha=1 - fold * 3)
+            c.text((cx, y), ln, c.fit(ln, 76, pw - 80), col=INK, frac=ease((t - float(E("NOD", .5)) - k * float(E("NOG", 1.1))) / .8) * 1.01, alpha=1 - fold * 3)
     else:
         c.d.line([c.P(x0 + 20, y0 + hh / 2), c.P(x1 - 20, y0 + hh / 2)], fill=(200, 170, 120, 255), width=3 * SS)
     if E("NOT"):

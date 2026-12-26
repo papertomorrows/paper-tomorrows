@@ -679,7 +679,7 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
         stock = [("video", f) for f in picked]
         mixed = []
         for j in range(max(len(own), len(stock), len(reuse))):  # alternate reused shots, own images, stock
-            for group in (reuse, own, stock):
+            for group in ((own, reuse, stock) if sec["name"] in spec.get("own_first", []) else (reuse, own, stock)):
                 if j < len(group):
                     mixed.append(group[j])
         sec["clips"] = mixed
@@ -855,9 +855,27 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
                      f"[bg][fg]overlay=(W-w)/2:0,setsar=1,eq=contrast=1.03:saturation=1.05,{fade},format=yuv420p[v]",
                      "-map", "[v]", "-frames:v", str(fr), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
                      str(out)])
+            elif kind == "vimage" and f.name.startswith("sm_") and \
+                    spec.get("short_focus", {}).get(":".join(f.name.split("_")[1:3]), {}).get("fit"):
+                # vertical image shown larger than full height with a blurred copy behind, so face and
+                # hands (what the narration talks about) are both in frame
+                fo = spec["short_focus"][":".join(f.name.split("_")[1:3])]
+                fh = int(H / float(fo["fit"])) // 2 * 2
+                y0, y1 = fo.get("y", [0.5, 0.5])
+                run(["ffmpeg", "-y", "-loop", "1", "-i", str(f), "-filter_complex",
+                     f"[0:v]fps={FPS},split[a][b];"
+                     f"[a]scale={W}:{H}:force_original_aspect_ratio=increase,crop={W}:{H},boxblur=40:4,"
+                     f"eq=brightness=-0.14:saturation=0.85[bg];"
+                     f"[b]scale=-2:{fh},crop=iw:{H}:0:'(ih-{H})*({y0:.3f}+({y1 - y0:.3f})*t/{D})'[fg];"
+                     f"[bg][fg]overlay=(W-w)/2:0,setsar=1,eq=contrast=1.03:saturation=1.05,{fade},format=yuv420p[v]",
+                     "-map", "[v]", "-frames:v", str(fr), "-c:v", "libx264", "-preset", "veryfast", "-crf", "20",
+                     str(out)])
             elif kind == "vimage":  # vertical image from a short: full width, slow pan up or down
                 c0, r0 = float(spec.get("short_crop_y", 0.45)), float(spec.get("short_pan", 0.5))
                 y0, y1 = (c0 - r0 / 2, c0 + r0 / 2) if i % 2 else (c0 + r0 / 2, c0 - r0 / 2)
+                fo = spec.get("short_focus", {}).get(":".join(f.name.split("_")[1:3])) if f.name.startswith("sm_") else None
+                if fo and fo.get("y"):
+                    y0, y1 = fo["y"]
                 run(["ffmpeg", "-y", "-loop", "1", "-i", str(f), "-vf",
                      f"scale={W}:-2,setsar=1,fps={FPS},crop={W}:{H}:0:'(ih-{H})*({y0:.3f}+({y1 - y0:.3f})*t/{D})',"
                      f"eq=contrast=1.03:saturation=1.05,{fade},format=yuv420p",
@@ -921,11 +939,12 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
     for si, sec in enumerate(sections):
         if sec["title"]:
             a0 = 0.0 if si == 0 else sections[si - 1]["end"]
-            ass.append(f"Dialogue: 1,{ass_time(a0 + 0.2)},{ass_time(a0 + 3.6)},Chap,,0,0,0,,"
+            t_end = a0 + 3.6 if not spec.get("title_in_section") else max(a0 + 1.4, min(a0 + 3.6, sec["end"] - 0.3))
+            ass.append(f"Dialogue: 1,{ass_time(a0 + 0.2)},{ass_time(t_end)},Chap,,0,0,0,,"
                        f"{{\\pos({W // 2},{H // 2})\\fad(500,600)}}{sec['title']}")
             kick = spec.get("kicker_text", "PLAY YOUR OWN GAME" if spec.get("brand_mark", True) else "")
             if kick:
-                ass.append(f"Dialogue: 1,{ass_time(a0 + 0.2)},{ass_time(a0 + 3.6)},Kick,,0,0,0,,"
+                ass.append(f"Dialogue: 1,{ass_time(a0 + 0.2)},{ass_time(t_end)},Kick,,0,0,0,,"
                            f"{{\\pos({W // 2},{H // 2 - 105})\\fad(500,600)}}{kick}")
     if spec.get("label"):
         ass.append(f"Dialogue: 2,{ass_time(0)},{ass_time(float(spec.get('label_seconds', 4)))},Mark,,0,0,0,,"

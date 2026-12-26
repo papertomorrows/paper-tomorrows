@@ -2,7 +2,7 @@
   "brand_mark": true,
   "mark_text": "당신만의 게임",
   "kicker_text": "당신만의 게임",
-  "music": "outputs/shorts/pyog_sh148_jar/music.mp3",
+  "music": "outputs/music/ep053_mix.mp3",
   "captions": true,
   "min_luma": 28,
   "sentence_gap": 0.5,
@@ -1112,10 +1112,10 @@
   "id": "pyog_ep053",
   "script": "pyog/ep053_witchbottle.md",
   "seed": 531,
-  "status": "done-ep053",
+  "status": "ready-ep053-fix2-preview",
   "voice_id": "Korean_IntellectualMan",
   "speed": 1.14,
-  "preview": false,
+  "preview": true,
   "preview_chars": true,
   "max_ai_fallbacks": 6,
   "kb_variety": true,
@@ -1215,6 +1215,16 @@
     ],
     "u1": [
       "outputs/shorts/pyog_sh148_jar/img_03.jpg"
+    ],
+    "s4": [
+      "outputs/shorts/pyog_sh149_patjuk/img_01.jpg",
+      "outputs/shorts/pyog_sh149_patjuk/img_02.jpg"
+    ],
+    "s5": [
+      "outputs/gfx/ep053_note5.mp4"
+    ],
+    "d1c": [
+      "outputs/shorts/pyog_sh149_patjuk/img_04.jpg"
     ]
   },
   "say": {
@@ -1228,5 +1238,78 @@
   "spoken_clean": true,
   "voice_check": true,
   "voice_only": false,
-  "cap_lead": 0.1
+  "cap_lead": 0.1,
+  "own_first": [
+    "s4",
+    "s5",
+    "d1c"
+  ],
+  "title_in_section": true,
+  "short_focus": {
+    "h2:1": {
+      "y": [
+        0.6,
+        0.72
+      ]
+    },
+    "w3:0": {
+      "fit": 0.6,
+      "y": [
+        0.65,
+        0.85
+      ]
+    },
+    "w3:1": {
+      "y": [
+        0.48,
+        0.6
+      ]
+    },
+    "s2:0": {
+      "fit": 0.6,
+      "y": [
+        0.72,
+        0.85
+      ]
+    },
+    "s3:0": {
+      "fit": 0.6,
+      "y": [
+        0.55,
+        0.7
+      ]
+    },
+    "s4:0": {
+      "y": [
+        0.6,
+        0.5
+      ]
+    },
+    "s4:1": {
+      "y": [
+        0.82,
+        0.95
+      ]
+    },
+    "d1:0": {
+      "fit": 0.6,
+      "y": [
+        0.45,
+        0.55
+      ]
+    },
+    "d1b:0": {
+      "fit": 0.6,
+      "y": [
+        0.42,
+        0.32
+      ]
+    },
+    "d1c:0": {
+      "y": [
+        0.72,
+        0.6
+      ]
+    }
+  }
 }

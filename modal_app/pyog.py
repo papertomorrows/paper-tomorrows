@@ -346,6 +346,8 @@ def produce(spec: dict, script_md: str, music: bytes) -> dict:
         vcheck = voice_check_report(chunks, names, trs, silences)
         print("STEP " + vcheck.split("\n")[0])
         if spec.get("voice_only"):
+            vcheck += "\n\nDURATIONS (section chunk_seconds)\n" + "\n".join(
+                f"{sec['name']} " + " ".join(f"{c['d']:.2f}" for c in sec["chunks"]) for sec in sections)
             return {"voicecheck": vcheck}
 
     def split_times(c, flags=None):

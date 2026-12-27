@@ -26,7 +26,7 @@
   "id": "pyog_ep054",
   "script": "pyog/ep054_dreampouch.md",
   "seed": 541,
-  "status": "ready-ep054-fix1",
+  "status": "ready-ep054-fix2",
   "voice_id": "Korean_IntellectualMan",
   "speed": 1.14,
   "preview": false,
@@ -1285,6 +1285,13 @@
       "y": [
         0.18,
         0.3
+      ]
+    },
+    "s4:0": {
+      "fit": 0.6,
+      "y": [
+        0.5,
+        0.62
       ]
     }
   },

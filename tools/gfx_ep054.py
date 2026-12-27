@@ -729,8 +729,8 @@ def m_bar3(c, t):
     """two bars: awake vs woke after 1 min of sleep onset; x3 stamp. env B3A, B3B"""
     la, lb = E("B3A", "계속 깨어 있던 사람"), E("B3B", "잠이 막 들었다 깬 사람")
     title(c, t, "B3T", "숨은 답을 찾을 확률")
-    base = BH * .80
-    unit = BH * (.16 if VERT else .17)
+    base = BH * (.80 if VERT else .70)
+    unit = BH * (.16 if VERT else .15)
     xs = (BW * .28, BW * .72)
     g1, g2 = ease((t - .5) / .8), ease((t - 1.3) / 1.3)
     bw = 200 if VERT else 240

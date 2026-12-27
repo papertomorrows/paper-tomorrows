@@ -1,0 +1,160 @@
+{
+  "id": "pyog_sh150_pouch",
+  "status": "ready-ep054",
+  "hook": "베개 밑에|이 주머니 하나",
+  "hook_size": 88,
+  "hook_hi": 1,
+  "gap": 0.3,
+  "line_vis": [
+    0,
+    1,
+    2,
+    [
+      3,
+      4
+    ],
+    5,
+    [
+      6,
+      7
+    ],
+    8,
+    [
+      9,
+      10
+    ]
+  ],
+  "cap_pause": 0.45,
+  "min_tempo": 0.93,
+  "cap_lead": 0.1,
+  "visuals": [
+    "img_00.jpg",
+    "img_01.jpg",
+    "gfx_drop.mp4",
+    "img_02.jpg",
+    "gfx_pouch.mp4",
+    "gfx_qflip.mp4",
+    "gfx_fold.mp4",
+    "img_03.jpg",
+    "gfx_breath.mp4",
+    "img_04.jpg",
+    "gfx_order.mp4"
+  ],
+  "assets": {
+    "style": "Cinematic photoreal film still, a strikingly beautiful original fictional Korean woman in her mid twenties with clear luminous skin, soft gentle eyes, long straight black hair falling loose past her shoulders, wearing a soft lavender knit cardigan over a cream top, cozy modern Korean bedroom with warm wood tones and white bedding, warm bedside lamp light mixed with a soft dreamy blue moonlight glow, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, her face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+    "size": [
+      1080,
+      1920
+    ],
+    "animate": [],
+    "music_seconds": 180,
+    "voices": [
+      {
+        "name": "l00",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "베개 밑에 이 주머니 하나만 두고 자 보세요. 고민의 답이, 꿈으로 찾아올 수 있어요.",
+        "caption": "베개 밑에 이 주머니 하나만 두고 자 보세요. 고민의 답이, 꿈으로 찾아올 수 있어요."
+      },
+      {
+        "name": "l01",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "이천 년도 더 전 그리스 사람들은, 답을 얻으려고 일부러 신전에 잠을 자러 갔어요.",
+        "caption": "2,000년도 더 전 그리스 사람들은, 답을 얻으려고 일부러 신전에 잠을 자러 갔어요."
+      },
+      {
+        "name": "l02",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "준비물은 작은 천 주머니, 말린 쑥 한 줌, 쪽지 한 장, 그리고 수첩 하나예요.",
+        "caption": "준비물은 작은 천 주머니, 말린 쑥 한 줌, 쪽지 한 장, 그리고 수첩 하나예요."
+      },
+      {
+        "name": "l03",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "주머니에 쑥을 넣어요. 쑥차 티백을 통째로 넣어도 돼요. 쑥은 옛날부터, 꿈을 생생하게 해 준다고 믿었던 풀이에요.",
+        "caption": "주머니에 쑥을 넣어요. 쑥차 티백을 통째로 넣어도 돼요. 쑥은 옛날부터, 꿈을 생생하게 해 준다고 믿었던 풀이에요."
+      },
+      {
+        "name": "l04",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "쪽지에는 고민 하나를 질문으로 적어요. 왜 나는 안 될까가 아니라, 어떻게 하면 될까로요.",
+        "caption": "쪽지에는 고민 하나를 질문으로 적어요. '왜 나는 안 될까'가 아니라, '어떻게 하면 될까'로요."
+      },
+      {
+        "name": "l05",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "쪽지를 접어서 주머니에 넣고, 입구를 꼭 묶어서 베개 밑에 넣어요.",
+        "caption": "쪽지를 접어서 주머니에 넣고, 입구를 꼭 묶어서 베개 밑에 넣어요."
+      },
+      {
+        "name": "l06",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "불을 끄면 질문을 마음속으로 세 번 말하고, 그다음엔 내려놓고 편하게 잠들어요.",
+        "caption": "불을 끄면 질문을 마음속으로 세 번 말하고, 그다음엔 내려놓고 편하게 잠들어요."
+      },
+      {
+        "name": "l07",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "아침엔 휴대폰보다 먼저, 떠오른 걸 수첩에 적어요. 여러분은 주머니에 어떤 질문을 넣을 거예요? 댓글로 남겨 주세요.",
+        "caption": "아침엔 휴대폰보다 먼저, 떠오른 걸 수첩에 적어요. 여러분은 주머니에 어떤 질문을 넣을 거예요? 댓글로 남겨 주세요."
+      }
+    ],
+    "images": [
+      {
+        "prompt": "She sits on her bed under a warm bedside lamp at night, holding a small cream linen drawstring pouch in both hands near her chest, looking at it with a calm hopeful smile."
+      },
+      {
+        "plain": true,
+        "prompt": "Ancient Greek white marble temple columns under a deep starry night sky, soft silver moonlight and drifting low mist between the columns, a sacred quiet place of sleep and dreams. Cinematic photoreal film still, soft dreamy light with a gentle magical atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "ref": 0,
+        "prompt": "Close view of her filling a small cream linen drawstring pouch with dried green mugwort leaves taken from a small ceramic bowl on a wooden bedside table, her face visible above, smiling softly, both hands natural."
+      },
+      {
+        "ref": 0,
+        "prompt": "She kneels on her bed and gently tucks the small cream linen drawstring pouch under her white pillow with one hand, a peaceful smile, bedside lamp glow at night."
+      },
+      {
+        "ref": 0,
+        "prompt": "In soft early morning sunlight through sheer curtains she sits up in bed writing in a small notebook with a pen, her smartphone lying face down on the bedside table, a thoughtful little smile."
+      },
+      {
+        "ref": 0,
+        "prompt": "She lies asleep on her back in bed with her eyes closed and a gentle relaxed face, the blanket pulled up to her chest, soft blue moonlight across the white pillow, very peaceful."
+      },
+      {
+        "plain": true,
+        "prompt": "Dreamlike glowing fragments of soft light, tiny stars and faint translucent shapes floating and slowly connecting with thin threads of light in a dark indigo space above a softly lit bed, ethereal hypnagogic mood. Cinematic photoreal film still, soft dreamy light with a gentle magical atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "ref": 0,
+        "prompt": "At night under a warm bedside lamp she sits cross-legged on her bed writing one short line on a small square of paper with a pen, deep in thought, a soft smile."
+      }
+    ],
+    "music": "Gentle cozy bedtime lullaby, soft felt piano playing a simple tender melody, delicate music box and warm string pad, intimate comforting and quietly magical, slow 66 bpm, high quality studio recording, smooth and consistent, spacious for spoken narration, no vocals, no drums, no percussion"
+  }
+}

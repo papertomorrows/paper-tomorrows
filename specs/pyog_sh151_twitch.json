@@ -1,0 +1,114 @@
+{
+  "id": "pyog_sh151_twitch",
+  "status": "ready-ep054",
+  "hook": "잠들 때 몸이|움찔하는 순간",
+  "hook_size": 88,
+  "hook_hi": 1,
+  "gap": 0.3,
+  "line_vis": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "cap_pause": 0.45,
+  "min_tempo": 0.93,
+  "cap_lead": 0.1,
+  "visuals": [
+    "img_00.jpg",
+    "gfx_stairs.mp4",
+    "gfx_guard.mp4",
+    "gfx_doze.mp4",
+    "img_01.jpg",
+    "gfx_edison.mp4",
+    "gfx_bar3.mp4",
+    "img_02.jpg"
+  ],
+  "assets": {
+    "size": [
+      1080,
+      1920
+    ],
+    "animate": [],
+    "music_seconds": 180,
+    "voices": [
+      {
+        "name": "l00",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "잠들다가, 어디서 떨어지는 느낌에 몸이 움찔한 적 있죠?",
+        "caption": "잠들다가, 어디서 떨어지는 느낌에 몸이 움찔한 적 있죠?"
+      },
+      {
+        "name": "l01",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그 순간은 깨어 있는 것도, 깊이 잠든 것도 아닌, 반쯤 꿈속에 있는 시간이에요.",
+        "caption": "그 순간은 깨어 있는 것도, 깊이 잠든 것도 아닌, 반쯤 꿈속에 있는 시간이에요."
+      },
+      {
+        "name": "l02",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "낮 동안 우리 머릿속엔 문지기가 있어요. 새로운 생각이 나올 때마다, 그건 말이 안 된다며 막아서죠.",
+        "caption": "낮 동안 우리 머릿속엔 문지기가 있어요. 새로운 생각이 나올 때마다, 그건 말이 안 된다며 막아서죠."
+      },
+      {
+        "name": "l03",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그런데 잠이 막 들려는 순간, 이 문지기가 꾸벅꾸벅 졸아요.",
+        "caption": "그런데 잠이 막 들려는 순간, 이 문지기가 꾸벅꾸벅 졸아요."
+      },
+      {
+        "name": "l04",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그 틈에 마음 깊은 곳의 기억과 느낌들이 빠져나와, 처음 보는 방식으로 이어져요. 잠들다가 답이 툭 떠오르는 게, 바로 이런 순간이에요.",
+        "caption": "그 틈에 마음 깊은 곳의 기억과 느낌들이 빠져나와, 처음 보는 방식으로 이어져요. 잠들다가 답이 툭 떠오르는 게, 바로 이런 순간이에요."
+      },
+      {
+        "name": "l05",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "발명가 에디슨은 이 순간을 잡으려고, 쇠구슬을 쥐고 졸았대요. 구슬이 떨어지는 소리에 깨서, 떠오른 생각을 적었죠.",
+        "caption": "발명가 에디슨은 이 순간을 잡으려고, 쇠구슬을 쥐고 졸았대요. 구슬이 떨어지는 소리에 깨서, 떠오른 생각을 적었죠."
+      },
+      {
+        "name": "l06",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "실제로 실험해 보니, 잠이 막 드는 순간을 일 분만 지나고 깨어나도, 숨은 답을 찾을 확률이 세 배나 높았어요.",
+        "caption": "실제로 실험해 보니, 잠이 막 드는 순간을 1분만 지나고 깨어나도, 숨은 답을 찾을 확률이 3배나 높았어요."
+      },
+      {
+        "name": "l07",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "고민 하나를 질문으로 품고 잠들어 보세요. 여러분은 오늘 어떤 질문을 품고 잘 거예요? 댓글로 남겨 주세요.",
+        "caption": "고민 하나를 질문으로 품고 잠들어 보세요. 여러분은 오늘 어떤 질문을 품고 잘 거예요? 댓글로 남겨 주세요."
+      }
+    ],
+    "music": "Dreamy hypnagogic ambient, slow evolving warm synth pads, soft harp arpeggios and distant twinkling celesta, the floating weightless feeling of drifting into sleep, curious calm and gently mysterious, 60 bpm, high quality studio recording, smooth and consistent, spacious for spoken narration, no vocals, no drums, no percussion"
+  }
+}

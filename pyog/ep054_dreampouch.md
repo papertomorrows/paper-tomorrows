@@ -35,6 +35,8 @@
 
 <!-- section: p1 | stock: no | clip: 40 | title: 준비물 | ai: a neat flat lay on a wooden bedside table at night: a small cream linen drawstring pouch, a small ceramic bowl of dried green mugwort leaves, a tiny sprig of dried lavender, a small square of blank paper and a small closed notebook with a pen, warm lamp light, cinematic photoreal film still, soft dreamy light with a gentle magical atmosphere, shallow depth of field, subtle film grain, no people, no text, no letters -->
 준비물은 네 가지예요.
+
+<!-- section: p1b | stock: no | clip: 40 -->
 하나, 손바닥만 한 천 주머니. 다이소 같은 곳에서 파는 작은 복주머니면 충분해요. 이왕이면 마음에 드는 예쁜 걸로요.
 둘, 말린 쑥 한 줌. 쑥차 티백이 있다면, 뜯지 말고 통째로 넣어도 돼요. 라벤더가 있으면 조금 섞어도 좋아요. 말린 라벤더가 없으면, 라벤더 오일을 주머니 겉에 한 방울 떨어뜨려도 되고요.
 셋, 질문을 적을 작은 쪽지 한 장. 이름은, 질문 쪽지예요.
@@ -91,7 +93,7 @@
 <!-- section: s5c | stock: no | clip: 40 | ai: a small cream linen drawstring pouch resting on a white pillow in soft golden early morning sunlight through sheer curtains, a small open notebook and pen beside it on the bed, cinematic photoreal film still, soft dreamy light with a gentle magical atmosphere, shallow depth of field, subtle film grain, no people, no text, no letters -->
 꿈 주머니와 질문 쪽지는 그대로 두고, 같은 질문으로 사흘 정도 이어서 해 보세요. 답은 첫날 올 수도 있고, 며칠 걸릴 수도 있거든요.
 사흘 뒤에 수첩을 쭉 읽어 보면, 자꾸 반복해서 나오는 장면이나 낱말이 보이기도 해요. 그게 꿈이 보내 준 답의 실마리예요.
-새로운 고민이 생기면, 주머니를 열고 질문 쪽지만 바꿔 넣으면 돼요.
+새로운 고민이 생기면, 주머니를 열고 질문 쪽지만 바꿔 주면 돼요.
 
 <!-- section: r1 | stock: no | clip: 40 | title: 정리 -->
 그럼 꿈 주머니 의식, 한 번에 정리해 볼게요.

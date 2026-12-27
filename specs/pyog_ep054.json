@@ -26,7 +26,7 @@
   "id": "pyog_ep054",
   "script": "pyog/ep054_dreampouch.md",
   "seed": 541,
-  "status": "ready-ep054-voice2",
+  "status": "ready-ep054-r1",
   "voice_id": "Korean_IntellectualMan",
   "speed": 1.14,
   "preview": false,
@@ -51,7 +51,7 @@
   "short_pan": 0.2,
   "spoken_clean": true,
   "voice_check": true,
-  "voice_only": true,
+  "voice_only": false,
   "cap_lead": 0.1,
   "title_in_section": true,
   "ban_ids": [
@@ -1139,5 +1139,154 @@
     388543,
     389491,
     389512
-  ]
+  ],
+  "short_media": {
+    "h1": [
+      "outputs/shorts/pyog_sh150_pouch/img_00.jpg",
+      "outputs/gfx/ep054_moon.mp4"
+    ],
+    "h2": [
+      "outputs/shorts/pyog_sh150_pouch/img_01.jpg"
+    ],
+    "h3": [
+      "outputs/gfx/ep054_drop.mp4",
+      "outputs/shorts/pyog_sh150_pouch/img_03.jpg"
+    ],
+    "e1": [
+      "outputs/shorts/pyog_sh150_pouch/img_05.jpg",
+      "outputs/gfx/ep054_edison.mp4"
+    ],
+    "e2": [
+      "outputs/gfx/ep054_bar3.mp4"
+    ],
+    "w2": [
+      "outputs/gfx/ep054_guard.mp4"
+    ],
+    "w3": [
+      "outputs/gfx/ep054_stairs.mp4"
+    ],
+    "w4": [
+      "outputs/gfx/ep054_doze.mp4",
+      "outputs/shorts/pyog_sh150_pouch/img_06.jpg"
+    ],
+    "w5": [
+      "outputs/gfx/ep054_game.mp4"
+    ],
+    "w6": [
+      "outputs/gfx/ep054_grip.mp4"
+    ],
+    "p1b": [
+      "outputs/gfx/ep054_check.mp4"
+    ],
+    "s1": [
+      "outputs/shorts/pyog_sh150_pouch/img_02.jpg",
+      "outputs/gfx/ep054_pouch.mp4"
+    ],
+    "s1b": [
+      "outputs/gfx/ep054_herb.mp4"
+    ],
+    "s2": [
+      "outputs/gfx/ep054_strike.mp4"
+    ],
+    "s2b": [
+      "outputs/gfx/ep054_clocks.mp4"
+    ],
+    "s2c": [
+      "outputs/gfx/ep054_head.mp4"
+    ],
+    "s3": [
+      "outputs/shorts/pyog_sh150_pouch/img_07.jpg"
+    ],
+    "s3b": [
+      "outputs/gfx/ep054_qflip.mp4"
+    ],
+    "s3c": [
+      "outputs/gfx/ep054_fold.mp4"
+    ],
+    "s4": [
+      "outputs/shorts/pyog_sh150_pouch/img_03.jpg",
+      "outputs/gfx/ep054_pillow.mp4"
+    ],
+    "s4b": [
+      "outputs/gfx/ep054_breath.mp4"
+    ],
+    "s4c": [
+      "outputs/gfx/ep054_grip2.mp4",
+      "outputs/gfx/ep054_polaroid.mp4",
+      "outputs/shorts/pyog_sh150_pouch/img_05.jpg"
+    ],
+    "s5": [
+      "outputs/shorts/pyog_sh150_pouch/img_04.jpg",
+      "outputs/gfx/ep054_order.mp4"
+    ],
+    "s5b": [
+      "outputs/gfx/ep054_fade.mp4"
+    ],
+    "s5c": [
+      "outputs/gfx/ep054_pages.mp4"
+    ],
+    "r1": [
+      "outputs/shorts/pyog_sh150_pouch/img_00.jpg"
+    ],
+    "r1b": [
+      "outputs/gfx/ep054_path.mp4"
+    ],
+    "e9": [
+      "outputs/gfx/ep054_clock24.mp4"
+    ]
+  },
+  "own_first": [
+    "s2",
+    "s5c"
+  ],
+  "short_focus": {
+    "h3:1": {
+      "fit": 0.6,
+      "y": [
+        0.5,
+        0.62
+      ]
+    },
+    "s1:0": {
+      "fit": 0.6,
+      "y": [
+        0.55,
+        0.7
+      ]
+    },
+    "s3:0": {
+      "fit": 0.6,
+      "y": [
+        0.38,
+        0.55
+      ]
+    },
+    "s5:0": {
+      "fit": 0.6,
+      "y": [
+        0.32,
+        0.48
+      ]
+    },
+    "r1:0": {
+      "fit": 0.6,
+      "y": [
+        0.38,
+        0.52
+      ]
+    },
+    "s4c:2": {
+      "y": [
+        0.15,
+        0.3
+      ]
+    },
+    "e1:0": {
+      "y": [
+        0.18,
+        0.3
+      ]
+    }
+  },
+  "key_lines": []
 }

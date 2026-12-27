@@ -485,10 +485,10 @@ def m_qflip(c, t):
     qa, qb = L("QA", "왜 나는 안 될까?"), L("QB", "어떻게 하면 될까?")
     t0, gap = float(E("QT0", "1.2")), float(E("QG", "3.0"))
     n = len(qa)
-    cw = 820 if VERT else 900
-    ch = 170 if n > 1 else 220
+    cw = 820 if VERT else 1300
+    ch = (170 if n == 2 else 140) if n > 1 else 220
     for k in range(n):
-        cy = BH * ((.5 if n == 1 else (.30 + .42 * k)))
+        cy = BH * (.5 if n == 1 else ((.30 + .42 * k) if n == 2 else (.17 + .33 * k)))
         app = ease((t - .2 - (k * gap if n > 1 else 0)) / .4)
         if app <= 0:
             continue
@@ -637,7 +637,7 @@ def m_guard(c, t):
         bx = -120 + (gx - 330 - (-120)) * go
         by = BH * (.16 + .13 * k)
         fall = ease((tk - 1.4) / .6)
-        bubble(c, bx + 100, by + fall * 400, idea, 38, a=1 - fall)
+        bubble(c, bx + 100, by + fall * 400, idea, 38 if VERT else 50, a=1 - fall)
         if tk > .8:
             stamp(c, bx + 100, by + fall * 400, st, 30, (tk - .8) / .35, rot=-10 + 6 * k, a=1 - fall)
 
@@ -780,7 +780,7 @@ def m_game(c, t):
         for (u, v) in sh:
             c.rrect(bx + u * 46, by + v * 46, bx + u * 46 + 42, by + v * 46 + 42, 6, fill=A(cols[k % 4], a))
     # eyelid
-    ew = 380 if VERT else 460
+    ew = 380 if VERT else 640
     c.d.arc([*c.P(cx - ew / 2, cy - 120), *c.P(cx + ew / 2, cy + 120)], 20, 160, fill=(240, 230, 220, 255), width=10 * SS)
     for q in range(7):
         an = math.radians(30 + q * 20)
@@ -795,13 +795,18 @@ def m_game(c, t):
 
 def m_grip(c, t):
     """squeeze the question and the gatekeeper wakes; set it down gently and he dozes again"""
+    if E("GPO") == "2":
+        t = t + 2.8
     title(c, t, "GPT", "")
-    s = .8 if VERT else 1.0
+    s = .8 if VERT else 1.7
     if VERT:
         L1, L2 = (BW / 2, BH * .26), (BW / 2, BH * .72)
     else:
         L1, L2 = (BW * .27, BH * .55), (BW * .73, BH * .55)
     a1, a2 = ease((t - .3) / .4), ease((t - 3.0) / .4)
+    if E("GPO") == "2":
+        a1, a2 = 0, ease((t - 3.0) / .4)
+        L2 = (BW / 2, BH * .5)
     if a1 > 0:
         x, y = L1
         sq = .5 + .5 * math.sin(t * 8) if t < 2.6 else 1
@@ -810,7 +815,7 @@ def m_grip(c, t):
         for q in range(4):
             c.d.line([c.P(x - 200 * s + q * 30 * s, y - 40 * s), c.P(x - 200 * s + q * 30 * s, y + 10 * s)], fill=A((200, 160, 130, 255), a1), width=int(4 * SS))
         guard(c, x + 110 * s, y - 20 * s, .75 * s, sleep=0, a=a1, alarm=ease((t - 1.2) / .4))
-        c.text((x, y + 190 * s), E("GPA", "꽉 붙잡으면"), 44, col=A(RED, a1), f=GAE)
+        c.text((x, y + 190 * s), E("GPA", "꽉 붙잡으면"), 56, col=A(RED, a1), f=GAE)
     if a2 > 0:
         x, y = L2
         c.rrect(x - 240 * s, y + 20 * s, x - 60 * s, y + 70 * s, 26 * s, fill=A((246, 214, 182, 255), a2))
@@ -820,7 +825,7 @@ def m_grip(c, t):
         if t > 4.2:
             zz = (t * .5) % 1
             c.text((x + 170 * s + zz * 40, y - 160 * s - zz * 80), "Z", 40, col=WHITE, f=GAE, alpha=(1 - zz) * a2)
-        c.text((x, y + 190 * s), E("GPB", "살짝 놓아두면"), 44, col=A(MINT, a2), f=GAE)
+        c.text((x, y + 190 * s), E("GPB", "살짝 놓아두면"), 56, col=A(MINT, a2), f=GAE)
 
 
 def m_check(c, t):
@@ -838,12 +843,12 @@ def m_check(c, t):
         y = py0 + 110 + k * (ph - 160) / len(items)
         c.d.line([c.P(px + 30, y + 46), c.P(px + pw - 30, y + 46)], fill=(200, 215, 235, 255), width=2 * SS)
         c.rrect(px + 120, y - 26, px + 172, y + 26, 8, outline=INK, w=4)
-        tk = t - t0 - k * gap
+        tk = t - (T("CKX", "0")[k] if E("CKX") else t0 + k * gap)
         if tk > 0:
             mark(c, "v", px + 146, y, 24, ease(tk / .4), RED, w=8, seed=k)
         c.text((px + 200, y), it, c.fit(it, 50, pw - 240, GAE), col=INK, f=GAE, anchor="lm", alpha=ease((t - .2 - k * .15) / .3))
     for k, tp in enumerate(tips):
-        tk = t - t0 - len(items) * gap - .3 - k * .7
+        tk = t - (T("CKY", "0")[k] if E("CKY") else t0 + len(items) * gap + .3 + k * .7)
         if tk <= 0:
             continue
         sw = 360 if VERT else 420
@@ -877,7 +882,7 @@ def m_herb(c, t):
         ly = sy - (sy - stem_top) * (u + .06) / max(.01, gro) * gro
         side = 1 if k % 2 else -1
         ic_leaf(c, sx + side * 50, ly, .9 - .07 * k, 1, (-0.5 if side > 0 else math.pi + .5))
-    tx = x0 + (cw * .55 if not VERT else cw * .5)
+    tx = x0 + (cw * .46 if not VERT else cw * .5)
     al = ease((t - 1.6) / .5)
     if VERT:
         c.text((tx, y0 + 80), E("HBN", "쑥"), 90, col=A(INK, al), f=GAE)
@@ -887,7 +892,7 @@ def m_herb(c, t):
         c.text((tx, y0 + 140), E("HBN", "쑥"), 110, col=A(INK, al), f=GAE, anchor="lm")
         c.text((tx, y0 + 260), E("HBS", "영국의 옛 풍습"), 46, col=A((140, 110, 70, 255), al), f=GAE, anchor="lm")
         for k, ln in enumerate(L("HBX", "베개 속에 넣고 자면|꿈이 생생해지고|아침에 더 잘 기억난다")):
-            c.text((tx, y0 + 380 + k * 80), ln, 46, col=A(INK, ease((t - 2.2 - k * .5) / .4)), f=GAE, anchor="lm")
+            c.text((tx, y0 + 370 + k * 76), ln, 36, col=A(INK, ease((t - 2.2 - k * .5) / .4)), f=GAE, anchor="lm")
 
 
 def m_head(c, t):
@@ -898,6 +903,8 @@ def m_head(c, t):
     R = 230 if not VERT else 170
     calm = ease((t - 3.6) / 1.0)
     hcol = (int(200 - 60 * calm), int(160 + 30 * calm), int(150 + 80 * calm), 255)
+    c.rrect(hx - R * 1.3, hy + R * .75, hx + R * 1.3, hy + R * 1.9, R * .6, fill=(70, 66, 80, 255))
+    c.rrect(hx - R * .35, hy + R * .6, hx + R * .35, hy + R * 1.1, 20, fill=(70, 66, 80, 255))
     c.ell(hx, hy, R, fill=(70, 66, 80, 255))
     c.ell(hx, hy, R - 18, fill=(hcol[0] // 3, hcol[1] // 3, hcol[2] // 3, 255))
     glow(c, hx, hy, R * .8, hcol, .35)
@@ -911,9 +918,9 @@ def m_head(c, t):
         y = hy + (R * .45) * math.sin(an)
         tx_, ty_ = nx + (0), ny - 90 * s + k * 34 * s
         X, Y = x + (tx_ - x) * fly, y + (ty_ - y) * fly
-        sz = 34 * (1 - .4 * fly)
+        sz = 46 * (1 - .45 * fly)
         c.text((X, Y), it, sz, col=WHITE if fly < 1 else INK, f=GAE)
-    c.text((hx, hy + R + 60), E("HDA", "빙빙 도는 할 일") if calm < .5 else E("HDB", "휴, 비었다"), 44, col=WHITE, f=GAE)
+    c.text((hx, hy + R * 2.15), E("HDA", "빙빙 도는 할 일") if calm < .5 else E("HDB", "휴, 비었다"), 44, col=WHITE, f=GAE)
 
 
 def m_strike(c, t):
@@ -968,7 +975,7 @@ def m_clocks(c, t):
         c.rrect(x + r * .4, y - r - 40, x + r * .4 + 200, y - r + 30, 30, fill=A((140, 120, 210, 255), q))
         c.text((x + r * .4 + 100, y - r - 5), "잠듦 zz", 36, col=WHITE, f=GAE, alpha=q)
     if t > 3.9:
-        stamp(c, BW / 2, BH * (.53 if VERT else .88), E("CLS", "평균 9분 더 빨리"), 46, (t - 3.9) / .4, col=GOLD, rot=-4)
+        stamp(c, BW / 2, BH * (.53 if VERT else .20), E("CLS", "평균 9분 더 빨리"), 46, (t - 3.9) / .4, col=GOLD, rot=-4)
 
 
 def m_pillow(c, t):
@@ -1056,12 +1063,12 @@ def m_pages(c, t):
     if VERT:
         pw, ph = 300, 520
     else:
-        pw, ph = 460, 600
+        pw, ph = 460, 560
     gapx = (BW - n * pw) / (n + 1)
     hits = []
     for k, pg in enumerate(pages):
         x0 = gapx + k * (pw + gapx)
-        y0 = BH * .14
+        y0 = BH * .06
         a = ease((t - .2 - k * .35) / .4)
         fast_shadow(c, x0, y0, x0 + pw, y0 + ph, r=10, a=int(90 * a))
         c.rrect(x0, y0, x0 + pw, y0 + ph, 10, fill=A(PAPER, a))

@@ -1,9 +1,8 @@
-voice check: 4/16 lines flagged
+voice check: 3/16 lines flagged
 
-!! pyog_sh150_pouch l00 match=1.000
-  SAY: 베개 밑에 이 주머니 하나만 두고 자 보세요. 고민의 답이, 꿈으로 찾아올 수 있어요.
-  HEARD: 베개 밑에 이 주머니 하나만 두고 자 보세요 고민의 답이 꿈으로 찾아올 수 있어요
-  PAUSE 0.47s between [밑에] and [주머니]
+ok pyog_sh150_pouch l00 match=1.000
+  SAY: 베개 밑에, 이 주머니 하나만 두고 자 보세요. 고민의 답이, 꿈으로 찾아올 수 있어요.
+  HEARD: 베개 밑에 이 주머니 하나만 두고 자 보세요. 고민의 답이 꿈으로 찾아올 수 있어요.
 
 !! pyog_sh150_pouch l01 match=0.909
   SAY: 이천 년도 더 전 그리스 사람들은, 답을 얻으려고 일부러 신전에 잠을 자러 갔어요.

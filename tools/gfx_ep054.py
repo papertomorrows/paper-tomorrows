@@ -430,7 +430,7 @@ def m_drop(c, t):
     c.d.rectangle([*c.P(-20, ty), *c.P(BW + 20, ty + 16)], fill=(120, 86, 58, 255))
     cols = 2 if VERT and n > 3 else n
     for k in range(n):
-        tk = t - t0 - k * gap
+        tk = t - (T("DRX", "0")[k] if E("DRX") else t0 + k * gap)
         if tk <= 0:
             continue
         r_, q = divmod(k, cols)
@@ -486,13 +486,13 @@ def m_qflip(c, t):
     t0, gap = float(E("QT0", "1.2")), float(E("QG", "3.0"))
     n = len(qa)
     cw = 820 if VERT else 1300
-    ch = (170 if n == 2 else 140) if n > 1 else 220
+    ch = (170 if n == 2 else 120) if n > 1 else 220
     for k in range(n):
-        cy = BH * (.5 if n == 1 else ((.30 + .42 * k) if n == 2 else (.17 + .33 * k)))
-        app = ease((t - .2 - (k * gap if n > 1 else 0)) / .4)
+        cy = BH * (.5 if n == 1 else ((.30 + .42 * k) if n == 2 else (.13 + .27 * k)))
+        app = ease((t - (T("QAX", "0")[k] if E("QAX") else .2 + (k * gap if n > 1 else 0))) / .4)
         if app <= 0:
             continue
-        ft = t - t0 - k * gap
+        ft = t - (T("QTX", "0")[k] if E("QTX") else t0 + k * gap)
         ph = min(1, max(0, ft / .7))
         sx = abs(math.cos(ph * math.pi))
         front = ph < .5
@@ -625,10 +625,11 @@ def m_guard(c, t):
     title(c, t, "GDT", "머릿속 문지기")
     dx = BW * (.68 if VERT else .72)
     dw, dh = (220, 420) if VERT else (240, 520)
-    dy = BH * .92 - dh
+    base = BH * (.92 if VERT else .84)
+    dy = base - dh
     door(c, dx, dy, dw, dh, 0)
     gx = dx - (110 if VERT else 150)
-    guard(c, gx, BH * .92 - 175, 1.0 if VERT else 1.15)
+    guard(c, gx, base - 195, 1.0 if VERT else 1.15)
     for k, idea in enumerate(ideas):
         tk = t - .5 - k * 1.5
         if tk < 0:
@@ -648,15 +649,16 @@ def m_doze(c, t):
     title(c, t, "DZT", "문지기가 조는 순간")
     dx = BW * (.68 if VERT else .72)
     dw, dh = (220, 420) if VERT else (240, 520)
-    dy = BH * .92 - dh
+    base = BH * (.92 if VERT else .84)
+    dy = base - dh
     op = ease((t - 1.6) / 1.0)
     door(c, dx, dy, dw, dh, op)
     gx = dx - (110 if VERT else 150)
-    guard(c, gx, BH * .92 - 175, 1.0 if VERT else 1.15, sleep=ease((t - .3) / .8))
+    guard(c, gx, base - 195, 1.0 if VERT else 1.15, sleep=ease((t - .3) / .8))
     for q in range(3):
         zz = (t * .5 + q * .33) % 1
         if t > .8:
-            c.text((gx + 60 + zz * 60, BH * .92 - 300 - zz * 160), "Z", 44 + q * 10, col=WHITE, f=GAE, alpha=(1 - zz) * .9)
+            c.text((gx + 60 + zz * 60, base - 320 - zz * 160), "Z", 44 + q * 10, col=WHITE, f=GAE, alpha=(1 - zz) * .9)
     pts = []
     rnd = random.Random(9)
     for k, lb in enumerate(labs):
@@ -802,11 +804,11 @@ def m_grip(c, t):
     if VERT:
         L1, L2 = (BW / 2, BH * .26), (BW / 2, BH * .72)
     else:
-        L1, L2 = (BW * .27, BH * .55), (BW * .73, BH * .55)
+        L1, L2 = (BW * .27, BH * .40), (BW * .73, BH * .40)
     a1, a2 = ease((t - .3) / .4), ease((t - 3.0) / .4)
     if E("GPO") == "2":
         a1, a2 = 0, ease((t - 3.0) / .4)
-        L2 = (BW / 2, BH * .5)
+        L2 = (BW / 2, BH * (.5 if VERT else .40))
     if a1 > 0:
         x, y = L1
         sq = .5 + .5 * math.sin(t * 8) if t < 2.6 else 1
@@ -898,9 +900,9 @@ def m_herb(c, t):
 def m_head(c, t):
     """worries swirl in a head, then fly onto a notebook; the head calms. env HDL items"""
     items = L("HDL", "은행 가기|엄마한테 전화|택배 보내기|보고서 마감")
-    hx, hy = (BW * .32, BH * .48) if not VERT else (BW * .5, BH * .30)
-    nx, ny = (BW * .76, BH * .52) if not VERT else (BW * .5, BH * .78)
-    R = 230 if not VERT else 170
+    hx, hy = (BW * .32, BH * .36) if not VERT else (BW * .5, BH * .30)
+    nx, ny = (BW * .76, BH * .45) if not VERT else (BW * .5, BH * .78)
+    R = 190 if not VERT else 170
     calm = ease((t - 3.6) / 1.0)
     hcol = (int(200 - 60 * calm), int(160 + 30 * calm), int(150 + 80 * calm), 255)
     c.rrect(hx - R * 1.3, hy + R * .75, hx + R * 1.3, hy + R * 1.9, R * .6, fill=(70, 66, 80, 255))
@@ -962,7 +964,7 @@ def m_clocks(c, t):
     if VERT:
         p = [(BW / 2, BH * .32), (BW / 2, BH * .74)]
     else:
-        p = [(BW * .28, BH * .52), (BW * .72, BH * .52)]
+        p = [(BW * .28, BH * .45), (BW * .72, BH * .45)]
     run = min(1, max(0, (t - .6) / 3.0))
     total = [30, 21]
     for k in range(2):
@@ -988,10 +990,14 @@ def m_pillow(c, t):
     pu = ease((t - .4) / .8)
     pc = (px0 + px1) / 2
     ic_pouch(c, pc, base - 40 + (1 - pu) * 260, .55 if VERT else .7, a=pu)
-    hx, hy = pc, base - 220
-    c.ell(hx, hy, 110, fill=(60, 56, 70, 255))
-    c.rrect(hx + 60, hy - 30, BW + 60, hy + 130, 60, fill=(60, 56, 70, 255))
-    c.rrect(hx + 120, hy + 10, BW + 60, base - 10, 40, fill=(150, 170, 220, 255))
+    hx, hy = pc - 40, base - 205
+    c.rrect(hx + 40, hy - 10, BW + 60, base - 30, 70, fill=(170, 150, 220, 255))
+    c.ell(hx, hy, 95, fill=(246, 214, 182, 255))
+    c.d.chord([*c.P(hx - 100, hy - 100), *c.P(hx + 100, hy + 100)], 150, 330, fill=(50, 44, 52, 255))
+    c.d.arc([*c.P(hx - 40, hy + 5), *c.P(hx - 4, hy + 30)], 0, 180, fill=INK, width=4 * SS)
+    for q in range(3):
+        zz = (t * .5 + q * .33) % 1
+        c.text((hx + 60 + zz * 50, hy - 140 - zz * 90), "z", 40, col=WHITE, f=GAE, alpha=1 - zz)
     for k in range(4):
         u = ((t * .5 + k * .25) % 1)
         if t < 1.3:
@@ -1100,7 +1106,7 @@ def m_path(c, t):
         col = (int(40 + 200 * u), int(46 + 150 * u), int(96 + 40 * u), 90)
         c.rrect(BW * u - 60, -40, BW * u + 60, BH + 40, 0, fill=col)
     ic_moon(c, 90, 90, 46, bg=(60, 60, 110, 255))
-    ic_sun(c, BW - 90, 90, 44, a=ease((t - t0 - (n - 1) * gap) / .6))
+    ic_sun(c, BW - 90, 90, 44, a=ease((t - (T("PTX", "0")[-1] if E("PTX") else t0 + (n - 1) * gap)) / .6))
     pts = []
     for k in range(n):
         u = (k + .5) / n
@@ -1109,7 +1115,7 @@ def m_path(c, t):
         pts.append((x, y))
     c.line([(-20, pts[0][1] + 40)] + pts + [(BW + 20, pts[-1][1] - 40)], col=(255, 255, 255, 80), w=10, seed=2)
     for k, (x, y) in enumerate(pts):
-        tk = t - t0 - k * gap
+        tk = t - (T("PTX", "0")[k] if E("PTX") else t0 + k * gap)
         on = ease(tk / .4)
         glow(c, x, y, 90, GOLD, .6 * on)
         c.ell(x, y, 44, fill=GOLD if on > .5 else (90, 90, 110, 255))

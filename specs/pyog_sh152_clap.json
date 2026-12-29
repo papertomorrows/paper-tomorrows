@@ -1,6 +1,6 @@
 {
   "id": "pyog_sh152_clap",
-  "status": "done-ep055",
+  "status": "ready-ep055-revoice",
   "hook_size": 88,
   "hook_hi": 1,
   "gap": 0.3,
@@ -57,7 +57,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "집에 들어서면 왠지 답답한 날 있죠? 그럼 방 구석에서 이걸 해 보세요.",
-        "caption": "집에 들어서면 왠지 답답한 날 있죠? 그럼 방 구석에서 이걸 해 보세요."
+        "caption": "집에 들어서면 왠지 답답한 날 있죠? 그럼 방 구석에서 이걸 해 보세요.",
+        "skip": true
       },
       {
         "name": "l01",
@@ -66,7 +67,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "기운은 방 한가운데보다 구석에 잘 고여요. 밖에서 따라온 피로와 걱정도, 결국 구석으로 모이거든요.",
-        "caption": "기운은 방 한가운데보다 구석에 잘 고여요. 밖에서 따라온 피로와 걱정도, 결국 구석으로 모이거든요."
+        "caption": "기운은 방 한가운데보다 구석에 잘 고여요. 밖에서 따라온 피로와 걱정도, 결국 구석으로 모이거든요.",
+        "skip": true
       },
       {
         "name": "l02",
@@ -75,7 +77,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "방법은 간단해요. 아침에 창문부터 열어요.",
-        "caption": "방법은 간단해요. 아침에 창문부터 열어요."
+        "caption": "방법은 간단해요. 아침에 창문부터 열어요.",
+        "skip": true
       },
       {
         "name": "l03",
@@ -84,7 +87,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "그리고 방 귀퉁이마다 서서, 위쪽 구석을 향해 손뼉을 세 번씩 크게 쳐요. 짝, 짝, 짝.",
-        "caption": "그리고 방 귀퉁이마다 서서, 위쪽 구석을 향해 손뼉을 세 번씩 크게 쳐요. 짝, 짝, 짝."
+        "caption": "그리고 방 귀퉁이마다 서서, 위쪽 구석을 향해 손뼉을 세 번씩 크게 쳐요. 짝, 짝, 짝.",
+        "skip": true
       },
       {
         "name": "l04",
@@ -93,7 +97,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "치다 보면 소리가 맑게 울리는 구석이 있고, 둔하게 퍼지는 구석이 있어요. 둔한 곳에서는 소리가 맑아질 때까지 몇 번 더 쳐 주세요.",
-        "caption": "치다 보면 소리가 맑게 울리는 구석이 있고, 둔하게 퍼지는 구석이 있어요. 둔한 곳에서는 소리가 맑아질 때까지 몇 번 더 쳐 주세요."
+        "caption": "치다 보면 소리가 맑게 울리는 구석이 있고, 둔하게 퍼지는 구석이 있어요. 둔한 곳에서는 소리가 맑아질 때까지 몇 번 더 쳐 주세요.",
+        "skip": true
       },
       {
         "name": "l05",
@@ -101,8 +106,8 @@
         "voice_id": "Korean_IntellectualMan",
         "speed": 1.15,
         "lang": "Korean",
-        "text": "네 귀퉁이를 다 돌았으면, 깨워진 기운이 창문으로 빠져나간다고 생각하면서 잠깐 서 있어요.",
-        "caption": "네 귀퉁이를 다 돌았으면, 깨워진 기운이 창문으로 빠져나간다고 생각하면서 잠깐 서 있어요."
+        "text": "귀퉁이를 다 돌았으면, 깨워진 기운이 창문으로 빠져나간다고 생각하면서 잠깐 서 있어요.",
+        "caption": "귀퉁이를 다 돌았으면, 깨워진 기운이 창문으로 빠져나간다고 생각하면서 잠깐 서 있어요."
       },
       {
         "name": "l06",
@@ -111,7 +116,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "일본 신사에서도 참배할 때 손뼉을 쳐요. 손뼉 소리에는 나쁜 기운을 쫓는 힘이 있다고 여겨 왔거든요.",
-        "caption": "일본 신사에서도 참배할 때 손뼉을 쳐요. 손뼉 소리에는 나쁜 기운을 쫓는 힘이 있다고 여겨 왔거든요."
+        "caption": "일본 신사에서도 참배할 때 손뼉을 쳐요. 손뼉 소리에는 나쁜 기운을 쫓는 힘이 있다고 여겨 왔거든요.",
+        "skip": true
       },
       {
         "name": "l07",
@@ -120,10 +126,11 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "여러분 집에서 소리가 제일 둔한 곳은 어디였어요? 댓글로 알려 주세요.",
-        "caption": "여러분 집에서 소리가 제일 둔한 곳은 어디였어요? 댓글로 알려 주세요."
+        "caption": "여러분 집에서 소리가 제일 둔한 곳은 어디였어요? 댓글로 알려 주세요.",
+        "skip": true
       }
     ],
-    "images": [
+    "_images": [
       {
         "prompt": "She stands in her bright sunny living room in the morning wearing a soft oatmeal knit sweater, smiling warmly at the camera, relaxed and refreshed, hands resting naturally at her sides."
       },
@@ -228,6 +235,6 @@
         "prompt": "Two open windows on opposite walls of a bright airy Korean living room in the morning, sheer white curtains blowing inward with the breeze, sunlight streaming across a light oak floor, fresh and clean. Cinematic photoreal film still, soft warm natural light, calm cozy atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
       }
     ],
-    "music": "Bright warm acoustic guitar fingerpicking a gentle lilting melody that grows and varies across phrases, light glockenspiel sparkles, soft warm string pad, fresh clean morning feeling like sunlight through an open window, cozy hopeful and comforting, major key, 84 bpm, high quality studio recording, natural dynamics, spacious for spoken narration, no vocals, no drums, no heavy percussion, not dark, not eerie, not mysterious, not sad"
+    "_music": "Bright warm acoustic guitar fingerpicking a gentle lilting melody that grows and varies across phrases, light glockenspiel sparkles, soft warm string pad, fresh clean morning feeling like sunlight through an open window, cozy hopeful and comforting, major key, 84 bpm, high quality studio recording, natural dynamics, spacious for spoken narration, no vocals, no drums, no heavy percussion, not dark, not eerie, not mysterious, not sad"
   }
 }

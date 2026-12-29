@@ -620,7 +620,7 @@ def person(c, x, y, s, col=(232, 222, 210, 255), a=1.0, glowa=0.0):
 def body_geo():
     if VERT:
         return BW * .40, BH * .62, .82
-    return BW * .38, BH * .62, 1.1
+    return BW * .38, BH * .66, 1.0
 
 
 def showerhead(c, x, y, s, a=1.0, on=1.0, t=0.0):

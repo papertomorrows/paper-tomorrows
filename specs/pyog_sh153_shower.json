@@ -1,6 +1,6 @@
 {
   "id": "pyog_sh153_shower",
-  "status": "ready-ep055",
+  "status": "ready-ep055-revoice",
   "hook_size": 88,
   "hook_hi": 1,
   "gap": 0.3,
@@ -54,7 +54,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "샤워할 때 꼭, 정수리부터 물을 맞아 보세요.",
-        "caption": "샤워할 때 꼭, 정수리부터 물을 맞아 보세요."
+        "caption": "샤워할 때 꼭, 정수리부터 물을 맞아 보세요.",
+        "skip": true
       },
       {
         "name": "l01",
@@ -63,7 +64,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "밖에 있는 동안 쌓인 무거운 기운을, 물로 씻어 내리는 방법이에요.",
-        "caption": "밖에 있는 동안 쌓인 무거운 기운을, 물로 씻어 내리는 방법이에요."
+        "caption": "밖에 있는 동안 쌓인 무거운 기운을, 물로 씻어 내리는 방법이에요.",
+        "skip": true
       },
       {
         "name": "l02",
@@ -72,7 +74,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "물은 기분 좋게 따뜻하게 맞추고, 고개를 살짝 숙여서 머리 꼭대기부터 물을 맞아요.",
-        "caption": "물은 기분 좋게 따뜻하게 맞추고, 고개를 살짝 숙여서 머리 꼭대기부터 물을 맞아요."
+        "caption": "물은 기분 좋게 따뜻하게 맞추고, 고개를 살짝 숙여서 머리 꼭대기부터 물을 맞아요.",
+        "skip": true
       },
       {
         "name": "l03",
@@ -81,7 +84,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "눈을 감고, 물줄기가 정수리에서 어깨로, 등으로, 발끝까지 내려가는 걸 느껴 보세요.",
-        "caption": "눈을 감고, 물줄기가 정수리에서 어깨로, 등으로, 발끝까지 내려가는 걸 느껴 보세요."
+        "caption": "눈을 감고, 물줄기가 정수리에서 어깨로, 등으로, 발끝까지 내려가는 걸 느껴 보세요.",
+        "skip": true
       },
       {
         "name": "l04",
@@ -90,7 +94,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "물이 지나갈 때마다, 오늘 쌓인 피로와 걱정이 회색 먼지처럼 씻겨 내려간다고 상상하는 거예요.",
-        "caption": "물이 지나갈 때마다, 오늘 쌓인 피로와 걱정이 회색 먼지처럼 씻겨 내려간다고 상상하는 거예요."
+        "caption": "물이 지나갈 때마다, 오늘 쌓인 피로와 걱정이 회색 먼지처럼 씻겨 내려간다고 상상하는 거예요.",
+        "skip": true
       },
       {
         "name": "l05",
@@ -98,8 +103,8 @@
         "voice_id": "Korean_IntellectualMan",
         "speed": 1.15,
         "lang": "Korean",
-        "text": "그리고 눈을 떠서, 발밑의 물이 하수구로 빠져나가는 걸 지켜봐요. 오늘 쌓인 건, 이제 다 내려갔어요.",
-        "caption": "그리고 눈을 떠서, 발밑의 물이 하수구로 빠져나가는 걸 지켜봐요. 오늘 쌓인 건, 이제 다 내려갔어요."
+        "text": "그리고 눈을 떠서, 발밑의 물이 배수구로 빠져나가는 걸 지켜봐요. 오늘 쌓인 건, 이제 다 내려갔어요.",
+        "caption": "그리고 눈을 떠서, 발밑의 물이 배수구로 빠져나가는 걸 지켜봐요. 오늘 쌓인 건, 이제 다 내려갔어요."
       },
       {
         "name": "l06",
@@ -108,7 +113,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "마지막 삼십 초는 물을 조금 시원하게 바꿔서, 개운하게 마무리해요.",
-        "caption": "마지막 30초는 물을 조금 시원하게 바꿔서, 개운하게 마무리해요."
+        "caption": "마지막 30초는 물을 조금 시원하게 바꿔서, 개운하게 마무리해요.",
+        "skip": true
       },
       {
         "name": "l07",
@@ -117,7 +123,8 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "매일 하는 샤워가, 하루를 비워 내는 의식이 되는 거예요.",
-        "caption": "매일 하는 샤워가, 하루를 비워 내는 의식이 되는 거예요."
+        "caption": "매일 하는 샤워가, 하루를 비워 내는 의식이 되는 거예요.",
+        "skip": true
       },
       {
         "name": "l08",
@@ -126,9 +133,10 @@
         "speed": 1.15,
         "lang": "Korean",
         "text": "오늘 밤 샤워부터 해 보고, 어땠는지 댓글로 알려 주세요.",
-        "caption": "오늘 밤 샤워부터 해 보고, 어땠는지 댓글로 알려 주세요."
+        "caption": "오늘 밤 샤워부터 해 보고, 어땠는지 댓글로 알려 주세요.",
+        "skip": true
       }
     ],
-    "music": "Soft warm piano playing a flowing tender melody with gentle variation, a light cello countermelody, airy pad with a subtle shimmering water-like texture, calm cozy cleansing feeling like a warm evening bath, comforting and gently uplifting, major key, 72 bpm, high quality studio recording, natural dynamics, spacious for spoken narration, no vocals, no drums, no percussion, not dark, not eerie, not mysterious, not sad"
+    "_music": "Soft warm piano playing a flowing tender melody with gentle variation, a light cello countermelody, airy pad with a subtle shimmering water-like texture, calm cozy cleansing feeling like a warm evening bath, comforting and gently uplifting, major key, 72 bpm, high quality studio recording, natural dynamics, spacious for spoken narration, no vocals, no drums, no percussion, not dark, not eerie, not mysterious, not sad"
   }
 }

@@ -26,7 +26,7 @@
  "id": "pyog_ep055",
  "script": "pyog/ep055_energy.md",
  "seed": 551,
- "status": "ready-ep055-r1",
+ "status": "ready-ep055-r2",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -1214,7 +1214,7 @@
   "s5": [
    "outputs/shorts/pyog_sh152_clap/img_01.jpg",
    "outputs/gfx/ep055_breath.mp4",
-   "outputs/shorts/pyog_sh152_clap/img_13.jpg"
+   "outputs/shorts/pyog_sh152_clap/img_05.jpg"
   ],
   "s5b": [
    "outputs/shorts/pyog_sh152_clap/img_23.jpg",
@@ -1240,17 +1240,82 @@
    "outputs/shorts/pyog_sh152_clap/img_00.jpg"
   ],
   "r1": [
-   "outputs/shorts/pyog_sh152_clap/img_05.jpg"
+   "outputs/shorts/pyog_sh152_clap/img_13.jpg"
   ],
   "r1b": [
    "outputs/gfx/ep055_path.mp4"
   ],
   "e9": [
    "outputs/shorts/pyog_sh152_clap/img_11.jpg",
+   "outputs/shorts/pyog_sh152_clap/img_18.jpg",
+   "outputs/shorts/pyog_sh152_clap/img_00.jpg",
    "outputs/shorts/pyog_sh152_clap/img_13.jpg"
   ]
  },
  "own_first": [],
- "short_focus": {},
+ "short_focus": {
+  "t4:0": {
+   "fit": 0.6,
+   "y": [
+    0.92,
+    1.0
+   ]
+  },
+  "s1:0": {
+   "y": [
+    0.53,
+    0.6
+   ]
+  },
+  "s1b:0": {
+   "y": [
+    0.33,
+    0.42
+   ]
+  },
+  "s3:1": {
+   "y": [
+    0.58,
+    0.64
+   ]
+  },
+  "s3:3": {
+   "y": [
+    0.32,
+    0.38
+   ]
+  },
+  "s4:1": {
+   "y": [
+    0.3,
+    0.38
+   ]
+  },
+  "s4c:1": {
+   "y": [
+    0.46,
+    0.52
+   ]
+  },
+  "s4d:0": {
+   "fit": 0.5,
+   "y": [
+    0.56,
+    0.62
+   ]
+  },
+  "s5b:0": {
+   "y": [
+    0.34,
+    0.42
+   ]
+  },
+  "s5c:1": {
+   "y": [
+    0.68,
+    0.74
+   ]
+  }
+ },
  "key_lines": []
 }

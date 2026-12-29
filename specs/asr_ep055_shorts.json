@@ -1,1 +1,7 @@
-{"id": "asr_ep055_shorts", "status": "ready-asr3", "shorts": ["specs/pyog_sh153_shower.json"]}
+{
+ "id": "asr_ep055_shorts",
+ "status": "done-ep055",
+ "shorts": [
+  "specs/pyog_sh153_shower.json"
+ ]
+}

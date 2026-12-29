@@ -26,7 +26,7 @@
  "id": "pyog_ep055",
  "script": "pyog/ep055_energy.md",
  "seed": 551,
- "status": "ready-ep055-voice2",
+ "status": "ready-ep055-r1",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -50,7 +50,7 @@
  "short_pan": 0.2,
  "spoken_clean": true,
  "voice_check": true,
- "voice_only": true,
+ "voice_only": false,
  "cap_lead": 0.1,
  "title_in_section": true,
  "ban_ids": [
@@ -1148,7 +1148,7 @@
    "outputs/shorts/pyog_sh152_clap/img_08.jpg"
   ],
   "h3": [
-   "outputs/gfx/ep055_timeline_all.mp4",
+   "outputs/gfx/ep055_path_intro.mp4",
    "outputs/shorts/pyog_sh152_clap/img_00.jpg"
   ],
   "t1": [
@@ -1166,8 +1166,7 @@
    "outputs/shorts/pyog_sh152_clap/img_24.jpg"
   ],
   "s1": [
-   "outputs/shorts/pyog_sh152_clap/img_14.jpg",
-   "outputs/gfx/ep055_timeline0.mp4"
+   "outputs/shorts/pyog_sh152_clap/img_14.jpg"
   ],
   "s1b": [
    "outputs/shorts/pyog_sh152_clap/img_15.jpg",
@@ -1177,8 +1176,7 @@
    "outputs/shorts/pyog_sh152_clap/img_05.jpg"
   ],
   "s2": [
-   "outputs/shorts/pyog_sh152_clap/img_17.jpg",
-   "outputs/gfx/ep055_timeline1.mp4",
+   "outputs/shorts/pyog_sh152_clap/img_16.jpg",
    "outputs/gfx/ep055_signal.mp4"
   ],
   "s2b": [
@@ -1188,24 +1186,21 @@
    "outputs/shorts/pyog_sh152_clap/img_17.jpg"
   ],
   "s3": [
+   "outputs/shorts/pyog_sh152_clap/img_18.jpg",
    "outputs/shorts/pyog_sh152_clap/img_19.jpg",
-   "outputs/gfx/ep055_timeline2.mp4",
    "outputs/gfx/ep055_duck.mp4",
    "outputs/shorts/pyog_sh152_clap/img_20.jpg"
   ],
   "s3b": [
-   "outputs/gfx/ep055_shake.mp4",
-   "outputs/shorts/pyog_sh152_clap/img_18.jpg"
+   "outputs/gfx/ep055_shake.mp4"
   ],
   "s4": [
    "outputs/shorts/pyog_sh152_clap/img_07.jpg",
-   "outputs/gfx/ep055_timeline3.mp4",
    "outputs/shorts/pyog_sh152_clap/img_09.jpg"
   ],
   "s4b": [
    "outputs/gfx/ep055_body.mp4",
    "outputs/gfx/ep055_dust.mp4",
-   "outputs/shorts/pyog_sh152_clap/img_10.jpg",
    "outputs/gfx/ep055_drain.mp4"
   ],
   "s4c": [
@@ -1217,20 +1212,20 @@
    "outputs/gfx/ep055_foot.mp4"
   ],
   "s5": [
-   "outputs/shorts/pyog_sh152_clap/img_13.jpg",
-   "outputs/gfx/ep055_timeline4.mp4"
+   "outputs/shorts/pyog_sh152_clap/img_01.jpg",
+   "outputs/gfx/ep055_breath.mp4",
+   "outputs/shorts/pyog_sh152_clap/img_13.jpg"
   ],
   "s5b": [
-   "outputs/gfx/ep055_note.mp4",
-   "outputs/shorts/pyog_sh152_clap/img_23.jpg"
+   "outputs/shorts/pyog_sh152_clap/img_23.jpg",
+   "outputs/gfx/ep055_note.mp4"
   ],
   "s5c": [
-   "outputs/shorts/pyog_sh152_clap/img_22.jpg",
-   "outputs/gfx/ep055_cup.mp4"
+   "outputs/gfx/ep055_cup.mp4",
+   "outputs/shorts/pyog_sh152_clap/img_22.jpg"
   ],
   "s6": [
    "outputs/shorts/pyog_sh152_clap/img_03.jpg",
-   "outputs/gfx/ep055_timeline5.mp4",
    "outputs/shorts/pyog_sh152_clap/img_25.jpg",
    "outputs/gfx/ep055_wind.mp4"
   ],
@@ -1242,15 +1237,16 @@
    "outputs/gfx/ep055_clap.mp4",
    "outputs/gfx/ep055_meter.mp4",
    "outputs/gfx/ep055_roomclear.mp4",
-   "outputs/shorts/pyog_sh152_clap/img_25.jpg"
+   "outputs/shorts/pyog_sh152_clap/img_00.jpg"
   ],
   "r1": [
-   "outputs/shorts/pyog_sh152_clap/img_00.jpg",
+   "outputs/shorts/pyog_sh152_clap/img_05.jpg"
+  ],
+  "r1b": [
    "outputs/gfx/ep055_path.mp4"
   ],
   "e9": [
    "outputs/shorts/pyog_sh152_clap/img_11.jpg",
-   "outputs/gfx/ep055_timeline6.mp4",
    "outputs/shorts/pyog_sh152_clap/img_13.jpg"
   ]
  },

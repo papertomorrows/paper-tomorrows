@@ -1,0 +1,233 @@
+{
+  "id": "pyog_sh152_clap",
+  "status": "ready-ep055",
+  "hook_size": 88,
+  "hook_hi": 1,
+  "gap": 0.3,
+  "cap_pause": 0.45,
+  "min_tempo": 0.93,
+  "cap_lead": 0.1,
+  "hook": "방 구석에서|이걸 해 보세요",
+  "line_vis": [
+    [
+      0,
+      1
+    ],
+    [
+      2,
+      3
+    ],
+    4,
+    5,
+    6,
+    [
+      7,
+      8
+    ],
+    9,
+    10
+  ],
+  "visuals": [
+    "img_01.jpg",
+    "img_04.jpg",
+    "img_02.jpg",
+    "gfx_fog.mp4",
+    "img_03.jpg",
+    "gfx_clap.mp4",
+    "gfx_meter.mp4",
+    "gfx_roomclear.mp4",
+    "img_05.jpg",
+    "img_06.jpg",
+    "img_00.jpg"
+  ],
+  "seed": 552,
+  "assets": {
+    "style": "Cinematic photoreal film still, a strikingly beautiful original fictional Korean woman in her mid twenties with clear luminous skin, bright warm gentle eyes, shoulder-length softly wavy chestnut brown hair, bright airy modern Korean apartment with white walls, light oak floor and green plants, soft natural light, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, her face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+    "size": [
+      1080,
+      1920
+    ],
+    "animate": [],
+    "music_seconds": 185,
+    "voices": [
+      {
+        "name": "l00",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "집에 들어서면 왠지 답답한 날 있죠? 그럼 방 구석에서 이걸 해 보세요.",
+        "caption": "집에 들어서면 왠지 답답한 날 있죠? 그럼 방 구석에서 이걸 해 보세요."
+      },
+      {
+        "name": "l01",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "기운은 방 한가운데보다 구석에 잘 고여요. 밖에서 따라온 피로와 걱정도, 결국 구석으로 모이거든요.",
+        "caption": "기운은 방 한가운데보다 구석에 잘 고여요. 밖에서 따라온 피로와 걱정도, 결국 구석으로 모이거든요."
+      },
+      {
+        "name": "l02",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "방법은 간단해요. 아침에 창문부터 열어요.",
+        "caption": "방법은 간단해요. 아침에 창문부터 열어요."
+      },
+      {
+        "name": "l03",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "그리고 방 귀퉁이마다 서서, 위쪽 구석을 향해 손뼉을 세 번씩 크게 쳐요. 짝, 짝, 짝.",
+        "caption": "그리고 방 귀퉁이마다 서서, 위쪽 구석을 향해 손뼉을 세 번씩 크게 쳐요. 짝, 짝, 짝."
+      },
+      {
+        "name": "l04",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "치다 보면 소리가 맑게 울리는 구석이 있고, 둔하게 퍼지는 구석이 있어요. 둔한 곳에서는 소리가 맑아질 때까지 몇 번 더 쳐 주세요.",
+        "caption": "치다 보면 소리가 맑게 울리는 구석이 있고, 둔하게 퍼지는 구석이 있어요. 둔한 곳에서는 소리가 맑아질 때까지 몇 번 더 쳐 주세요."
+      },
+      {
+        "name": "l05",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "네 귀퉁이를 다 돌았으면, 깨워진 기운이 창문으로 빠져나간다고 생각하면서 잠깐 서 있어요.",
+        "caption": "네 귀퉁이를 다 돌았으면, 깨워진 기운이 창문으로 빠져나간다고 생각하면서 잠깐 서 있어요."
+      },
+      {
+        "name": "l06",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "일본 신사에서도 참배할 때 손뼉을 쳐요. 손뼉 소리에는 나쁜 기운을 쫓는 힘이 있다고 여겨 왔거든요.",
+        "caption": "일본 신사에서도 참배할 때 손뼉을 쳐요. 손뼉 소리에는 나쁜 기운을 쫓는 힘이 있다고 여겨 왔거든요."
+      },
+      {
+        "name": "l07",
+        "provider": "minimax",
+        "voice_id": "Korean_IntellectualMan",
+        "speed": 1.15,
+        "lang": "Korean",
+        "text": "여러분 집에서 소리가 제일 둔한 곳은 어디였어요? 댓글로 알려 주세요.",
+        "caption": "여러분 집에서 소리가 제일 둔한 곳은 어디였어요? 댓글로 알려 주세요."
+      }
+    ],
+    "images": [
+      {
+        "prompt": "She stands in her bright sunny living room in the morning wearing a soft oatmeal knit sweater, smiling warmly at the camera, relaxed and refreshed, hands resting naturally at her sides."
+      },
+      {
+        "ref": 0,
+        "prompt": "She slumps back on a light grey sofa in her living room in the early evening wearing a soft oatmeal knit sweater, eyes half closed, looking completely drained and tired, a tote bag dropped beside her, one arm resting on the sofa."
+      },
+      {
+        "plain": true,
+        "prompt": "The upper corner of a quiet white room where two walls meet the ceiling, a faint soft grey haze and floating dust motes gathered in the dim corner while the rest of the room is bright, gentle and calm, not scary. Cinematic photoreal film still, soft warm natural light, calm cozy atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "ref": 0,
+        "prompt": "She opens a large window wide in the morning wearing a soft oatmeal knit sweater, sheer white curtains billowing in the fresh breeze, bright sunlight on her face, gentle smile."
+      },
+      {
+        "ref": 0,
+        "prompt": "She stands in the corner of her bright living room wearing a soft oatmeal knit sweater, facing the upper corner of the room, both palms coming together in front of her chest in a single clap, focused calm expression, seen from a three quarter side angle, both hands clearly visible and natural."
+      },
+      {
+        "ref": 0,
+        "prompt": "She stands calmly in the middle of her bright room wearing a soft oatmeal knit sweater, eyes gently closed, face slightly lifted, a soft breeze moving her hair and the sheer curtains behind her, peaceful and light."
+      },
+      {
+        "plain": true,
+        "prompt": "A small traditional wooden Japanese Shinto shrine hall in a quiet green forest, a thick twisted straw rope with white paper streamers hanging at the entrance, soft morning light filtering through tall cedar trees, serene and sacred. Cinematic photoreal film still, soft warm natural light, calm cozy atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "plain": true,
+        "prompt": "Close-up of a round rain shower head pouring a soft clear stream of warm water, gentle steam rising, warm golden bathroom light, droplets sparkling, clean and soothing. Cinematic photoreal film still, soft warm natural light, calm cozy atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "ref": 0,
+        "prompt": "She comes in through her apartment front door in the evening, taking off a beige trench coat, shoulders heavy and face tired, warm entrance light, a tote bag on her arm."
+      },
+      {
+        "plain": true,
+        "prompt": "Close-up of a single woman's hand held under a soft stream of warm shower water to test the temperature, gentle steam, warm bathroom light, natural relaxed hand with five fingers. Cinematic photoreal film still, soft warm natural light, calm cozy atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "plain": true,
+        "prompt": "Close-up of clear water swirling gently down a round stainless steel shower floor drain, soft bubbles and ripples, warm light on white tiles, calm and cleansing. Cinematic photoreal film still, soft warm natural light, calm cozy atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "ref": 0,
+        "prompt": "She stands in her warm steamy bathroom wearing a thick fully covering white terry bathrobe with a white towel wrapped around her hair, fresh glowing face, eyes bright, smiling and refreshed."
+      },
+      {
+        "plain": true,
+        "prompt": "Close-up of a woman's hand turning a modern chrome shower temperature lever from warm toward cool, water stream in soft focus behind, clean bathroom light, natural relaxed hand with five fingers. Cinematic photoreal film still, soft warm natural light, calm cozy atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "ref": 0,
+        "prompt": "She sits relaxed on her bed at night wearing soft cream pajamas, warm bedside lamp light, hair dry and soft, a calm content smile, cozy white bedding."
+      },
+      {
+        "ref": 0,
+        "prompt": "At her front door in the morning she tucks a small folded white paper packet into the pocket of her beige trench coat, looking down at it with a calm small smile, both hands natural."
+      },
+      {
+        "ref": 0,
+        "prompt": "She stands at her front door in the morning wearing a beige trench coat, rubbing her palms together in front of her chest, eyes closed, calm and focused, both hands clearly visible and natural."
+      },
+      {
+        "prompt": "A crowded Korean subway car during the morning commute, tired commuters in winter coats standing close together holding straps, soft flat fluorescent light, a heavy weary atmosphere but not dark. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, generic anonymous people, no recognizable faces, no text, no letters, no signs, no watermark, no brand logos.",
+        "plain": true
+      },
+      {
+        "ref": 0,
+        "prompt": "She sits at a cafe table across from a friend whose back is to the camera, the friend sighing with a hand on her forehead, she listens with a slightly heavy worried expression, her own shoulders drooping, warm cafe light, one coffee cup each."
+      },
+      {
+        "ref": 0,
+        "prompt": "She stands outside her apartment front door in the evening wearing a beige trench coat, playfully shaking out both arms and hands loosely at her sides, laughing a little, warm hallway light, both hands natural."
+      },
+      {
+        "plain": true,
+        "prompt": "Two white ducks on a calm misty lake in the morning flapping their wings vigorously, water droplets flying, ripples spreading on the water, peaceful soft light. Cinematic photoreal film still, soft warm natural light, calm cozy atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "plain": true,
+        "prompt": "A fluffy small cream puppy vigorously shaking its whole body, fur flying out in motion, water droplets around, on a sunny wooden porch, joyful and cute. Cinematic photoreal film still, soft warm natural light, calm cozy atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "ref": 0,
+        "prompt": "She sits on a low stool in her warm bathroom wearing soft cream pajamas with the pant legs rolled up, both feet soaking in a wooden basin of warm water, a small bowl of coarse white salt beside her, relaxed smile, eyes half closed."
+      },
+      {
+        "plain": true,
+        "prompt": "A clear glass tumbler of water with a few dissolving grains of coarse salt on a wooden bedside table at night, a warm small lamp glowing beside it, cozy and quiet. Cinematic photoreal film still, soft warm natural light, calm cozy atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "ref": 0,
+        "prompt": "She sits cross-legged on her bed at night wearing soft cream pajamas under a dim warm lamp, writing one short line in a small notebook with a pen, thoughtful gentle expression, both hands natural."
+      },
+      {
+        "plain": true,
+        "prompt": "A small wooden bowl filled with coarse white sea salt crystals on a light wooden surface near a front door, soft warm light, simple and clean. Cinematic photoreal film still, soft warm natural light, calm cozy atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      },
+      {
+        "plain": true,
+        "prompt": "Two open windows on opposite walls of a bright airy Korean living room in the morning, sheer white curtains blowing inward with the breeze, sunlight streaming across a light oak floor, fresh and clean. Cinematic photoreal film still, soft warm natural light, calm cozy atmosphere, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no text, no letters, no numbers, no watermark, no brand logos."
+      }
+    ],
+    "music": "Bright warm acoustic guitar fingerpicking a gentle lilting melody that grows and varies across phrases, light glockenspiel sparkles, soft warm string pad, fresh clean morning feeling like sunlight through an open window, cozy hopeful and comforting, major key, 84 bpm, high quality studio recording, natural dynamics, spacious for spoken narration, no vocals, no drums, no heavy percussion, not dark, not eerie, not mysterious, not sad"
+  }
+}

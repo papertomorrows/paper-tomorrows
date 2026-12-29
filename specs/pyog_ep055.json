@@ -26,7 +26,7 @@
  "id": "pyog_ep055",
  "script": "pyog/ep055_energy.md",
  "seed": 551,
- "status": "ready-ep055-r2b",
+ "status": "ready-ep055-r3",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -44,7 +44,8 @@
   "1분": "일 분",
   "30초": "삼십 초",
   "5분": "오 분",
-  "10분": "십 분"
+  "10분": "십 분",
+  "족욕": "조굑"
  },
  "short_crop_y": 0.2,
  "short_pan": 0.2,
@@ -1226,6 +1227,7 @@
   ],
   "s6": [
    "outputs/shorts/pyog_sh152_clap/img_03.jpg",
+   "outputs/shorts/pyog_sh152_clap/img_22.jpg",
    "outputs/shorts/pyog_sh152_clap/img_25.jpg",
    "outputs/gfx/ep055_wind.mp4"
   ],
@@ -1268,9 +1270,10 @@
    ]
   },
   "s1b:0": {
+   "fit": 0.6,
    "y": [
-    0.33,
-    0.42
+    0.45,
+    0.55
    ]
   },
   "s3:1": {
@@ -1311,6 +1314,12 @@
    ]
   },
   "s5c:1": {
+   "y": [
+    0.68,
+    0.74
+   ]
+  },
+  "s6:1": {
    "y": [
     0.68,
     0.74

@@ -29,16 +29,16 @@
   ],
   "visuals": [
     "img_01.jpg",
-    "img_04.jpg",
+    "img_04s.jpg",
     "img_02.jpg",
     "gfx_fog.mp4",
     "img_03.jpg",
     "gfx_clap.mp4",
     "gfx_meter.mp4",
     "gfx_roomclear.mp4",
-    "img_05.jpg",
+    "img_05s.jpg",
     "img_06.jpg",
-    "img_00.jpg"
+    "img_00s.jpg"
   ],
   "seed": 552,
   "assets": {

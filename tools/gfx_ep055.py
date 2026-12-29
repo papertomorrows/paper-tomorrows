@@ -619,7 +619,7 @@ def person(c, x, y, s, col=(232, 222, 210, 255), a=1.0, glowa=0.0):
 
 def body_geo():
     if VERT:
-        return BW * .40, BH * .66, .9
+        return BW * .40, BH * .62, .82
     return BW * .38, BH * .62, 1.1
 
 

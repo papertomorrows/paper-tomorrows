@@ -1,0 +1,22 @@
+{
+  "id": "pyog_sh152_fix",
+  "status": "ready-ep055-fix",
+  "assets": {
+    "style": "Cinematic photoreal film still, a strikingly beautiful original fictional Korean woman in her mid twenties with clear luminous skin, bright warm gentle eyes, shoulder-length softly wavy chestnut brown hair, bright airy modern Korean apartment with white walls, light oak floor and green plants, soft natural light, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, her face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+    "size": [
+      1080,
+      1920
+    ],
+    "animate": [],
+    "images": [
+      {
+        "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh152_clap/img_00.jpg",
+        "prompt": "She comes in through her apartment front door in the evening, taking off a beige trench coat, shoulders slumped, eyes tired and heavy, mouth relaxed with no smile, looking worn out after a long day, warm entrance light, a tote bag on her arm."
+      },
+      {
+        "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh152_clap/img_00.jpg",
+        "prompt": "She sits at a small cafe table across from a different person, a man with short black hair seen only from behind with his back to the camera, he is sighing with his head lowered; she listens with a slightly heavy worried expression and drooping shoulders, warm cafe light, one coffee cup each."
+      }
+    ]
+  }
+}

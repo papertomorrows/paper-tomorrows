@@ -1,0 +1,1092 @@
+"""EP055 explainer graphics (energy cleansing). usage: gfx_ep055.py MODE out.(mp4|png) [seconds] [W H] [still_t]
+usage: gfx_ep052.py MODE out.(mp4|png) [seconds] [W H] [still_t]
+MODE: chalk, split, chat, jamo, sigil, soil, phone, sticky, breath2, stamp, notebook, comments
+text params come from env vars (see each mode)."""
+import math, os, random, subprocess, sys
+import numpy as np
+from PIL import Image, ImageDraw, ImageFont, ImageFilter
+
+MODE, OUT = sys.argv[1], sys.argv[2]
+SEC = float(sys.argv[3]) if len(sys.argv) > 3 else 7
+W, H = (int(sys.argv[4]), int(sys.argv[5])) if len(sys.argv) > 5 else (1080, 1920)
+STILL = [float(x) for x in sys.argv[6].split(",")] if len(sys.argv) > 6 else None
+FPS, N = 30, int(SEC * 30)
+VERT = H > W
+SS = 2
+E = os.environ.get
+FD = os.path.join(os.path.dirname(__file__), "..", "assets", "fonts")
+PEN, GAE = f"{FD}/NanumPenScript-Regular.ttf", f"{FD}/Gaegu-Bold.ttf"
+UI, UIB = f"{FD}/Pretendard-Regular.otf", f"{FD}/Pretendard-SemiBold.otf"
+INK = (43, 38, 34, 255)
+LIGHT = (246, 238, 222, 255)
+CHALK = (240, 240, 232, 255)
+CYEL = (250, 224, 120, 255)
+CPINK = (250, 160, 150, 255)
+CBLUE = (150, 205, 240, 255)
+GOLD = (255, 206, 84, 255)
+RED = (214, 92, 70, 255)
+GREY = (150, 142, 132, 255)
+PAPER = (252, 247, 236, 255)
+# content box: shorts keep clear of the hook (top) and captions (lower middle)
+if VERT:
+    BX, BY, BW, BH = 40, 460, 1000, 720
+else:
+    BX, BY, BW, BH = 120, 70, 1680, 800
+K = 1.0 if VERT else 1.25  # text scale
+
+
+def ease(x):
+    x = min(1.0, max(0.0, x))
+    return 1 - (1 - x) ** 3
+
+
+def pop(x):
+    """overshoot pop-in 0..1"""
+    x = min(1.0, max(0.0, x))
+    return 1 + 2.2 * (x - 1) ** 3 + 1.2 * (x - 1) ** 2 if x < 1 else 1.0
+
+
+_F = {}
+
+
+def font(path, size):
+    k = (path, int(size))
+    if k not in _F:
+        _F[k] = ImageFont.truetype(path, int(size))
+    return _F[k]
+
+
+def noise(w, h, seed, scale=1, amp=20):
+    rng = np.random.default_rng(seed)
+    n = rng.normal(0, 1, (max(1, h // scale), max(1, w // scale))).astype(np.float32)
+    im = Image.fromarray(((n * amp) + 128).clip(0, 255).astype(np.uint8))
+    return np.asarray(im.resize((w, h), Image.BICUBIC), np.float32) - 128
+
+
+def desk():
+    base = np.zeros((H, W, 3), np.float32) + np.array([46, 41, 37], np.float32)
+    base += noise(W, H, 7, 4)[..., None] * 0.18
+    yy, xx = np.mgrid[0:H, 0:W]
+    v = 1 - 0.30 * (((xx - W / 2) / (W / 1.3)) ** 2 + ((yy - H / 2) / (H / 1.3)) ** 2)
+    return base * v[..., None]
+
+
+def board_bg():
+    """green chalkboard; full frame in landscape, a framed panel inside the content box for shorts"""
+    base = desk()
+    if VERT:
+        x0, y0, x1, y1 = BX - 10, BY - 30, BX + BW + 10, BY + BH + 30
+    else:
+        x0, y0, x1, y1 = 0, 0, W, H
+    g = np.zeros((y1 - y0, x1 - x0, 3), np.float32) + np.array([40, 66, 54], np.float32)
+    g += noise(x1 - x0, y1 - y0, 11, 3, 24)[..., None] * 0.22
+    g += noise(x1 - x0, y1 - y0, 12, 90, 30)[..., None] * 0.16  # smudges of old chalk
+    base[y0:y1, x0:x1] = g
+    fr = 26 if not VERT else 18
+    wood = np.array([112, 78, 50], np.float32)
+    for (a, b, c_, d) in ((y0, y0 + fr, x0, x1), (y1 - fr, y1, x0, x1), (y0, y1, x0, x0 + fr), (y0, y1, x1 - fr, x1)):
+        base[a:b, c_:d] = wood + noise(d - c_, b - a, 13, 2, 18)[..., None] * .3
+    if not VERT:  # chalk tray
+        base[y1 - fr - 14:y1 - fr, x0 + fr:x1 - fr] = np.array([90, 62, 40], np.float32)
+    return base
+
+
+BGMODE = "desk"
+BG = Image.fromarray((board_bg() if BGMODE == "board" else desk()).clip(0, 255).astype(np.uint8)).convert("RGBA")
+CHALKMASK = None
+BGS = BG.resize((W * SS, H * SS)).convert("RGB")
+if BGMODE == "board":
+    m = (noise(W * SS, H * SS, 21, 1, 60) * 1.6 + 200).clip(60, 255) / 255.0
+    CHALKMASK = m.astype(np.float32)
+
+
+def wob(pts, seed, amp=2.0, step=6):
+    rnd = random.Random(seed)
+    out = []
+    for (x0, y0), (x1, y1) in zip(pts, pts[1:]):
+        L = math.hypot(x1 - x0, y1 - y0)
+        k = max(2, int(L / step))
+        for i in range(k):
+            t = i / k
+            out.append([x0 + (x1 - x0) * t, y0 + (y1 - y0) * t])
+    out.append(list(pts[-1]))
+    ph1, ph2 = rnd.uniform(0, 6), rnd.uniform(0, 6)
+    for i, p in enumerate(out):
+        p[0] += amp * math.sin(i * 0.11 + ph1) + rnd.uniform(-0.4, 0.4)
+        p[1] += amp * math.sin(i * 0.13 + ph2) + rnd.uniform(-0.4, 0.4)
+    return out
+
+
+def circ(cx, cy, r, seed=1, over=1.1, ry=None):
+    rnd = random.Random(seed)
+    a0 = rnd.uniform(0, 6.28)
+    k = 90
+    ry = ry or r * .92
+    return [(cx + r * (1 + .04 * math.sin(i * .2)) * math.cos(a0 + 6.283 * over * i / k),
+             cy + ry * (1 + .04 * math.cos(i * .17)) * math.sin(a0 + 6.283 * over * i / k)) for i in range(k + 1)]
+
+
+class Cv:
+    def __init__(s):
+        s.im = BGS.copy()
+        s.d = ImageDraw.Draw(s.im, "RGBA")
+
+    def P(s, x, y):  # content-box coords -> canvas px
+        return ((BX + x) * SS, (BY + y) * SS)
+
+    def line(s, pts, frac=1.0, col=INK, w=6, seed=0, raw=False):
+        if frac <= 0:
+            return
+        p = pts if raw else wob(pts, seed)
+        n = max(2, int(len(p) * min(1, frac)))
+        s.d.line([s.P(x, y) for x, y in p[:n]], fill=col, width=int(w * SS), joint="curve")
+
+    def text(s, xy, txt, size, col=INK, f=PEN, frac=1.0, alpha=1.0, anchor="mm", scale=1.0):
+        if frac <= 0 or alpha <= 0 or not txt:
+            return
+        sz = size * K * scale * (1.3 if f == PEN else 1)
+        ft = font(f, sz * SS)
+        k = max(0, int(round(len(txt) * min(1, frac))))
+        bb = s.d.textbbox((0, 0), txt, font=ft)
+        x, y = s.P(*xy)
+        if anchor == "mm":
+            x -= (bb[2] - bb[0]) / 2
+        elif anchor == "rm":
+            x -= (bb[2] - bb[0])
+        c = col[:3] + (int(col[3] * alpha),)
+        s.d.text((x, y), txt[:k], font=ft, fill=c, anchor="lm")
+
+    def tw(s, txt, size, f=PEN):
+        sz = size * K * (1.3 if f == PEN else 1)
+        b = s.d.textbbox((0, 0), txt, font=font(f, sz * SS))
+        return (b[2] - b[0]) / SS
+
+    def fit(s, txt, size, maxw, f=PEN):
+        while size > 18 and s.tw(txt, size, f) > maxw:
+            size -= 2
+        return size
+
+    def rrect(s, x0, y0, x1, y1, r, fill=None, outline=None, w=0):
+        s.d.rounded_rectangle([*s.P(x0, y0), *s.P(x1, y1)], int(r * SS), fill=fill, outline=outline, width=int(w * SS))
+
+    def ell(s, x, y, r, fill=None, outline=None, w=0):
+        s.d.ellipse([*s.P(x - r, y - r), *s.P(x + r, y + r)], fill=fill, outline=outline, width=int(w * SS))
+
+    def shadow(s, x0, y0, x1, y1, r=18, a=110, off=10, blur=16):
+        sh = Image.new("RGBA", s.im.size, (0, 0, 0, 0))
+        ImageDraw.Draw(sh).rounded_rectangle([*s.P(x0 + off * .4, y0 + off), *s.P(x1 + off * .4, y1 + off)], int(r * SS), fill=(0, 0, 0, a))
+        sh = sh.filter(ImageFilter.GaussianBlur(blur * SS))
+        s.im.paste(sh, (0, 0), sh)
+        s.d = ImageDraw.Draw(s.im, "RGBA")
+
+    def layer(s):
+        """sub-canvas sharing coords (for chalk texture / alpha fades)"""
+        c2 = Cv()
+        return c2
+
+    def paste(s, c2, alpha=1.0, chalk=False):
+        im = c2.im
+        if chalk or alpha < 1:
+            a = np.asarray(im.getchannel("A"), np.float32)
+            if chalk:
+                a = a * CHALKMASK
+            a *= alpha
+            im = im.copy()
+            im.putalpha(Image.fromarray(a.clip(0, 255).astype(np.uint8)))
+        s.im.paste(im, (0, 0), im)
+        s.d = ImageDraw.Draw(s.im, "RGBA")
+
+
+def mark(c, kind, x, y, r, frac, col, w=7, seed=5):
+    """hand-drawn check / cross / circle"""
+    if kind == "o":
+        c.line(circ(x, y, r, seed, 1.08), frac, col=col, w=w, raw=True)
+    elif kind == "v":
+        c.line([(x - r, y), (x - r * .25, y + r * .7), (x + r, y - r * .8)], frac, col=col, w=w, seed=seed)
+    else:
+        c.line([(x - r, y - r), (x + r, y + r)], min(1, frac * 2), col=col, w=w, seed=seed)
+        c.line([(x + r, y - r), (x - r, y + r)], max(0, frac * 2 - 1), col=col, w=w, seed=seed + 1)
+
+
+# ---------------- EP053 modes (witch bottle) ----------------
+CREAM = (250, 243, 228, 255)
+SALT = (236, 236, 232, 255)
+BEAN = (150, 40, 40, 255)
+HERB = (110, 150, 80, 255)
+NOTEY = (255, 226, 130, 255)
+GLASS = (200, 225, 235, 255)
+PURP = (170, 110, 220, 255)
+
+
+def fast_shadow(c, x0, y0, x1, y1, r=18, a=110, off=10, blur=16):
+    q = 4
+    w, h = c.im.size
+    sh = Image.new("L", (w // q, h // q), 0)
+    p0 = c.P(x0 + off * .4, y0 + off); p1 = c.P(x1 + off * .4, y1 + off)
+    ImageDraw.Draw(sh).rounded_rectangle([p0[0] / q, p0[1] / q, p1[0] / q, p1[1] / q], int(r * SS / q), fill=a)
+    sh = sh.filter(ImageFilter.GaussianBlur(blur * SS / q)).resize((w, h), Image.BILINEAR)
+    blk = Image.new("RGBA", (w, h), (0, 0, 0, 255)); blk.putalpha(sh)
+    c.im.paste(blk, (0, 0), blk); c.d = ImageDraw.Draw(c.im, "RGBA")
+
+
+def glow(c, x, y, r, col, a):
+    if a <= 0:
+        return
+    q = 8
+    w, h = c.im.size
+    g = Image.new("L", (w // q, h // q), 0)
+    px, py = c.P(x, y)
+    ImageDraw.Draw(g).ellipse([(px - r * SS) / q, (py - r * SS) / q, (px + r * SS) / q, (py + r * SS) / q], fill=int(200 * a))
+    g = g.filter(ImageFilter.GaussianBlur(r * SS / q * .5)).resize((w, h), Image.BILINEAR)
+    lay = Image.new("RGBA", (w, h), col[:3] + (255,)); lay.putalpha(g)
+    c.im.paste(lay, (0, 0), lay); c.d = ImageDraw.Draw(c.im, "RGBA")
+
+
+def L(key, default):
+    return E(key, default).split("|")
+
+
+
+
+# ---------------- EP054 modes (dream pouch) ----------------
+NAVY = (44, 52, 96, 255)
+MOON = (252, 238, 186, 255)
+LAV = (196, 168, 236, 255)
+MINT = (140, 214, 170, 255)
+SKY = (150, 196, 240, 255)
+LINEN = (236, 222, 196, 255)
+LEAF = (118, 156, 92, 255)
+WHITE = (250, 250, 246, 255)
+DIM = (120, 116, 128, 255)
+
+
+def A(col, a):
+    return col[:3] + (int(col[3] * max(0, min(1, a))),)
+
+
+def T(key, default):
+    return [float(x) for x in E(key, default).split(",")]
+
+
+def title(c, t, key, default=""):
+    s = E(key, default)
+    if s:
+        c.text((BW / 2, BH * .04), s, 58, col=GOLD, f=GAE, alpha=ease(t / .4))
+
+
+# ---- small icons (centered at x,y; s = scale) ----
+def ic_pouch(c, x, y, s, a=1.0, col=LINEN):
+    cc = A(col, a)
+    c.d.rounded_rectangle([*c.P(x - 70 * s, y - 40 * s), *c.P(x + 70 * s, y + 90 * s)], int(40 * s * SS), fill=cc)
+    c.d.polygon([c.P(x - 50 * s, y - 40 * s), c.P(x + 50 * s, y - 40 * s), c.P(x + 34 * s, y - 72 * s), c.P(x - 34 * s, y - 72 * s)], fill=cc)
+    c.d.line([c.P(x - 46 * s, y - 44 * s), c.P(x + 46 * s, y - 44 * s)], fill=A((170, 130, 90, 255), a), width=int(7 * s * SS))
+    c.d.arc([*c.P(x - 2 * s, y - 70 * s), *c.P(x + 40 * s, y - 34 * s)], 180, 20, fill=A((170, 130, 90, 255), a), width=int(5 * s * SS))
+    c.d.arc([*c.P(x - 40 * s, y - 70 * s), *c.P(x + 2 * s, y - 34 * s)], 160, 360, fill=A((170, 130, 90, 255), a), width=int(5 * s * SS))
+
+
+def ic_leaf(c, x, y, s, a=1.0, ang=0.0, col=LEAF):
+    pts = []
+    for k in range(21):
+        u = k / 20
+        w = math.sin(u * math.pi) * 22 * s * (1 + .12 * math.sin(u * 30))
+        pts.append((u * 90 * s, -w))
+    for k in range(20, -1, -1):
+        u = k / 20
+        w = math.sin(u * math.pi) * 22 * s * (1 + .12 * math.sin(u * 30 + 1))
+        pts.append((u * 90 * s, w))
+    ca, sa = math.cos(ang), math.sin(ang)
+    P = [c.P(x + px * ca - py * sa - 45 * s * ca, y + px * sa + py * ca - 45 * s * sa) for px, py in pts]
+    c.d.polygon(P, fill=A(col, a))
+    c.d.line([c.P(x - 45 * s * ca, y - 45 * s * sa), c.P(x + 45 * s * ca, y + 45 * s * sa)], fill=A((80, 110, 60, 255), a), width=int(3 * s * SS))
+
+
+def ic_bundle(c, x, y, s, a=1.0):
+    for k, ang in enumerate((-1.9, -1.55, -1.25, -2.2, -1.05)):
+        ic_leaf(c, x + (k - 2) * 8 * s, y - 20 * s, s * .9, a, ang)
+    c.d.line([c.P(x, y + 30 * s), c.P(x, y + 80 * s)], fill=A((90, 120, 60, 255), a), width=int(8 * s * SS))
+
+
+def ic_note(c, x, y, s, a=1.0, col=NOTEY, q=True):
+    c.d.rectangle([*c.P(x - 60 * s, y - 60 * s), *c.P(x + 60 * s, y + 60 * s)], fill=A(col, a))
+    if q:
+        c.text((x, y), "?", 70 * s, col=A(INK, a), f=GAE)
+
+
+def ic_book(c, x, y, s, a=1.0, col=(120, 150, 210, 255)):
+    c.d.rounded_rectangle([*c.P(x - 62 * s, y - 80 * s), *c.P(x + 62 * s, y + 80 * s)], int(10 * s * SS), fill=A(col, a))
+    c.d.rectangle([*c.P(x - 40 * s, y - 60 * s), *c.P(x + 48 * s, y + 60 * s)], fill=A(PAPER, a))
+    for k in range(5):
+        yy = y - 40 * s + k * 22 * s
+        c.d.line([c.P(x - 30 * s, yy), c.P(x + 38 * s, yy)], fill=A((190, 180, 165, 255), a), width=int(3 * s * SS))
+    for k in range(6):
+        c.d.ellipse([*c.P(x - 70 * s, y - 70 * s + k * 26 * s), *c.P(x - 54 * s, y - 56 * s + k * 26 * s)], fill=A((90, 90, 100, 255), a))
+
+
+def ic_phone(c, x, y, s, a=1.0, col=(70, 74, 86, 255)):
+    c.d.rounded_rectangle([*c.P(x - 46 * s, y - 84 * s), *c.P(x + 46 * s, y + 84 * s)], int(16 * s * SS), fill=A(col, a))
+    c.d.rounded_rectangle([*c.P(x - 38 * s, y - 70 * s), *c.P(x + 38 * s, y + 66 * s)], int(8 * s * SS), fill=A((130, 150, 190, 255), a))
+
+
+def ic_bulb(c, x, y, s, a=1.0, on=1.0):
+    if on > 0:
+        glow(c, x, y - 10 * s, 120 * s, GOLD, on * a)
+    col = (255, 232, 140, 255) if on > .5 else (220, 220, 210, 255)
+    c.ell(x, y - 20 * s, 52 * s, fill=A(col, a))
+    c.d.rectangle([*c.P(x - 24 * s, y + 24 * s), *c.P(x + 24 * s, y + 58 * s)], fill=A((170, 170, 175, 255), a))
+    for k in range(3):
+        c.d.line([c.P(x - 24 * s, y + 32 * s + k * 9 * s), c.P(x + 24 * s, y + 32 * s + k * 9 * s)], fill=A((120, 120, 128, 255), a), width=int(3 * s * SS))
+
+
+def ic_moon(c, x, y, r, a=1.0, bg=(30, 34, 70, 255)):
+    glow(c, x, y, r * 2.2, MOON, .5 * a)
+    c.ell(x, y, r, fill=A(MOON, a))
+    c.ell(x + r * .45, y - r * .25, r * .86, fill=A(bg, a))
+
+
+def ic_sun(c, x, y, r, a=1.0):
+    glow(c, x, y, r * 2.4, (255, 200, 110, 255), .6 * a)
+    c.ell(x, y, r, fill=A((255, 196, 96, 255), a))
+    for k in range(10):
+        an = k * math.pi / 5
+        c.d.line([c.P(x + r * 1.25 * math.cos(an), y + r * 1.25 * math.sin(an)), c.P(x + r * 1.6 * math.cos(an), y + r * 1.6 * math.sin(an))],
+                 fill=A((255, 196, 96, 255), a), width=int(6 * SS))
+
+
+def ic_pillow(c, x, y, s, a=1.0):
+    c.d.rounded_rectangle([*c.P(x - 90 * s, y - 50 * s), *c.P(x + 90 * s, y + 50 * s)], int(40 * s * SS), fill=A(WHITE, a))
+    c.d.line([c.P(x - 60 * s, y), c.P(x + 60 * s, y)], fill=A((210, 210, 220, 255), a), width=int(3 * s * SS))
+
+
+def guard(c, x, y, s, sleep=0.0, a=1.0, alarm=0.0):
+    """round friendly gatekeeper: body, head, hat; sleep 0..1 closes eyes and tilts"""
+    tilt = 10 * sleep * s
+    c.rrect(x - 70 * s, y - 20 * s, x + 70 * s, y + 170 * s, 50 * s, fill=A((90, 110, 170, 255), a))
+    c.d.rectangle([*c.P(x - 70 * s, y + 70 * s), *c.P(x + 70 * s, y + 86 * s)], fill=A((240, 200, 90, 255), a))
+    hx, hy = x + tilt, y - 70 * s + tilt * .5
+    c.ell(hx, hy, 58 * s, fill=A((246, 214, 182, 255), a))
+    c.d.rectangle([*c.P(hx - 60 * s, hy - 70 * s), *c.P(hx + 60 * s, hy - 40 * s)], fill=A((70, 86, 140, 255), a))
+    c.d.rectangle([*c.P(hx - 40 * s, hy - 104 * s), *c.P(hx + 40 * s, hy - 66 * s)], fill=A((70, 86, 140, 255), a))
+    c.ell(hx, hy - 86 * s, 10 * s, fill=A(GOLD, a))
+    for ex in (-22, 22):
+        if sleep > .5:
+            c.d.arc([*c.P(hx + ex * s - 12 * s, hy - 6 * s), *c.P(hx + ex * s + 12 * s, hy + 10 * s)], 0, 180, fill=A(INK, a), width=int(4 * s * SS))
+        else:
+            r = 7 * s * (1 + alarm * .8)
+            c.ell(hx + ex * s, hy, r, fill=A(INK, a))
+    if sleep > .5:
+        c.d.ellipse([*c.P(hx - 8 * s, hy + 22 * s), *c.P(hx + 8 * s, hy + 34 * s)], fill=A((180, 90, 80, 255), a))
+    else:
+        c.d.line([c.P(hx - 16 * s, hy + 26 * s), c.P(hx + 16 * s, hy + 26 * s)], fill=A(INK, a), width=int(4 * s * SS))
+    if alarm > 0:
+        c.text((hx + 80 * s, hy - 80 * s), "!", 90 * s * pop(alarm), col=A(RED, alarm), f=GAE)
+
+
+def door(c, x, y, w, h, op=0.0, a=1.0):
+    """door frame at x (left edge) .. x+w; op 0 closed .. 1 open (swing inward, shown narrowing)"""
+    c.d.rectangle([*c.P(x - 14, y - 14), *c.P(x + w + 14, y + h)], fill=A((86, 62, 44, 255), a))
+    c.d.rectangle([*c.P(x, y), *c.P(x + w, y + h)], fill=A((250, 226, 160, 255), a * (.25 + .75 * op)))
+    if op > 0:
+        glow(c, x + w / 2, y + h / 2, w * .9, (255, 220, 140, 255), op * .7 * a)
+    dw = w * (1 - .82 * op)
+    c.d.polygon([c.P(x, y), c.P(x + dw, y + 18 * op), c.P(x + dw, y + h - 18 * op), c.P(x, y + h)], fill=A((150, 104, 70, 255), a))
+    c.ell(x + dw - 22, y + h * .55, 9, fill=A(GOLD, a))
+
+
+def bubble(c, x, y, txt, size, col=WHITE, a=1.0, tcol=INK):
+    tw = c.tw(txt, size, GAE)
+    w, h = tw + 60, size * K * 1.6
+    c.rrect(x - w / 2, y - h / 2, x + w / 2, y + h / 2, h / 2, fill=A(col, a))
+    c.d.polygon([c.P(x - 20, y + h / 2 - 4), c.P(x + 6, y + h / 2 - 4), c.P(x - 26, y + h / 2 + 22)], fill=A(col, a))
+    c.text((x, y), txt, size, col=A(tcol, a), f=GAE)
+
+
+def stamp(c, x, y, txt, size, t, col=RED, rot=-8, a=1.0):
+    if t <= 0 or a <= 0:
+        return
+    col = A(col, a)
+    s = 1 + 1.4 * (1 - pop(t)) if t < 1 else 1
+    lay = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    ft = font(UIB, size * K * s * SS)
+    bb = d.textbbox((0, 0), txt, font=ft)
+    px, py = c.P(x, y)
+    tw, th = bb[2] - bb[0], bb[3] - bb[1]
+    pad = 18 * SS
+    d.rounded_rectangle([px - tw / 2 - pad, py - th / 2 - pad, px + tw / 2 + pad, py + th / 2 + pad], 14 * SS, outline=A(col, min(1, t * 2)), width=7 * SS)
+    d.text((px, py), txt, font=ft, fill=A(col, min(1, t * 2)), anchor="mm")
+    lay = lay.rotate(rot, center=(px, py), resample=Image.BICUBIC)
+    c.im.paste(lay, (0, 0), lay)
+    c.d = ImageDraw.Draw(c.im, "RGBA")
+
+
+# ---------------- modes ----------------
+# ---------------- EP055 modes (clear the energy you bring home) ----------------
+FOG = (150, 150, 158, 255)
+FLOOR = (236, 228, 212, 255)
+WALL = (112, 98, 84, 255)
+WATER = (120, 190, 240, 255)
+WARM = (255, 150, 90, 255)
+SALTW = (245, 245, 240, 255)
+SKIN = (246, 214, 182, 255)
+
+
+def ripples(c, x, y, tk, col=SKY, n=3, rmax=150, dur=1.0):
+    """expanding rings starting at tk=0"""
+    for q in range(n):
+        u = (tk - q * .12) / dur
+        if 0 < u < 1:
+            r = 20 + rmax * ease(u)
+            c.ell(x, y, r, outline=A(col, 1 - u), w=6 * (1 - u) + 2)
+
+
+def room_geo():
+    if VERT:
+        return 110, 110, BW - 110, BH - 30
+    return BW / 2 - 420, 90, BW / 2 + 420, BH - 20
+
+
+def room(c, a=1.0, win2=False):
+    x0, y0, x1, y1 = room_geo()
+    c.rrect(x0, y0, x1, y1, 8, fill=A(FLOOR, a), outline=A(WALL, a), w=14)
+    wx = (x0 + x1) / 2
+    c.d.line([c.P(wx - 110, y0), c.P(wx + 110, y0)], fill=A(SKY, a), width=int(16 * SS))
+    if win2:
+        wy = (y0 + y1) / 2
+        c.d.line([c.P(x0, wy - 90), c.P(x0, wy + 90)], fill=A(SKY, a), width=int(16 * SS))
+        c.d.line([c.P(x1, wy - 90), c.P(x1, wy + 90)], fill=A(SKY, a), width=int(16 * SS))
+    c.d.line([c.P(wx - 70, y1), c.P(wx + 70, y1)], fill=A(FLOOR, a), width=int(18 * SS))
+    c.d.arc([*c.P(wx - 70, y1 - 140), *c.P(wx + 70, y1 + 140)], 180, 270, fill=A(WALL, a * .6), width=int(4 * SS))
+    return x0, y0, x1, y1
+
+
+def corners():
+    x0, y0, x1, y1 = room_geo()
+    m = 46
+    return [(x0 + m, y0 + m), (x1 - m, y0 + m), (x1 - m, y1 - m), (x0 + m, y1 - m)]
+
+
+_RP = None
+
+
+def parts():
+    global _RP
+    if _RP is None:
+        rnd = random.Random(55)
+        x0, y0, x1, y1 = room_geo()
+        cs = corners()
+        _RP = []
+        for k in range(48):
+            sx, sy = rnd.uniform(x0 + 80, x1 - 80), rnd.uniform(y0 + 80, y1 - 80)
+            ci = min(range(4), key=lambda i: (cs[i][0] - sx) ** 2 + (cs[i][1] - sy) ** 2)
+            _RP.append((sx, sy, ci, rnd.uniform(-30, 30), rnd.uniform(-30, 30), rnd.uniform(0, .8), rnd.uniform(7, 14)))
+    return _RP
+
+
+def m_fog(c, t):
+    """particles drift to the 4 corners and pile up as haze. env FGT title, FGT0 start, FGL labels"""
+    title(c, t, "FGT", "구석에 고이는 기운")
+    room(c)
+    t0 = float(E("FGT0", ".8"))
+    cs = corners()
+    got = [0] * 4
+    for sx, sy, ci, jx, jy, dl, r in parts():
+        u = ease((t - t0 - dl) / 2.2)
+        x = sx + (cs[ci][0] + jx - sx) * u
+        y = sy + (cs[ci][1] + jy - sy) * u
+        c.ell(x, y, r, fill=A(FOG, .75))
+        got[ci] += u
+    for k, (x, y) in enumerate(cs):
+        glow(c, x, y, 120, FOG, min(.9, got[k] / 10))
+    labs = L("FGL", "피로|걱정")
+    x0, y0, x1, y1 = room_geo()
+    for k, lb in enumerate(labs):
+        a = ease((t - t0 - .2 - k * .5) / .4) * (1 - ease((t - t0 - 2.6) / .5))
+        c.text(((x0 + x1) / 2 + (-140 if k == 0 else 140), (y0 + y1) / 2 + (k * 40)), lb, 50, col=A(GREY, a), f=GAE)
+
+
+def m_roomclear(c, t):
+    """haze sits in corners; ripples clear each corner in turn; air flows out the window. env RCX corner times, RCW flow time"""
+    title(c, t, "RCT", "네 귀퉁이를 다 돌면")
+    x0, y0, x1, y1 = room(c)
+    cs = corners()
+    tx = T("RCX", ".6,1.6,2.6,3.6")
+    for k, (x, y) in enumerate(cs):
+        tk = t - tx[k]
+        clr = ease(tk / .9)
+        glow(c, x, y, 120, FOG, .85 * (1 - clr))
+        for q in range(6):
+            ang = q * 1.05 + k
+            c.ell(x + 26 * math.cos(ang), y + 26 * math.sin(ang), 10, fill=A(FOG, .8 * (1 - clr)))
+        for j in range(3):
+            ripples(c, x, y, tk - j * .25, col=SKY, n=1, rmax=110, dur=.8)
+        if tk > 0:
+            c.text((x + (90 if k in (0, 3) else -90), y), "짝", 40, col=A(GOLD, 1 - ease((tk - .9) / .4)), f=GAE)
+    tw = float(E("RCW", str(tx[-1] + 1.0)))
+    u = t - tw
+    if u > 0:
+        wx = (x0 + x1) / 2
+        for q in range(7):
+            ph = (u * .8 + q / 7) % 1
+            px = wx + (q - 3) * 50
+            py = y1 - 120 - (y1 - y0 - 80) * ph
+            c.line([(px, py + 50), (px, py)], col=A(SKY, .8 * (1 - ph)), w=6, raw=True)
+            c.d.polygon([c.P(px - 14, py + 8), c.P(px + 14, py + 8), c.P(px, py - 12)], fill=A(SKY, .8 * (1 - ph)))
+        c.text((wx, y0 + 60), E("RCO", "창문 밖으로"), 44, col=A((80, 140, 200, 255), ease(u / .5)), f=GAE)
+
+
+def mitt(c, x, y, s, flip=1, a=1.0, ang=0.0):
+    """simple mitten hand (palm toward centre)"""
+    lay = Image.new("RGBA", c.im.size, (0, 0, 0, 0))
+    d = ImageDraw.Draw(lay)
+    px, py = c.P(x, y)
+    col = A(SKIN, a)
+    d.rounded_rectangle([px - 55 * s * SS, py - 110 * s * SS, px + 55 * s * SS, py + 90 * s * SS], int(52 * s * SS), fill=col)
+    tx = px - flip * 52 * s * SS
+    d.ellipse([tx - 26 * s * SS, py - 10 * s * SS, tx + 26 * s * SS, py + 60 * s * SS], fill=col)
+    d.rounded_rectangle([px - 40 * s * SS, py + 80 * s * SS, px + 40 * s * SS, py + 170 * s * SS], int(20 * s * SS), fill=A((200, 190, 180, 255), a))
+    for k in range(3):
+        fx = px + (k - 1) * 28 * s * SS
+        d.line([(fx, py - 96 * s * SS), (fx, py - 40 * s * SS)], fill=A((222, 186, 156, 255), a), width=int(4 * s * SS))
+    lay = lay.rotate(ang * flip, center=(px, py), resample=Image.BICUBIC)
+    c.im.paste(lay, (0, 0), lay); c.d = ImageDraw.Draw(c.im, "RGBA")
+
+
+def m_clap(c, t):
+    """two hands clap three times with big stamps and ripples. env CLX clap times, CLT title"""
+    title(c, t, "CLT", "위쪽 구석을 향해 세 번")
+    cx, cy = BW / 2, BH * (.56 if VERT else .58)
+    tx = T("CLX", "1.0,1.8,2.6")
+    s = 1.15 if VERT else 1.3
+    gap = 170
+    for k, tk in enumerate(tx):
+        d = t - tk
+        if -.35 < d < .25:
+            gap = 170 * min(1, abs(d) / (.35 if d < 0 else .25))
+    if t > tx[-1] + .25:
+        gap = 170 * min(1, (t - tx[-1] - .25) / .4)
+    mitt(c, cx - 58 * s - gap, cy, s, flip=1, ang=-8)
+    mitt(c, cx + 58 * s + gap, cy, s, flip=-1, ang=-8)
+    for k, tk in enumerate(tx):
+        d = t - tk
+        ripples(c, cx, cy - 20, d, col=GOLD, n=3, rmax=260 if VERT else 300, dur=.9)
+        if d > 0:
+            xx = cx + (k - 1) * (300 if VERT else 420)
+            stamp(c, xx, BH * (.17 if VERT else .2), "짝", 86, d / .25, col=GOLD, rot=(-8, 4, -4)[k])
+
+
+def gauge(c, cx, cy, r, v, lab0, lab1, col0, col1, a=1.0):
+    for k in range(30):
+        u = k / 29
+        col = tuple(int(col0[i] + (col1[i] - col0[i]) * u) for i in range(3)) + (255,)
+        a0 = 180 + u * 180
+        c.d.arc([*c.P(cx - r, cy - r), *c.P(cx + r, cy + r)], a0, a0 + 6.5, fill=A(col, a), width=int(40 * SS))
+    ang = math.radians(180 + 180 * v)
+    c.line([(cx, cy), (cx + (r - 50) * math.cos(ang), cy + (r - 50) * math.sin(ang))], col=A(INK if False else WHITE, a), w=12, raw=True)
+    c.ell(cx, cy, 24, fill=A(WHITE, a))
+    c.text((cx - r, cy + 60), lab0, 50, col=A(tuple(col0[:3]) + (255,), a), f=GAE)
+    c.text((cx + r, cy + 60), lab1, 50, col=A(tuple(col1[:3]) + (255,), a), f=GAE)
+
+
+def m_meter(c, t):
+    """sound gauge: dull -> clear with each clap. env MTX clap times, MTT title"""
+    title(c, t, "MTT", "소리가 맑아질 때까지")
+    tx = T("MTX", "1.2,2.4,3.6,4.8")
+    cx, cy = BW / 2, BH * (.66 if VERT else .7)
+    r = 330 if VERT else 360
+    v = .08
+    for k, tk in enumerate(tx):
+        v += .23 * ease((t - tk) / .5)
+    gauge(c, cx, cy, r, min(.95, v), "둔함", "맑음", (150, 142, 132), (150, 205, 240))
+    for tk in tx:
+        ripples(c, cx, cy - r * .55, t - tk, col=SKY if v > .6 else GREY, n=2, rmax=140, dur=.7)
+    if v > .85:
+        c.text((cx, cy - r * .45), "맑게 울려요", 60, col=SKY, f=GAE, alpha=ease((t - tx[-1] - .4) / .4))
+
+
+def person(c, x, y, s, col=(232, 222, 210, 255), a=1.0, glowa=0.0):
+    """front silhouette; y = waist line. head top ~ y-300s, feet ~ y+270s"""
+    if glowa > 0:
+        glow(c, x, y - 40 * s, 300 * s, (255, 240, 200, 255), glowa)
+    cc = A(col, a)
+    c.ell(x, y - 250 * s, 50 * s, fill=cc)
+    c.rrect(x - 22 * s, y - 210 * s, x + 22 * s, y - 180 * s, 6, fill=cc)
+    c.rrect(x - 80 * s, y - 190 * s, x + 80 * s, y + 30 * s, 40 * s, fill=cc)
+    c.rrect(x - 112 * s, y - 175 * s, x - 78 * s, y + 20 * s, 17 * s, fill=cc)
+    c.rrect(x + 78 * s, y - 175 * s, x + 112 * s, y + 20 * s, 17 * s, fill=cc)
+    c.rrect(x - 70 * s, y + 10 * s, x - 8 * s, y + 270 * s, 26 * s, fill=cc)
+    c.rrect(x + 8 * s, y + 10 * s, x + 70 * s, y + 270 * s, 26 * s, fill=cc)
+
+
+def body_geo():
+    if VERT:
+        return BW * .40, BH * .66, .9
+    return BW * .38, BH * .62, 1.1
+
+
+def showerhead(c, x, y, s, a=1.0, on=1.0, t=0.0):
+    c.rrect(x - 20 * s, y - 70 * s, x + 20 * s, y, 8, fill=A((190, 196, 204, 255), a))
+    c.d.chord([*c.P(x - 80 * s, y - 40 * s), *c.P(x + 80 * s, y + 40 * s)], 0, 180, fill=A((210, 216, 224, 255), a))
+    if on > 0:
+        for k in range(9):
+            sx = x + (k - 4) * 16 * s
+            for j in range(5):
+                ph = (t * 1.6 + j / 5 + k * .13) % 1
+                yy = y + 40 * s + ph * 160 * s
+                c.d.line([c.P(sx + (k - 4) * ph * 6, yy), c.P(sx + (k - 4) * ph * 6, yy + 24 * s)], fill=A(WATER, a * on * (1 - ph)), width=int(4 * SS))
+
+
+def m_body(c, t):
+    """water travels head -> shoulders -> back -> feet; labels light up. env BDX label times"""
+    title(c, t, "BDT", "물줄기를 따라 천천히")
+    x, y, s = body_geo()
+    person(c, x, y, s)
+    showerhead(c, x, y - 370 * s, s, t=t)
+    labs = L("BDL", "정수리|어깨|등|발끝")
+    ys = [y - 300 * s, y - 175 * s, y - 60 * s, y + 262 * s]
+    tx = T("BDX", ".8,2.0,3.0,4.0")
+    lit = 0
+    for k, tk in enumerate(tx):
+        if t > tk:
+            lit = k + 1
+    yy = ys[0]
+    for k in range(len(tx)):
+        u = ease((t - tx[k]) / .9)
+        if u > 0:
+            yy = ys[k - 1] + (ys[k] - ys[k - 1]) * u if k else ys[0]
+    if t > tx[0]:
+        top = ys[0]
+        for k in range(3):
+            c.line([(x + (k - 1) * 46 * s, top), (x + (k - 1) * 46 * s * 1.4, yy)], col=A(WATER, .7), w=10, raw=True)
+        c.ell(x, yy, 20, fill=WATER)
+    lx = x + 220 * s if not VERT else x + 210 * s
+    for k, lb in enumerate(labs):
+        on = ease((t - tx[k]) / .4)
+        c.line([(x + 60 * s, ys[k]), (lx - 20, ys[k])], col=A(WATER, .35 + .65 * on), w=4, raw=True)
+        c.text((lx, ys[k]), lb, 54, col=A(WHITE if on > .5 else DIM, .4 + .6 * on), f=GAE, anchor="lm")
+
+
+_DP = None
+
+
+def m_dust(c, t):
+    """grey dust on the body washes down and away; body brightens. env DST0 start, DSD duration"""
+    global _DP
+    title(c, t, "DST", "회색 먼지처럼 씻겨 내려가요")
+    x, y, s = body_geo()
+    if VERT:
+        x = BW / 2
+    t0, dur = float(E("DST0", ".8")), float(E("DSD", "3.5"))
+    g = ease((t - t0) / dur)
+    person(c, x, y, s, glowa=.45 * g)
+    showerhead(c, x, y - 370 * s, s, t=t)
+    if _DP is None:
+        rnd = random.Random(9)
+        _DP = []
+        while len(_DP) < 70:
+            px, py = rnd.uniform(-100, 100), rnd.uniform(-300, 260)
+            if abs(px) < (50 if py < -200 else 100):
+                _DP.append((px, py, rnd.uniform(0, 1), rnd.uniform(7, 13)))
+    for px, py, dl, r in _DP:
+        u = ease((t - t0 - dl * dur * .6) / (dur * .5))
+        fy = y + py * s + u * (y + 300 * s - (y + py * s)) * 1.0
+        c.ell(x + px * s * (1 + .3 * u), fy, r * (1 - .4 * u), fill=A(FOG, .85 * (1 - u)))
+    c.rrect(x - 160 * s, y + 280 * s, x + 160 * s, y + 296 * s, 6, fill=A(WATER, .6))
+
+
+def m_drain(c, t):
+    """top view drain: grey dots spiral in and vanish. env DRT text time"""
+    title(c, t, "DRTT", "")
+    cx, cy = BW / 2, BH * .5
+    R = 300 if VERT else 340
+    c.ell(cx, cy, R + 40, fill=(214, 220, 226, 255))
+    for k in range(10):
+        a0 = t * 70 + k * 36
+        c.d.arc([*c.P(cx - R + k * 20, cy - R + k * 20), *c.P(cx + R - k * 20, cy + R - k * 20)], a0, a0 + 80, fill=A(WATER, .55), width=int(8 * SS))
+    c.ell(cx, cy, 70, fill=(150, 156, 166, 255))
+    for k in range(5):
+        c.d.line([c.P(cx - 50, cy - 40 + k * 20), c.P(cx + 50, cy - 40 + k * 20)], fill=(110, 116, 126, 255), width=int(5 * SS))
+    rnd = random.Random(4)
+    for k in range(40):
+        a0, r0, dl = rnd.uniform(0, 6.28), rnd.uniform(.5, 1) * R, rnd.uniform(0, 2.2)
+        u = ease((t - .4 - dl) / 1.6)
+        if u >= 1:
+            continue
+        rr = r0 * (1 - u)
+        an = a0 + u * 5
+        c.ell(cx + rr * math.cos(an), cy + rr * math.sin(an), 11 * (1 - .6 * u) + 2, fill=A(FOG, .9))
+    tt = float(E("DRT", "3.2"))
+    if t > tt:
+        c.text((cx, cy + R + 100 if VERT else cy), E("DRL", "다 내려갔어요"), 64 if VERT else 72, col=WHITE, f=GAE, alpha=ease((t - tt) / .4)) if VERT else \
+            c.text((cx + R + 280, cy), E("DRL", "다 내려갔어요"), 72, col=WHITE, f=GAE, alpha=ease((t - tt) / .4))
+
+
+def m_dial(c, t):
+    """temperature dial warm -> cool, then a 30s ring fills. env DLT turn time, DLR ring start"""
+    title(c, t, "DLTT", "마지막 30초")
+    cx, cy = (BW / 2, BH * .52) if VERT else (BW * .32, BH * .62)
+    r = 260 if VERT else 300
+    v = .12 + .76 * ease((t - float(E("DLT", "1.0"))) / .9)
+    gauge(c, cx, cy, r, v, "따뜻", "시원", (255, 150, 90), (150, 205, 240))
+    rs = float(E("DLR", "2.2"))
+    if t > rs:
+        rx, ry = (BW / 2, BH * .86) if VERT else (BW * .74, BH * .5)
+        rr = 90 if VERT else 150
+        g = ease((t - rs) / 2.0)
+        c.d.arc([*c.P(rx - rr, ry - rr), *c.P(rx + rr, ry + rr)], -90, -90 + 360 * g, fill=SKY, width=int(22 * SS))
+        c.text((rx, ry), "30초", 44 if VERT else 60, col=WHITE, f=GAE)
+        if not VERT:
+            c.text((rx, ry + rr + 70), "개운하게", 56, col=SKY, f=GAE, alpha=ease((t - rs - 2) / .4))
+
+
+# ---- longform-only ----
+def m_timeline(c, t):
+    """six-step day timeline; TLI current index (0-based) pops, earlier ones dimmed-checked"""
+    labs = L("TLL", "나가기 전|밖에서|문 앞|씻기|잠들기 전|다음 날 아침")
+    cur = int(E("TLI", "0"))
+    n = len(labs)
+    for k in range(n):
+        x = BW * (k + .5) / n
+        y = BH * .5
+        on = k == cur
+        past = k < cur
+        a = ease((t - .1 - k * .08) / .3)
+        sc = pop(min(1, (t - .5) / .4)) if on else 1
+        r = (78 if on else 58) * sc
+        if on:
+            glow(c, x, y, 160, GOLD, .55)
+        if k < n - 1:
+            c.line([(x + 70, y), (BW * (k + 1.5) / n - 70, y)], col=A((200, 190, 170, 255), .5 * a), w=6, raw=True)
+        c.ell(x, y, r, fill=A(GOLD if on else ((120, 160, 130, 255) if past else (90, 90, 104, 255)), a))
+        c.text((x, y), str(k + 1), 44 if on else 34, col=A(INK if on else WHITE, a), f=UIB)
+        if past:
+            mark(c, "v", x + 46, y - 46, 20, 1, A(WHITE, a), w=6)
+        c.text((x, y + 130), labs[k], 46 if on else 38, col=A(WHITE if on else DIM, a), f=GAE)
+
+
+def m_two(c, t):
+    """two sources: people (emotion) / places (stagnant). env TWX appear times"""
+    tx = T("TWX", ".4,3.0")
+    for k in range(2):
+        a = ease((t - tx[k]) / .5)
+        if a <= 0:
+            continue
+        x = BW * (.27 if k == 0 else .73)
+        y = BH * .45
+        c.rrect(x - 360, y - 260, x + 360, y + 300, 30, fill=A((60, 56, 64, 255), a * .85))
+        if k == 0:
+            for j, hx in enumerate((-110, 110)):
+                c.ell(x + hx, y - 60, 70, fill=A(SKIN, a))
+                c.rrect(x + hx - 90, y + 20, x + hx + 90, y + 160, 50, fill=A((120, 150, 200, 255) if j == 0 else (200, 150, 130, 255), a))
+            ph = (t - tx[0]) % 2.2 / 2.2
+            c.ell(x - 110 + 220 * ph, y - 160 - 30 * math.sin(ph * 3.14), 26, fill=A(FOG, a * (1 - ph)))
+            c.text((x, y + 230), "사람에게서 옮아오는 감정", 46, col=A(WHITE, a), f=GAE)
+        else:
+            for j in range(6):
+                bx = x - 250 + j * 100
+                c.rrect(bx - 30, y - 40, bx + 30, y + 150, 20, fill=A((140, 140, 150, 255), a))
+                c.ell(bx, y - 70, 26, fill=A((170, 170, 178, 255), a))
+            glow(c, x, y + 20, 280, FOG, .6 * a)
+            c.text((x, y + 230), "장소에 고여 있는 기운", 46, col=A(WHITE, a), f=GAE)
+
+
+def face(c, x, y, r, smile, a=1.0, col=SKIN):
+    c.ell(x, y, r, fill=A(col, a))
+    for ex in (-.35, .35):
+        c.ell(x + ex * r, y - .15 * r, r * .08, fill=A(INK, a))
+    w = r * .45
+    if smile >= 0:
+        c.d.arc([*c.P(x - w, y - w * .2 - smile * 0), *c.P(x + w, y + w * (.2 + .6 * smile))], 20, 160, fill=A(INK, a), width=int(7 * SS))
+    else:
+        c.d.arc([*c.P(x - w, y + w * .5), *c.P(x + w, y + w * 1.2)], 200, 340, fill=A(INK, a), width=int(7 * SS))
+
+
+def m_mimic(c, t):
+    """left face smiles, right face copies 'in a blink'; then a sigh passes over. env MMX smile,copy,sigh times"""
+    tx = T("MMX", ".6,1.4,4.2")
+    lx, rx, y = BW * .26, BW * .74, BH * .45
+    s0 = ease((t - tx[0]) / .4)
+    s1 = ease((t - tx[1]) / .25)
+    sg = ease((t - tx[2]) / .6)
+    face(c, lx, y, 150, s0 * (1 - sg) - sg * .9)
+    face(c, rx, y, 150, s1 * (1 - ease((t - tx[2] - .8) / .5)) - ease((t - tx[2] - .8) / .5) * .9)
+    if tx[0] < t < tx[1] + .6:
+        c.text((BW / 2, y - 40), "눈 깜빡할 사이", 56, col=GOLD, f=GAE, alpha=ease((t - tx[0] - .2) / .3) * (1 - ease((t - tx[1] - .3) / .3)))
+        c.line([(lx + 190, y + 30), (rx - 190, y + 30)], frac=ease((t - tx[0] - .2) / .5), col=GOLD, w=8, seed=3)
+    if t > tx[2]:
+        u = ease((t - tx[2]) / 1.2)
+        cx = lx + (rx - lx) * u
+        for k in range(5):
+            c.ell(cx - 40 + k * 22, y - 210 - 16 * math.sin(k + t * 3), 30, fill=A(FOG, .8))
+        c.text((BW / 2, y + 260), E("MML", "한숨, 짜증, 불안도"), 54, col=A(GREY, 1), f=GAE, alpha=ease((t - tx[2] - .3) / .4))
+
+
+def m_signal(c, t):
+    """4-item checklist of signals. env SGL labels, SGX tick times, SGT title"""
+    title(c, t, "SGT", "기운이 넘어오는 신호")
+    labs = L("SGL", "나도 모르게 한숨|괜히 불안해짐|숨이 얕아짐|어깨가 올라감")
+    tx = T("SGX", ".8,1.8,2.8,3.6")
+    x0, w = BW / 2 - 420, 840
+    for k, lb in enumerate(labs):
+        y = BH * .22 + k * 150
+        a = ease((t - tx[k] + .3) / .3)
+        c.rrect(x0, y - 52, x0 + w, y + 52, 20, fill=A(PAPER, .92 * a))
+        c.rrect(x0 + 30, y - 30, x0 + 90, y + 30, 8, outline=A(INK, a), w=5)
+        mark(c, "v", x0 + 60, y, 26, ease((t - tx[k]) / .3), RED, w=8, seed=k)
+        c.text((x0 + 130, y), lb, 50, col=A(INK, a), f=GAE, anchor="lm")
+
+
+def footprint(c, x, y, s, a=1.0):
+    c.d.ellipse([*c.P(x - 40 * s, y - 60 * s), *c.P(x + 40 * s, y + 80 * s)], fill=A(SKIN, a))
+    for k, (dx, dy, r) in enumerate(((-34, -82, 15), (-10, -94, 13), (12, -92, 11), (30, -82, 10), (44, -66, 9))):
+        c.ell(x + dx * s, y + dy * s, r * s, fill=A(SKIN, a))
+
+
+def m_trio(c, t):
+    """three quick moves: foot press, salt squeeze, long breath. env TRX appear times"""
+    tx = T("TRX", ".4,1.4,2.4")
+    labs = L("TRL", "발바닥 꾹|소금 한 번 쥐기|숨 길게 한 번")
+    for k in range(3):
+        a = ease((t - tx[k]) / .4)
+        if a <= 0:
+            continue
+        x, y = BW * (k + .5) / 3, BH * .45
+        sc = pop(min(1, (t - tx[k]) / .4))
+        c.rrect(x - 240, y - 240, x + 240, y + 300, 30, fill=A((60, 56, 64, 255), .85 * a))
+        if k == 0:
+            footprint(c, x, y, 1.4 * sc, a)
+            ripples(c, x, y + 120, (t - tx[k] - .3) % 1.6, col=GOLD, n=1, rmax=120)
+        elif k == 1:
+            c.rrect(x - 90 * sc, y - 70 * sc, x + 90 * sc, y + 70 * sc, 16, fill=A(WHITE, a))
+            for j in range(14):
+                c.ell(x - 60 + (j * 37) % 120, y - 40 + (j * 23) % 80, 7, fill=A((200, 200, 196, 255), a))
+        else:
+            ph = ((t - tx[k]) % 2.4) / 2.4
+            for j in range(3):
+                c.line([(x - 150, y - 40 + j * 40), (x + 150, y - 40 + j * 40 + 10 * math.sin(ph * 6 + j))], frac=min(1, ph * 1.5), col=A(SKY, a), w=8, seed=j)
+        c.text((x, y + 220), labs[k], 48, col=A(WHITE, a), f=GAE)
+
+
+def duck(c, x, y, s, flap, a=1.0, flip=1):
+    c.d.ellipse([*c.P(x - 90 * s, y - 40 * s), *c.P(x + 90 * s, y + 50 * s)], fill=A(WHITE, a))
+    hx = x + flip * 80 * s
+    c.ell(hx, y - 70 * s, 38 * s, fill=A(WHITE, a))
+    c.d.polygon([c.P(hx + flip * 30 * s, y - 76 * s), c.P(hx + flip * 74 * s, y - 66 * s), c.P(hx + flip * 30 * s, y - 56 * s)], fill=A((250, 170, 60, 255), a))
+    c.ell(hx + flip * 10 * s, y - 80 * s, 6 * s, fill=A(INK, a))
+    for side in (-1, 1):
+        ang = (-60 if side < 0 else -120) + side * 0 + (40 * math.sin(flap)) * side
+        L_ = 120 * s
+        ex, ey = x + L_ * math.cos(math.radians(ang)), y - 10 * s + L_ * math.sin(math.radians(ang)) * .9
+        c.d.polygon([c.P(x - 10 * s, y - 10 * s), c.P(ex, ey), c.P(x + 30 * s, y + 10 * s)], fill=A((236, 236, 232, 255), a))
+
+
+def m_duck(c, t):
+    """two ducks flap hard, droplets fly, then calm ripples. env DKF flap end, DKL label"""
+    fe = float(E("DKF", "3.0"))
+    for k, (x, fl) in enumerate(((BW * .38, 1), (BW * .62, -1))):
+        y = BH * .5
+        on = 1 if t < fe else max(0, 1 - (t - fe) / .5)
+        duck(c, x, y + 6 * math.sin(t * 2 + k), 1.4, t * 18 * on + k, flip=fl)
+        if on > 0:
+            rnd = random.Random(int(t * 10) + k)
+            for j in range(8):
+                c.ell(x + rnd.uniform(-180, 180), y - rnd.uniform(40, 220), 7, fill=A(WATER, .8 * on))
+    for q in range(4):
+        u = ((t * .5) + q / 4) % 1
+        c.d.ellipse([*c.P(BW / 2 - 200 - 400 * u, BH * .62 - 20 - 30 * u), *c.P(BW / 2 + 200 + 400 * u, BH * .62 + 20 + 30 * u)], outline=A(SKY, .6 * (1 - u)), width=int(5 * SS))
+    if t > fe + .3:
+        c.text((BW / 2, BH * .86), E("DKL", "털고 나면, 다시 평화롭게"), 58, col=WHITE, f=GAE, alpha=ease((t - fe - .3) / .5))
+
+
+def m_shake(c, t):
+    """body silhouette; shaking parts light up in order. env SHX times, SHL labels"""
+    title(c, t, "SHT", "30초 온몸 털기")
+    x, y, s = BW * .36, BH * .56, 1.1
+    labs = L("SHL", "어깨 탁탁|손목 털털|팔 전체|다리 한 발씩|온몸 부르르")
+    tx = T("SHX", ".6,2.0,3.2,4.4,5.8")
+    cur = -1
+    for k, tk in enumerate(tx):
+        if t > tk:
+            cur = k
+    jit = 6 * math.sin(t * 40) if cur >= 0 else 0
+    person(c, x + (jit if cur == 4 else 0), y, s)
+    zones = [(y - 180 * s, 0), (y + 15 * s, 105), (y - 80 * s, 100), (y + 160 * s, 40), (y - 40 * s, 0)]
+    if cur >= 0:
+        zy, zx = zones[cur]
+        for sd in ((-1, 1) if zx else (0,)):
+            for q in range(3):
+                xx = x + sd * (zx * s + 40 + q * 18) if zx else x + (q - 1) * 120 * s
+                c.line([(xx - 10, zy - 30 + jit), (xx + 10, zy + 30 - jit)], col=GOLD, w=6, raw=True)
+        if cur == 4:
+            glow(c, x, y, 330, GOLD, .35)
+    for k, lb in enumerate(labs):
+        on = 1 if k == cur else (.55 if k < cur else .25)
+        c.text((BW * .62, BH * .2 + k * 120), f"{k + 1}  {lb}", 50, col=A(GOLD if k == cur else WHITE, on), f=GAE, anchor="lm")
+
+
+def m_foot(c, t):
+    """foot basin with dissolving salt, 5-min ring. env FTS salt time, FTR ring time"""
+    title(c, t, "FTT", "소금 족욕 5분")
+    cx, cy = BW * .38, BH * .58
+    c.d.ellipse([*c.P(cx - 330, cy - 90), *c.P(cx + 330, cy + 170)], fill=(150, 110, 76, 255))
+    c.d.ellipse([*c.P(cx - 300, cy - 70), *c.P(cx + 300, cy + 120)], fill=A(WATER, .85))
+    for dx in (-90, 90):
+        c.d.ellipse([*c.P(cx + dx - 55, cy - 150), *c.P(cx + dx + 55, cy + 70)], fill=A(SKIN, .9))
+    ts = float(E("FTS", ".8"))
+    rnd = random.Random(2)
+    for k in range(26):
+        dl = rnd.uniform(0, .8)
+        u = (t - ts - dl) / .7
+        if u <= 0:
+            continue
+        x = cx + rnd.uniform(-220, 220)
+        yy = cy - 300 + min(1, u) * 300
+        a = 1 - ease((u - 1) / 1.5)
+        if a > 0:
+            c.ell(x, yy, 8, fill=A(SALTW, a))
+    for k in range(3):
+        u = ((t * .4) + k / 3) % 1
+        c.d.arc([*c.P(cx - 40 * k - 20, cy - 220 - 120 * u), *c.P(cx + 40 * k + 20, cy - 120 - 120 * u)], 200, 340, fill=A(WHITE, .4 * (1 - u)), width=int(4 * SS))
+    tr = float(E("FTR", "2.4"))
+    if t > tr:
+        rx, ry, rr = BW * .78, BH * .5, 150
+        g = ease((t - tr) / 2.5)
+        c.d.arc([*c.P(rx - rr, ry - rr), *c.P(rx + rr, ry + rr)], -90, -90 + 360 * g, fill=GOLD, width=int(22 * SS))
+        c.text((rx, ry), "5분", 64, col=WHITE, f=GAE)
+
+
+def m_note(c, t):
+    """notepad: one line gets written (typing). env NTL lines, NTX times"""
+    lines = L("NTL", "그 말을 듣고 서운했다|하고 싶은 말을 참았다")
+    tx = T("NTX", ".8,3.2")
+    x0, y0, x1, y1 = BW / 2 - 520, BH * .1, BW / 2 + 520, BH * .9
+    fast_shadow(c, x0, y0, x1, y1)
+    c.rrect(x0, y0, x1, y1, 16, fill=PAPER)
+    c.rrect(x0, y0, x1, y0 + 70, 16, fill=(250, 210, 110, 255))
+    for k in range(6):
+        yy = y0 + 170 + k * 100
+        c.line([(x0 + 60, yy + 30), (x1 - 60, yy + 30)], col=(200, 190, 170, 255), w=3, raw=True)
+    c.text((x0 + 70, y0 + 130), E("NTH", "지금 남아 있는 마음 한 줄"), 40, col=GREY, f=GAE, anchor="lm")
+    for k, ln in enumerate(lines):
+        n = int(max(0, t - tx[k]) / .09)
+        if n > 0:
+            c.text((x0 + 80, y0 + 250 + k * 200), ln[:n], 64, col=INK, f=PEN, anchor="lm")
+            if k > 0 or len(lines) == 1:
+                pass
+    if len(lines) > 1 and t > tx[1] - .2:
+        c.text((x0 + 80, y0 + 250 + 100), "또는", 34, col=GREY, f=GAE, anchor="lm", alpha=ease((t - tx[1] + .2) / .3))
+
+
+def m_cup(c, t):
+    """bedside glass: salt pinch drops & dissolves; warning stamp. env CPS salt time, CPW stamp time"""
+    title(c, t, "CPT", "")
+    cx, cy = BW * .36, BH * .55
+    ic_moon(c, BW * .12, BH * .16, 50, bg=(46, 41, 37, 255))
+    c.rrect(cx - 360, cy + 190, cx + 360, cy + 220, 8, fill=(140, 100, 70, 255))
+    c.d.polygon([c.P(cx - 120, cy - 220), c.P(cx + 120, cy - 220), c.P(cx + 95, cy + 190), c.P(cx - 95, cy + 190)], fill=(220, 235, 245, 90))
+    c.d.polygon([c.P(cx - 112, cy - 120), c.P(cx + 112, cy - 120), c.P(cx + 95, cy + 186), c.P(cx - 95, cy + 186)], fill=A(WATER, .55))
+    c.d.line([c.P(cx - 120, cy - 220), c.P(cx - 95, cy + 190)], fill=(255, 255, 255, 160), width=int(4 * SS))
+    ts = float(E("CPS", ".8"))
+    rnd = random.Random(3)
+    for k in range(12):
+        dl = rnd.uniform(0, .4)
+        u = (t - ts - dl) / .6
+        if u <= 0:
+            continue
+        x = cx + rnd.uniform(-50, 50)
+        yy = cy - 360 + min(1, u) * (240 + rnd.uniform(0, 200))
+        a = 1 - ease((u - 1) / 1.2)
+        if a > 0:
+            c.ell(x, yy, 7, fill=A(SALTW, a))
+    glow(c, cx + 380, cy - 60, 140, GOLD, .5)
+    tw = float(E("CPW", "2.6"))
+    stamp(c, BW * .74, BH * .45, E("CPL", "마시지 마세요"), 64, (t - tw) / .35, col=RED, rot=-6)
+
+
+def m_wind(c, t):
+    """room with two opposite windows: air arrows flow across, haze pushed out. env WDT start"""
+    title(c, t, "WDTT", "바람이 지나가는 길")
+    x0, y0, x1, y1 = room(c, win2=True)
+    t0 = float(E("WDT", ".6"))
+    wy = (y0 + y1) / 2
+    u0 = max(0, t - t0)
+    for q in range(5):
+        for j in range(4):
+            ph = (u0 * .45 + j / 4) % 1
+            px = x0 + (x1 - x0) * ph
+            py = wy + (q - 2) * 60
+            a = min(1, u0 / .6) * math.sin(ph * math.pi)
+            c.line([(px - 60, py), (px, py)], col=A(SKY, .9 * a), w=7, raw=True)
+            c.d.polygon([c.P(px, py - 14), c.P(px + 22, py), c.P(px, py + 14)], fill=A(SKY, .9 * a))
+    fade = ease(u0 / 3.0)
+    for k, (x, y) in enumerate(corners()):
+        glow(c, x, y, 120, FOG, .7 * (1 - fade))
+
+
+def m_shield(c, t):
+    """warm hands sweep down; translucent layers wrap the body. env SDX sweep start, SDD sweep dur"""
+    title(c, t, "SDT", "투명한 막 한 겹씩")
+    x, y, s = BW / 2, BH * .58, 1.05
+    t0, dd = float(E("SDX", ".6")), float(E("SDD", "3.0"))
+    person(c, x, y, s)
+    u = ease((t - t0) / dd)
+    hy = y - 320 * s + u * 600 * s
+    if 0 < u < 1:
+        for sd in (-1, 1):
+            c.ell(x + sd * 150 * s, hy, 34, fill=A(GOLD, .85))
+            glow(c, x + sd * 150 * s, hy, 80, GOLD, .5)
+    for k in range(3):
+        lu = ease((t - t0 - dd * (k + 1) / 3.2) / .6)
+        if lu > 0:
+            rx, ry = 230 * s + k * 34, 360 * s + k * 30
+            c.d.ellipse([*c.P(x - rx, y - 30 * s - ry), *c.P(x + rx, y - 30 * s + ry)], outline=A(SKY, .55 * lu), width=int(6 * SS))
+            glow(c, x, y - 30 * s, rx * .9, SKY, .12 * lu)
+
+
+def m_path(c, t):
+    """recap path with N steps lighting in turn. env PTL labels, PTX times"""
+    labs = L("PTL", "나가기 전|밖에서|문 앞|씻기|잠들기 전|아침")
+    tx = T("PTX", ",".join(str(.6 + 1.6 * k) for k in range(len(labs))))
+    n = len(labs)
+    for k in range(18):
+        u = k / 17
+        col = (int(40 + 200 * u), int(46 + 150 * u), int(96 + 40 * u), 70)
+        c.rrect(BW * u - 60, -40, BW * u + 60, BH + 40, 0, fill=col)
+    pts = [(BW * (k + .5) / n, BH * (.58 + (.12 if k % 2 else -.06))) for k in range(n)]
+    c.line([(-20, pts[0][1] + 40)] + pts + [(BW + 20, pts[-1][1] - 40)], col=(255, 255, 255, 80), w=10, seed=2)
+    for k, (x, y) in enumerate(pts):
+        on = ease((t - tx[k]) / .4)
+        glow(c, x, y, 90, GOLD, .6 * on)
+        c.ell(x, y, 44, fill=GOLD if on > .5 else (90, 90, 110, 255))
+        c.text((x, y), str(k + 1), 30, col=INK if on > .5 else WHITE, f=UIB)
+        sz = c.fit(labs[k], 40, BW / n - 10, GAE)
+        c.text((x, y + (90 if k % 2 == 0 else -90)), labs[k], sz, col=WHITE, f=GAE, alpha=.35 + .65 * on)
+
+
+MODES = {"fog": m_fog, "roomclear": m_roomclear, "clap": m_clap, "meter": m_meter, "body": m_body, "dust": m_dust,
+         "drain": m_drain, "dial": m_dial, "timeline": m_timeline, "two": m_two, "mimic": m_mimic, "signal": m_signal,
+         "trio": m_trio, "duck": m_duck, "shake": m_shake, "foot": m_foot, "note": m_note, "cup": m_cup, "wind": m_wind,
+         "shield": m_shield, "path": m_path}
+def frame(t):
+    c = Cv()
+    MODES[MODE](c, t * float(E("SPEED", 1)))
+    return c.im.resize((W, H), Image.LANCZOS)
+
+
+if OUT.endswith(".png"):
+    ims = [frame(x) for x in (STILL or [SEC - .2])]
+    if len(ims) == 1:
+        ims[0].save(OUT)
+    else:
+        sw = ims[0].width // 2
+        sh = ims[0].height // 2
+        sheet = Image.new("RGB", (sw * len(ims), sh))
+        for k, im in enumerate(ims):
+            sheet.paste(im.resize((sw, sh)), (k * sw, 0))
+        sheet.save(OUT)
+else:
+    p = subprocess.Popen(["ffmpeg", "-y", "-v", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-",
+                          "-c:v", "libx264", "-preset", "veryfast", "-crf", "20", "-pix_fmt", "yuv420p", OUT], stdin=subprocess.PIPE)
+    for i in range(N):
+        p.stdin.write(frame(i / FPS).tobytes())
+    p.stdin.close(); p.wait()
+print("ok", OUT)

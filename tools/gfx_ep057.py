@@ -1882,6 +1882,185 @@ MODES.update({"balloon": m_balloon, "spring": m_spring, "ball": m_ball, "timer10
               "wave": m_wave, "timer3": m_timer3, "cloud": m_cloud, "cord": m_cord, "props3": m_props3,
               "legend": m_legend, "roll": m_roll, "link": m_link, "snip": m_snip, "wind": m_wind, "outdoor": m_outdoor})
 
+
+
+def m_letter3(c, t):
+    """letter folded in 3 columns; columns fill with lines and labels; middle one glows"""
+    x0, x1, y0, y1 = BW * .18, BW * .82, BH * .10, BH * .95
+    fast_shadow(c, x0, y0, x1, y1, 10)
+    c.rrect(x0, y0, x1, y1, 10, fill=PAPER)
+    w = (x1 - x0) / 3
+    labs = [("고마웠던 것", MINT, "간직"), ("아팠던 것", CPINK, "보내기"), ("배운 것", SKY, "간직")]
+    for k, (lab, col, tag) in enumerate(labs):
+        cx = x0 + w * (k + .5)
+        if k:
+            c.line([(x0 + w * k, y0 + 10), (x0 + w * k, y1 - 10)], col=A(GREY, .5), w=3, raw=True)
+        u = ease((t - .5 - k * 1.0) / .6)
+        c.text((cx, y0 + 50), lab, 40, col=A(INK, u), f=GAE)
+        for q in range(5):
+            fr = (t - .8 - k * 1.0 - q * .12) / .3
+            c.line([(cx - w * .36, y0 + 130 + q * 80), (cx - w * .36 + w * .72 * min(1, max(0, fr)), y0 + 130 + q * 80)], col=A(col, .9), w=6, raw=True)
+        tg = ease((t - 3.6 - k * .2) / .4)
+        if tg > 0:
+            c.rrect(cx - 70, y1 - 90, cx + 70, y1 - 30, 30, fill=A(col, tg))
+            c.text((cx, y1 - 60), tag, 34, col=INK, f=UIB, alpha=tg)
+    hl = ease((t - 4.4) / .5)
+    if hl > 0:
+        c.rrect(x0 + w + 8, y0 + 8, x0 + 2 * w - 8, y1 - 8, 8, outline=A(RED, hl), w=7)
+
+
+def m_roles(c, t):
+    """two role cards flip: what this person taught me"""
+    cards = E("RLL", "사랑받는 법을|알려 준 사람#나를 지키는 법을|배우게 한 사람").split("#")
+    for k, cd in enumerate(cards):
+        cx = BW * (.3 + .4 * k)
+        st = .6 + k * 1.2
+        f = (t - st) / .6
+        sx = abs(math.cos(min(1, max(0, f)) * math.pi)) if 0 < f < 1 else 1
+        side = f >= .5
+        w, h = 300 * max(.04, sx), 250
+        y = BH * .5
+        if side:
+            glow(c, cx, y, 280, GOLD, .3)
+        fast_shadow(c, cx - w, y - h, cx + w, y + h, 24)
+        c.rrect(cx - w, y - h, cx + w, y + h, 24, fill=CREAM if side else (90, 80, 140, 255))
+        if sx > .3:
+            if side:
+                for q, ln in enumerate(cd.split('|')):
+                    c.text((cx, y - 40 + q * 80), ln, 52, col=INK, f=GAE, scale=sx)
+                c.text((cx, y - 170), "역할", 40, col=RED, f=UIB, scale=sx)
+            else:
+                c.text((cx, y), "?", 110, col=GOLD, f=GAE, scale=sx)
+    titl(c, t, "그 사람은 어떤 역할이었을까?", 0.0)
+
+
+def m_keepgo(c, t):
+    """memories sort into 'keep' and 'let go'"""
+    lx, rx = BW * .25, BW * .75
+    for x, lab, col in ((lx, "간직해요", MINT), (rx, "내려놓아요", CPINK)):
+        c.rrect(x - 300, BH * .55, x + 300, BH * .98, 30, fill=A(col, .25), outline=A(col, 1), w=6)
+        c.text((x, BH * .62), lab, 54, col=col, f=GAE)
+    items = [("같이 웃었던 순간", 0), ("알게 된 것들", 0), ("미련", 1), ("원망", 1), ("그때 이렇게 했더라면", 1)]
+    P_ = [(lx, BH * .74), (lx, BH * .86), (rx - 130, BH * .72), (rx + 130, BH * .72), (rx, BH * .86)]
+    for k, (txt, side) in enumerate(items):
+        st = .5 + k * .7
+        u = ease((t - st) / .7)
+        if t < st:
+            continue
+        sx, sy = BW / 2, BH * .12
+        ex, ey = P_[k]
+        x, y = sx + (ex - sx) * u, sy + (ey - sy) * u - 120 * math.sin(u * math.pi)
+        w = c.tw(txt, 40, GAE) + 50
+        c.rrect(x - w / 2, y - 34, x + w / 2, y + 34, 16, fill=CREAM)
+        c.text((x, y), txt, 40, col=INK, f=GAE)
+
+
+def m_fourways(c, t):
+    """four paths a cord reconnects through"""
+    labs = [("손끝", "프로필"), ("물건", "선물·사진"), ("장소", "카페·길"), ("머릿속", "하지 못한 말")]
+    cx, cy = BW / 2, BH * .55
+    c.ell(cx, cy, 70, fill=HEART)
+    c.text((cx, cy), "나", 50, col=WHITE, f=GAE)
+    pos = [(-.36, -.30), (.36, -.30), (-.36, .32), (.36, .32)]
+    for k, (a, b) in enumerate(labs):
+        u = ease((t - .5 - k * .6) / .5)
+        if u <= 0:
+            continue
+        px, py = cx + pos[k][0] * BW, cy + pos[k][1] * BH
+        c.line([(cx, cy), (cx + (px - cx) * u, cy + (py - cy) * u)], col=A(REDT, .8), w=6, raw=True)
+        if u > .9:
+            c.rrect(px - 170, py - 70, px + 170, py + 70, 26, fill=CREAM)
+            c.text((px, py - 18), f"{k + 1}. {a}", 46, col=INK, f=GAE)
+            c.text((px, py + 34), b, 34, col=GREY, f=GAE)
+    titl(c, t, "끈이 다시 이어지는 네 가지 길", 0.0)
+
+
+def m_phonepause(c, t):
+    """finger approaches the profile, stops; question bubble"""
+    px, py = BW * .62, BH * .55
+    c.rrect(px - 170, py - 320, px + 170, py + 320, 40, fill=(40, 42, 54, 255))
+    c.rrect(px - 150, py - 290, px + 150, py + 290, 26, fill=(70, 80, 110, 255))
+    c.ell(px, py - 150, 70, fill=(150, 160, 190, 255))
+    c.rrect(px - 110, py - 50, px + 110, py - 20, 10, fill=(150, 160, 190, 255))
+    c.rrect(px - 90, py + 120, px + 90, py + 180, 30, fill=(110, 130, 220, 255))
+    c.text((px, py + 150), "프로필", 32, col=WHITE, f=UIB)
+    u = ease((t - .4) / 1.0)
+    hx, hy = BW * .05 + (px - BW * .05 - 40) * u, py + 400 - 230 * u
+    c.rrect(hx - 70, hy, hx + 70, hy + 200, 50, fill=SKIN)
+    c.rrect(hx + 30, hy - 120, hx + 66, hy + 20, 18, fill=SKIN)
+    if t > 1.5:
+        stamp(c, px - 10, py + 150, "잠깐", 46, (t - 1.5) / .3, col=RED, rot=-6)
+    bubble(c, BW * .30, BH * .14, "지금 정말 확인하고 싶은 게 뭐지?", 46, a=ease((t - 2.0) / .5))
+
+
+def m_box(c, t):
+    """photos and gifts drop into a box, lid closes"""
+    bx, by = BW / 2, BH * .78
+    for k, (ic_, dx) in enumerate((("photo", -120), ("gift", 0), ("photo", 120))):
+        u = ease((t - .3 - k * .5) / .6)
+        y = BH * .05 + (by - 60 - BH * .05) * u
+        x = bx + dx * (1 - .4 * u)
+        if ic_ == "photo":
+            c.rrect(x - 60, y - 75, x + 60, y + 75, 6, fill=WHITE)
+            c.rrect(x - 48, y - 62, x + 48, y + 40, 4, fill=(150, 180, 210, 255))
+        else:
+            c.rrect(x - 60, y - 55, x + 60, y + 55, 8, fill=CPINK)
+            c.line([(x, y - 55), (x, y + 55)], col=GOLD, w=10, raw=True)
+            c.line([(x - 60, y), (x + 60, y)], col=GOLD, w=10, raw=True)
+    c.rrect(bx - 300, by - 60, bx + 300, by + 180, 12, fill=(196, 150, 100, 255))
+    lid = ease((t - 2.0) / .6)
+    ly = by - 300 + 240 * lid
+    ang = (1 - lid) * .5
+    c.rrect(bx - 320, ly - 30, bx + 320, ly + 30, 10, fill=(176, 130, 84, 255))
+    titl(c, t, "버리지 말고, 상자에 닫아 두기", 2.4)
+
+
+def m_place(c, t):
+    """'그 사람의 장소' → '내 장소'"""
+    cx, cy = BW / 2, BH * .52
+    c.rrect(cx - 260, cy - 160, cx + 260, cy + 220, 20, fill=CREAM)
+    c.d.polygon([c.P(cx - 290, cy - 160), c.P(cx + 290, cy - 160), c.P(cx + 250, cy - 260), c.P(cx - 250, cy - 260)], fill=(200, 110, 90, 255))
+    for q in range(5):
+        c.line([(cx - 250 + q * 125, cy - 260), (cx - 250 + q * 125 - 20, cy - 160)], col=A(WHITE, .7), w=10, raw=True)
+    c.rrect(cx - 70, cy + 40, cx + 70, cy + 220, 8, fill=(110, 80, 60, 255))
+    c.text((cx, cy - 60), "카페", 60, col=INK, f=GAE)
+    old = 1 - ease((t - 1.6) / .5)
+    c.text((cx, BH * .06), "그 사람의 장소", 54, col=A(GREY, old), f=GAE)
+    if t > 1.0:
+        c.line([(cx - 200, BH * .06), (cx + 200, BH * .06)], col=A(RED, old), w=7, raw=True)
+    stamp(c, cx + 220, cy - 220, "내 장소", 60, (t - 2.0) / .4, col=MINT, rot=-8)
+    if t > 2.0:
+        glow(c, cx, cy, 380, GOLD, .25 * ease((t - 2.0) / .5))
+
+
+def m_note1(c, t):
+    """thought bubbles loop, then one line goes into a notebook which closes"""
+    hx, hy = BW * .22, BH * .55
+    person(c, hx, hy + 120, .5, col=(200, 190, 180, 255))
+    for k in range(3):
+        u = ((t * .9) + k * .33) % 1
+        if t < 1.6:
+            ang = u * 6.28
+            c.ell(hx + 120 * math.cos(ang), hy - 230 + 50 * math.sin(ang), 24, fill=A(WHITE, .8))
+    nx, ny = BW * .65, BH * .55
+    cl = ease((t - 2.6) / .5)
+    w = 300 * (1 - .5 * cl)
+    c.rrect(nx - w, ny - 200, nx + w, ny + 200, 12, fill=(120, 150, 210, 255))
+    c.rrect(nx - w + 14, ny - 186, nx + w - 14, ny + 186, 8, fill=PAPER)
+    if cl < .5:
+        fr = (t - 1.6) / .8
+        c.text((nx - w + 40, ny - 120), "하지 못한 말, 한 줄", 40, col=INK, f=PEN, frac=fr, anchor="lm")
+    else:
+        c.rrect(nx - w, ny - 200, nx + w, ny + 200, 12, fill=(120, 150, 210, 255))
+    if t > 1.6:
+        u = ease((t - 1.6) / .6)
+        c.line([(hx + 60, hy - 230), (hx + 60 + (nx - w - hx - 60) * u, hy - 230 + (ny - 120 - hy + 230) * u)], col=A(GOLD, .7), w=5, raw=True)
+    titl(c, t, "머릿속에서 굴리지 말고, 종이에 내려놓기", 2.8, sz=50)
+
+
+MODES.update({"letter3": m_letter3, "roles": m_roles, "keepgo": m_keepgo, "fourways": m_fourways,
+              "phonepause": m_phonepause, "box": m_box, "place": m_place, "note1": m_note1})
+
 def frame(t):
     c = Cv()
     MODES[MODE](c, max(0.0, t - float(E("OFF", 0))) * float(E("SPEED", 1)))

@@ -10,26 +10,38 @@
  "hook": "억지로 잊을수록|더 생각나는 이유",
  "line_vis": [
   0,
-  1,
-  2,
+  [
+   1,
+   2
+  ],
   3,
   4,
   5,
   6,
-  7,
-  8,
-  9
+  [
+   7,
+   8
+  ],
+  [
+   9,
+   10
+  ],
+  11,
+  12
  ],
  "visuals": [
+  "gfx_balloon.mp4",
   "img_00.jpg",
-  "img_00.jpg",
-  "img_00.jpg",
+  "gfx_spring.mp4",
+  "gfx_ball.mp4",
+  "gfx_timer10.mp4",
   "img_01.jpg",
-  "img_01.jpg",
+  "gfx_tags.mp4",
   "img_02.jpg",
-  "img_02.jpg",
+  "gfx_wave.mp4",
   "img_03.jpg",
-  "img_03.jpg",
+  "gfx_timer3.mp4",
+  "gfx_cloud.mp4",
   "img_04.jpg"
  ],
  "seed": 571,

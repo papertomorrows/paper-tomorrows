@@ -9,29 +9,49 @@
  "cap_lead": 0.1,
  "hook": "실 한 가닥으로|그 사람과의 끈 끊는 법",
  "line_vis": [
-  0,
-  1,
+  [
+   0,
+   1
+  ],
   2,
   3,
   4,
   5,
-  6,
-  7,
-  8,
-  9,
-  10
+  [
+   6,
+   7
+  ],
+  [
+   8,
+   9
+  ],
+  [
+   10,
+   11
+  ],
+  12,
+  [
+   13,
+   14
+  ],
+  15
  ],
  "visuals": [
+  "img_06.jpg",
+  "gfx_cord.mp4",
+  "gfx_props3.mp4",
+  "gfx_legend.mp4",
   "img_00.jpg",
-  "img_00.jpg",
-  "img_00.jpg",
-  "img_00.jpg",
+  "gfx_roll.mp4",
   "img_01.jpg",
-  "img_01.jpg",
+  "gfx_link.mp4",
+  "gfx_breath.mp4",
   "img_02.jpg",
   "img_03.jpg",
+  "gfx_snip.mp4",
+  "gfx_wind.mp4",
   "img_04.jpg",
-  "img_04.jpg",
+  "gfx_outdoor.mp4",
   "img_05.jpg"
  ],
  "seed": 572,

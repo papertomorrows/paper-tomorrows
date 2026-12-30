@@ -1,8 +1,7 @@
 {
  "id": "asr_ep057_shorts",
- "status": "done-ep057",
+ "status": "ready-asr2",
  "shorts": [
-  "specs/pyog_sh157_feel.json",
   "specs/pyog_sh158_thread.json"
  ]
 }

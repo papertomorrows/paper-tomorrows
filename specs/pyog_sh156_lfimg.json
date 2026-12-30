@@ -1,0 +1,47 @@
+{
+ "id": "pyog_sh156_lfimg",
+ "status": "ready-ep056-img",
+ "assets": {
+  "style": "Cinematic photoreal film still, a strikingly beautiful original fictional Korean woman in her mid twenties with clear luminous skin, bright warm gentle eyes, shoulder-length softly wavy chestnut brown hair, cozy modern Korean apartment with warm wooden tones and green plants, lighting exactly as described in the scene, shallow depth of field, subtle film grain, wide 16:9 composition with one clear subject, her face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+  "size": [
+   1920,
+   1080
+  ],
+  "animate": [],
+  "voices": [],
+  "images": [
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits at her desk in the evening wearing a grey hoodie, closing a planner notebook with a tired frustrated sigh, her forehead resting on one hand, a week of good intentions given up."
+   },
+   {
+    "plain": true,
+    "prompt": "A little girl with dark hair seen from behind, wearing a simple 1970s dress, standing alone in a humble old Istanbul shared courtyard with many small wooden doors and laundry lines, looking up at the bright sky, warm nostalgic golden light, a feeling of a big dream. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, no faces visible, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "Seen from far behind the stage, the dark silhouette of a female singer in a sparkling dress standing on a big concert stage, arms open toward a huge cheering crowd, golden spotlights and sparkling light beams, the moment a star is born. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, no faces visible, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "A small cozy boutique storefront on a quiet street in the morning, a blank light wooden sign above the door waiting for a name, green plants, warm sunlight, hopeful new beginning. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, no faces visible, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits at her desk in front of an open laptop in the morning wearing a smart beige blazer, eyes gently closed for a moment before starting work, one hand resting on the desk lightly closed, a calm determined expression."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits at a sunny cafe table in the afternoon wearing a light blue shirt, pausing mid moment with a small surprised gentle smile as if she just remembered something important, a cup of tea in front of her."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She looks at her own reflection in a single round bathroom mirror in the evening wearing a grey hoodie, a tired resigned expression, soft dim light, only one reflection visible."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She writes a determined plan in a notebook at her desk late at night wearing a grey hoodie, under a warm desk lamp, a hopeful determined expression."
+   }
+  ]
+ }
+}

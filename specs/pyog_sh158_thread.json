@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh158_thread",
- "status": "done-ep057",
+ "status": "ready-ep057-revoice",
  "hook_size": 88,
  "hook_hi": 1,
  "gap": 0.3,
@@ -71,7 +71,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "끝난 사이인데도 그 사람 생각이 자꾸 난다면, 아직 보이지 않는 끈이 이어져 있는 거예요.",
-    "caption": "끝난 사이인데도 그 사람 생각이 자꾸 난다면, 아직 보이지 않는 끈이 이어져 있는 거예요."
+    "caption": "끝난 사이인데도 그 사람 생각이 자꾸 난다면, 아직 보이지 않는 끈이 이어져 있는 거예요.",
+    "skip": true
    },
    {
     "name": "l01",
@@ -79,8 +80,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "오늘은 그 끈을, 실 한 가닥으로 내 눈앞에서 끊어 볼 거예요.",
-    "caption": "오늘은 그 끈을, 실 한 가닥으로 내 눈앞에서 끊어 볼 거예요."
+    "text": "오늘은 실 한 가닥으로, 그 끈을 눈앞에서 끊어 볼 거예요.",
+    "caption": "오늘은 실 한 가닥으로, 그 끈을 눈앞에서 끊어 볼 거예요."
    },
    {
     "name": "l02",
@@ -89,7 +90,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "빨간 실이 있다면 더 좋아요. 인연을 묶어 준다는 월하노인의 붉은 실처럼요.",
-    "caption": "빨간 실이 있다면 더 좋아요. 인연을 묶어 준다는 월하노인의 붉은 실처럼요."
+    "caption": "빨간 실이 있다면 더 좋아요. 인연을 묶어 준다는 월하노인의 붉은 실처럼요.",
+    "skip": true
    },
    {
     "name": "l03",
@@ -98,7 +100,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "먼저 창문을 조금 열어 두세요. 끊어진 끈이 빠져나갈 길이에요.",
-    "caption": "먼저 창문을 조금 열어 두세요. 끊어진 끈이 빠져나갈 길이에요."
+    "caption": "먼저 창문을 조금 열어 두세요. 끊어진 끈이 빠져나갈 길이에요.",
+    "skip": true
    },
    {
     "name": "l04",
@@ -107,7 +110,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그 사람에게 서운했던 것들을 종이에 적고, 돌돌 말아요.",
-    "caption": "그 사람에게 서운했던 것들을 종이에 적고, 돌돌 말아요."
+    "caption": "그 사람에게 서운했던 것들을 종이에 적고, 돌돌 말아요.",
+    "skip": true
    },
    {
     "name": "l05",
@@ -116,7 +120,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "실 한쪽은 그 종이에 묶고, 다른 쪽은 내 왼손 검지에 한 바퀴 감아요. 이 실이, 나와 그 사람을 이어 온 끈이에요.",
-    "caption": "실 한쪽은 그 종이에 묶고, 다른 쪽은 내 왼손 검지에 한 바퀴 감아요. 이 실이, 나와 그 사람을 이어 온 끈이에요."
+    "caption": "실 한쪽은 그 종이에 묶고, 다른 쪽은 내 왼손 검지에 한 바퀴 감아요. 이 실이, 나와 그 사람을 이어 온 끈이에요.",
+    "skip": true
    },
    {
     "name": "l06",
@@ -125,7 +130,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "눈을 감고, 숨을 세 번 깊게 쉬어요. 그리고 속으로 마지막 인사를 해요. 고마웠어. 이제 각자의 길로 가자.",
-    "caption": "눈을 감고, 숨을 세 번 깊게 쉬어요. 그리고 속으로 마지막 인사를 해요. 고마웠어. 이제 각자의 길로 가자."
+    "caption": "눈을 감고, 숨을 세 번 깊게 쉬어요. 그리고 속으로 마지막 인사를 해요. 고마웠어. 이제 각자의 길로 가자.",
+    "skip": true
    },
    {
     "name": "l07",
@@ -134,7 +140,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "준비가 되면, 실 한가운데를 싹둑 잘라요.",
-    "caption": "준비가 되면, 실 한가운데를 싹둑 잘라요."
+    "caption": "준비가 되면, 실 한가운데를 싹둑 잘라요.",
+    "skip": true
    },
    {
     "name": "l08",
@@ -142,8 +149,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "그리고 창문 쪽으로 숨을 길게 내쉬어요. 끈이 끊긴 자리로, 바람이 지나가요.",
-    "caption": "그리고 창문 쪽으로 숨을 길게 내쉬어요. 끈이 끊긴 자리로, 바람이 지나가요."
+    "text": "그다음, 창문 쪽으로 숨을 길게 내쉬어요. 끈이 끊긴 자리로, 바람이 지나가요.",
+    "caption": "그다음, 창문 쪽으로 숨을 길게 내쉬어요. 끈이 끊긴 자리로, 바람이 지나가요."
    },
    {
     "name": "l09",
@@ -152,7 +159,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "서운했던 종이는 실과 함께 뭉쳐서, 오늘 안에 집 밖으로 내보내요.",
-    "caption": "서운했던 종이는 실과 함께 뭉쳐서, 오늘 안에 집 밖으로 내보내요."
+    "caption": "서운했던 종이는 실과 함께 뭉쳐서, 오늘 안에 집 밖으로 내보내요.",
+    "skip": true
    },
    {
     "name": "l10",
@@ -161,10 +169,11 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "여러분이 오늘 끊고 싶은 끈은 어떤 끈이에요? 이름은 말고, 어떤 관계였는지만 댓글로 남겨 주세요.",
-    "caption": "여러분이 오늘 끊고 싶은 끈은 어떤 끈이에요? 이름은 말고, 어떤 관계였는지만 댓글로 남겨 주세요."
+    "caption": "여러분이 오늘 끊고 싶은 끈은 어떤 끈이에요? 이름은 말고, 어떤 관계였는지만 댓글로 남겨 주세요.",
+    "skip": true
    }
   ],
-  "images": [
+  "_images": [
    {
     "plain": true,
     "prompt": "Close-up of a woman's hand opening a window slightly at night, the sheer curtain starting to move in the breeze, city lights faint outside. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no watermark, no brand logos."
@@ -190,6 +199,6 @@
     "prompt": "She stands by an open window at night wearing a soft dusty pink knit sweater, the curtain flowing in the breeze, smiling with a light free relieved expression, eyes bright."
    }
   ],
-  "music": "Delicate harp and soft celesta playing a flowing magical melody that gently grows and varies, warm airy strings and a soft shimmering pad, a hushed sacred yet cozy feeling like a gentle moonlit night ritual of letting go and fresh air through an open window, comforting and hopeful, major key, 72 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no percussion, not dark, not eerie, not mysterious, not scary, not sad"
+  "_music": "Delicate harp and soft celesta playing a flowing magical melody that gently grows and varies, warm airy strings and a soft shimmering pad, a hushed sacred yet cozy feeling like a gentle moonlit night ritual of letting go and fresh air through an open window, comforting and hopeful, major key, 72 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no percussion, not dark, not eerie, not mysterious, not scary, not sad"
  }
 }

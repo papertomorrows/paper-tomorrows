@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh154_water",
- "status": "done-ep056",
+ "status": "ready-ep056-revoice",
  "hook_size": 88,
  "hook_hi": 1,
  "gap": 0.3,
@@ -71,7 +71,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "물 한 컵이면, 오늘 밤 다시 태어날 수 있어요.",
-    "caption": "물 한 컵이면, 오늘 밤 다시 태어날 수 있어요."
+    "caption": "물 한 컵이면, 오늘 밤 다시 태어날 수 있어요.",
+    "skip": true
    },
    {
     "name": "l01",
@@ -80,7 +81,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "방 불을 끄고, 작은 불빛 하나만 남겨요. 그리고 천천히 숨을 세 번 쉬어요.",
-    "caption": "방 불을 끄고, 작은 불빛 하나만 남겨요. 그리고 천천히 숨을 세 번 쉬어요."
+    "caption": "방 불을 끄고, 작은 불빛 하나만 남겨요. 그리고 천천히 숨을 세 번 쉬어요.",
+    "skip": true
    },
    {
     "name": "l02",
@@ -89,7 +91,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "지금 앉은 이 자리가, 예전의 나와 새로운 나 사이의 문턱이에요.",
-    "caption": "지금 앉은 이 자리가, 예전의 나와 새로운 나 사이의 문턱이에요."
+    "caption": "지금 앉은 이 자리가, 예전의 나와 새로운 나 사이의 문턱이에요.",
+    "skip": true
    },
    {
     "name": "l03",
@@ -97,7 +100,7 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "종이 한 장에, 지금까지의 나를 붙잡던 말을 적어요. \"나는 원래 이래\" 같은 말이요.",
+    "text": "종이 한 장에, 지금까지의 나를 붙잡던 말을 적어요. 나는 원래 이래, 같은 말이요.",
     "caption": "종이 한 장에, 지금까지의 나를 붙잡던 말을 적어요. \"나는 원래 이래\" 같은 말이요."
    },
    {
@@ -107,7 +110,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "잘게 찢어서 물 컵에 넣고, 종이가 물에 풀어지는 걸 가만히 지켜봐요.",
-    "caption": "잘게 찢어서 물 컵에 넣고, 종이가 물에 풀어지는 걸 가만히 지켜봐요."
+    "caption": "잘게 찢어서 물 컵에 넣고, 종이가 물에 풀어지는 걸 가만히 지켜봐요.",
+    "skip": true
    },
    {
     "name": "l05",
@@ -116,7 +120,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "다른 종이에는, 새로 태어날 나에게 붙일 새 이름을 적어요.",
-    "caption": "다른 종이에는, 새로 태어날 나에게 붙일 새 이름을 적어요."
+    "caption": "다른 종이에는, 새로 태어날 나에게 붙일 새 이름을 적어요.",
+    "skip": true
    },
    {
     "name": "l06",
@@ -124,8 +129,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "두 손으로 감싸 쥐고, 눈을 감고, 새 이름을 속으로 세 번 불러요.",
-    "caption": "두 손으로 감싸 쥐고, 눈을 감고, 새 이름을 속으로 세 번 불러요."
+    "text": "두 손으로 꼭 감싸고, 눈을 감고, 새 이름을 속으로 세 번 불러요.",
+    "caption": "두 손으로 꼭 감싸고, 눈을 감고, 새 이름을 속으로 세 번 불러요."
    },
    {
     "name": "l07",
@@ -134,7 +139,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "눈을 뜨고, 종이 위에 숨을 한 번 길게 불어 넣어요. 이름에 생명을 불어넣는 거예요.",
-    "caption": "눈을 뜨고, 종이 위에 숨을 한 번 길게 불어 넣어요. 이름에 생명을 불어넣는 거예요."
+    "caption": "눈을 뜨고, 종이 위에 숨을 한 번 길게 불어 넣어요. 이름에 생명을 불어넣는 거예요.",
+    "skip": true
    },
    {
     "name": "l08",
@@ -142,8 +148,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "종이 조각은 건져 내고, 물을 흘려보내요. 예전의 나도 그 물과 함께 흘러가요.",
-    "caption": "종이 조각은 건져 내고, 물을 흘려보내요. 예전의 나도 그 물과 함께 흘러가요."
+    "text": "찢은 종이 조각은 건져 내고, 물을 흘려보내요. 예전의 나도 그 물과 함께 흘러가요.",
+    "caption": "찢은 종이 조각은 건져 내고, 물을 흘려보내요. 예전의 나도 그 물과 함께 흘러가요."
    },
    {
     "name": "l09",
@@ -152,7 +158,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "이제 불을 켜요. 이 방에 있는 건, 새 이름의 나예요.",
-    "caption": "이제 불을 켜요. 이 방에 있는 건, 새 이름의 나예요."
+    "caption": "이제 불을 켜요. 이 방에 있는 건, 새 이름의 나예요.",
+    "skip": true
    },
    {
     "name": "l10",
@@ -161,10 +168,11 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "새 이름에 담고 싶은 느낌, 댓글에 한 단어로 남겨 주세요.",
-    "caption": "새 이름에 담고 싶은 느낌, 댓글에 한 단어로 남겨 주세요."
+    "caption": "새 이름에 담고 싶은 느낌, 댓글에 한 단어로 남겨 주세요.",
+    "skip": true
    }
   ],
-  "images": [
+  "_images": [
    {
     "prompt": "She sits at her light oak desk in her cozy room in the early evening wearing a soft cream knit cardigan, smiling gently at the camera, both hands resting on the desk beside a blank notebook and a pen, warm lamp light."
    },
@@ -281,6 +289,6 @@
     "prompt": "She sits at her desk in front of an open laptop in the morning wearing a smart beige blazer, eyes closed for a moment before starting work, one hand lightly closed into a gentle fist, calm determined expression."
    }
   ],
-  "music": "Soft warm felt piano playing a slow tender flowing melody that gently evolves and varies across phrases, delicate celesta and harp sparkles like candlelight, warm soft string pad, a hushed sacred magical yet cozy feeling like a quiet candlelit night ritual of renewal, comforting and gently hopeful, major key, 70 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no percussion, not dark, not eerie, not mysterious, not scary, not sad"
+  "_music": "Soft warm felt piano playing a slow tender flowing melody that gently evolves and varies across phrases, delicate celesta and harp sparkles like candlelight, warm soft string pad, a hushed sacred magical yet cozy feeling like a quiet candlelit night ritual of renewal, comforting and gently hopeful, major key, 70 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no percussion, not dark, not eerie, not mysterious, not scary, not sad"
  }
 }

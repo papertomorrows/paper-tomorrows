@@ -1469,7 +1469,7 @@ def m_props(c, t):
     r = ease((t - 2.4) / .5)
     if r > 0:
         c.text((BW * .8, y - 230), "예전의 나를 데려가요", 42, col=SKY, f=GAE, alpha=r)
-        c.text((BW / 2, BH * .04), "그리고 숨 한 번은, 새 이름을 깨워요", 54, col=GOLD, f=GAE, alpha=ease((t - 3.2) / .5))
+        c.text((BW / 2, BH * .04), "그리고 숨결은, 새 이름을 깨워요", 54, col=GOLD, f=GAE, alpha=ease((t - 3.2) / .5))
 
 
 def m_choice(c, t):

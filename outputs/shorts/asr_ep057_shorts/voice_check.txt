@@ -1,61 +1,12 @@
-voice check: 8/21 lines flagged
-
-ok pyog_sh157_feel l00 match=1.000
-  SAY: 그 사람, 잊으려고 할수록 더 생각나죠?
-  HEARD: 그 사람, 잊으려고 할수록 더 생각나죠?
-
-ok pyog_sh157_feel l01 match=1.000
-  SAY: 생각하지 말아야지 하고 꾹 누르면, 그 감정은 사라지지 않고 안에 남아요.
-  HEARD: 생각하지 말아야지 하고 꾹 누르면 그 감정은 사라지지 않고 안에 남아요.
-
-!! pyog_sh157_feel l02 match=1.000
-  SAY: 그래서 밀어낼수록, 더 자주 튀어나오기 쉬워요.
-  HEARD: 그래서 밀어낼수록 더 자주 튀어나오기 쉬워요.
-  PAUSE 0.54s between [그래서] and [더]
-
-!! pyog_sh157_feel l03 match=0.939
-  SAY: 방법은 반대예요. 딱 십 분만, 그 사람을 제대로 떠올려 보세요.
-  HEARD: 방법은 반대예요 딱 10분만 그 사람을 제대로 떠올려 보세요
-  DIFF replace: [대예요딱|십|분만그사] -> [10]
-
-ok pyog_sh157_feel l04 match=1.000
-  SAY: 조용한 곳에 앉아 타이머를 맞추고, 올라오는 감정에 속으로 이름을 붙여요.
-  HEARD: 조용한 곳에 앉아 타이머를 맞추고 올라오는 감정에 속으로 이름을 붙여요.
-
-!! pyog_sh157_feel l05 match=0.977
-  SAY: 아, 지금 서운하구나. 지금 화가 나는구나. 지금 그립구나.
-  HEARD: 지금 서운하구나 지금 화가 나는구나 지금 그립구나.
-  DIFF delete: [|아|지금서운] -> []
-  PAUSE 0.44s between [] and [서운하구나]
-  PAUSE 0.52s between [지금] and []
-
-!! pyog_sh157_feel l06 match=1.000
-  SAY: 눈물이 나면 울어도 괜찮아요. 감정이 다 지나갈 때까지, 그냥 지켜봐 주세요.
-  HEARD: 눈물이 나면 울어도 괜찮아요. 감정이 다 지나갈 때까지 그냥 지켜봐주세요.
-  PAUSE 0.51s between [나면] and [괜찮아요.]
-  PAUSE 0.55s between [감정이] and [지나갈]
-
-!! pyog_sh157_feel l07 match=0.958
-  SAY: 너무 힘들면 멈춰도 괜찮아요. 오늘은 삼 분이어도 충분해요.
-  HEARD: 너무 힘들면 멈춰도 괜찮아요. 오늘은 3분이어도 충분해요.
-  DIFF replace: [요오늘은|삼|분이어도] -> [3]
-
-ok pyog_sh157_feel l08 match=1.000
-  SAY: 끝까지 느껴 준 감정은, 조금씩 지나가요.
-  HEARD: 끝까지 느껴준 감정은 조금씩 지나가요.
-
-ok pyog_sh157_feel l09 match=1.000
-  SAY: 요즘 여러분이 가장 많이 느끼는 감정은 뭐예요? 한 단어로 댓글에 남겨 주세요.
-  HEARD: 요즘 여러분이 가장 많이 느끼는 감정은 뭐예요? 한 단어로 댓글에 남겨주세요.
+voice check: 1/11 lines flagged
 
 ok pyog_sh158_thread l00 match=1.000
   SAY: 끝난 사이인데도 그 사람 생각이 자꾸 난다면, 아직 보이지 않는 끈이 이어져 있는 거예요.
   HEARD: 끝난 사이인데도 그 사람 생각이 자꾸 난다면 아직 보이지 않는 끈이 이어져 있는 거예요.
 
-!! pyog_sh158_thread l01 match=1.000
-  SAY: 오늘은 그 끈을, 실 한 가닥으로 내 눈앞에서 끊어 볼 거예요.
-  HEARD: 오늘은 그 끈을 실 한 가닥으로 내 눈앞에서 끊어볼 거예요.
-  PAUSE 0.68s between [가닥으로] and [눈앞에서]
+ok pyog_sh158_thread l01 match=1.000
+  SAY: 오늘은 실 한 가닥으로, 그 끈을 눈앞에서 끊어 볼 거예요.
+  HEARD: 오늘은 실 한 가닥으로 그 끈을 눈앞에서 끊어 볼 거예요.
 
 ok pyog_sh158_thread l02 match=1.000
   SAY: 빨간 실이 있다면 더 좋아요. 인연을 묶어 준다는 월하노인의 붉은 실처럼요.
@@ -82,10 +33,9 @@ ok pyog_sh158_thread l07 match=1.000
   SAY: 준비가 되면, 실 한가운데를 싹둑 잘라요.
   HEARD: 준비가 되면 실 한가운데를 싹둑 잘라요.
 
-!! pyog_sh158_thread l08 match=1.000
-  SAY: 그리고 창문 쪽으로 숨을 길게 내쉬어요. 끈이 끊긴 자리로, 바람이 지나가요.
-  HEARD: 그리고 창문 쪽으로 숨을 길게 내쉬어요. 끈이 끊긴 자리로 바람이 지나가요.
-  PAUSE 0.58s between [그리고] and [쪽으로]
+ok pyog_sh158_thread l08 match=1.000
+  SAY: 그다음, 창문 쪽으로 숨을 길게 내쉬어요. 끈이 끊긴 자리로, 바람이 지나가요.
+  HEARD: 그 다음 창문 쪽으로 숨을 길게 내쉬어요. 끈이 끊긴 자리로 바람이 지나가요.
 
 ok pyog_sh158_thread l09 match=1.000
   SAY: 서운했던 종이는 실과 함께 뭉쳐서, 오늘 안에 집 밖으로 내보내요.

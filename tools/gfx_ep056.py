@@ -1368,6 +1368,137 @@ def m_hand(c, t):
 MODES = {"lightdial": m_lightdial, "breath": m_breath, "threshold": m_threshold, "dissolve": m_dissolve,
          "breathname": m_breathname, "lighton": m_lighton, "namecards": m_namecards, "notepad": m_notepad,
          "cards": m_cards, "luxmorph": m_luxmorph, "mood": m_mood, "hand": m_hand}
+
+
+def m_labels(c, t):
+    """names we call ourselves stick on a figure, then a repeat loop. env LBL"""
+    labs = L("LBL", "나는 원래 이래|나는 늘 이 모양이야|또 참는 사람|또 미루는 사람")
+    cx, cy = BW / 2, BH * .56
+    person(c, cx, cy, .9 if not VERT else .7, col=(150, 142, 132, 255))
+    pos = [(-.30, -.30), (.30, -.22), (-.32, .18), (.31, .26)]
+    for k, lb in enumerate(labs):
+        u = ease((t - .5 - k * .55) / .4)
+        if u <= 0:
+            continue
+        px, py = cx + pos[k % 4][0] * BW, cy + pos[k % 4][1] * BH
+        w = c.tw(lb, 46, GAE) + 50
+        sc = pop(u)
+        fast_shadow(c, px - w / 2, py - 40, px + w / 2, py + 40, 8)
+        c.rrect(px - w / 2 * sc, py - 40 * sc, px + w / 2 * sc, py + 40 * sc, 8, fill=NOTEY)
+        c.text((px, py), lb, 46, col=INK, f=GAE, scale=sc)
+    lu = ease((t - 3.0) / .8)
+    if lu > 0:
+        r = 140 if VERT else 120
+        ang0 = t * 2.2
+        pts = [(cx + r * 2.2 * math.cos(ang0 + a * 5.5 * lu), cy - 300 * (.7 if VERT else .9) + r * .35 * math.sin(ang0 + a * 5.5 * lu)) for a in [i / 40 for i in range(41)]]
+        c.line(pts, col=A(RED, .9), w=7, raw=True)
+        c.text((cx, BH * .04), "그래서 같은 일이 반복돼요", 56, col=CPINK, f=GAE, alpha=lu)
+
+
+def m_fork(c, t):
+    """karma: the worn path vs the path never chosen"""
+    a = ease((t - .2) / .6)
+    bx, by = BW / 2, BH * .95
+    jx, jy = BW / 2, BH * .55
+    c.line([(bx, by), (jx, jy)], col=A((170, 160, 150, 255), a), w=46, raw=True)
+    u1 = ease((t - .8) / .8)
+    c.line([(jx, jy), (jx - BW * .25 * u1, jy - BH * .36 * u1)], col=A((170, 160, 150, 255), a), w=46, raw=True)
+    for k in range(5):
+        fx = bx + (jx - bx) * (k / 5) + (k % 2) * 14 - 7
+        fy = by + (jy - by) * (k / 5)
+        c.ell(fx, fy, 9, fill=A((120, 110, 100, 255), a))
+    u2 = ease((t - 1.8) / .9)
+    if u2 > 0:
+        ex, ey = jx + BW * .25 * u2, jy - BH * .36 * u2
+        glow(c, ex, ey, 200, GOLD, .55 * u2)
+        c.line([(jx, jy), (ex, ey)], col=A(GOLD, .95), w=46, raw=True)
+    c.text((BW * .25, BH * .08), "늘 고르던 길", 50, col=A((190, 180, 170, 255), 1), f=GAE, alpha=u1)
+    c.text((BW * .75, BH * .08), "아직 안 골라 본 길", 50, col=GOLD, f=GAE, alpha=u2)
+    c.text((BW / 2, BH * .99), "카르마는 벌이 아니에요", 60, col=WHITE, f=GAE, alpha=ease((t - 2.6) / .6))
+
+
+def m_newgame(c, t):
+    """game character select: old self -> new name, new game"""
+    c.text((BW / 2, BH * .0), "캐릭터 선택", 56, col=CYEL, f=UIB, alpha=ease(t / .4))
+    sel = ease((t - 1.6) / .4)
+    for k, (cx, lab, sub, col) in enumerate(((BW * .3, "예전의 나", "늘 참는 사람", GREY), (BW * .7, "새 이름", "새로 태어난 나", GOLD))):
+        on = sel if k == 1 else 1 - sel
+        w, h = (190, 300) if not VERT else (180, 290)
+        y = BH * .47
+        if k == 1 and on > 0:
+            glow(c, cx, y, 300, GOLD, .5 * on)
+        c.rrect(cx - w, y - h, cx + w, y + h, 26, fill=(40, 38, 60, 255), outline=A(col, .4 + .6 * on), w=4 + 6 * on)
+        person(c, cx, y - 20, .55, col=col)
+        c.text((cx, y + 200), lab, 50, col=col, f=GAE)
+        c.text((cx, y + 255), sub, 36, col=A(WHITE, .7), f=GAE)
+    cx = BW * .3 + BW * .4 * sel
+    c.d.polygon([c.P(cx, BH * .47 - 320), c.P(cx - 26, BH * .47 - 360), c.P(cx + 26, BH * .47 - 360)], fill=WHITE)
+    b = ease((t - 2.6) / .4)
+    if b > 0:
+        blink = .6 + .4 * math.sin(t * 8)
+        c.rrect(BW / 2 - 170, BH * 1.0 - 40, BW / 2 + 170, BH * 1.0 + 40, 40, fill=A(GOLD, b * blink))
+        c.text((BW / 2, BH * 1.0), "새 판 시작", 46, col=INK, f=UIB, alpha=b)
+
+
+def pen_ic(c, x, y, s, a=1.0, ang=-0.6):
+    ca, sa = math.cos(ang), math.sin(ang)
+    P = lambda u, v: c.P(x + u * ca - v * sa, y + u * sa + v * ca)
+    c.d.polygon([P(-110 * s, -12 * s), P(80 * s, -12 * s), P(80 * s, 12 * s), P(-110 * s, 12 * s)], fill=A((60, 70, 110, 255), a))
+    c.d.polygon([P(80 * s, -12 * s), P(118 * s, 0), P(80 * s, 12 * s)], fill=A(CREAM, a))
+
+
+def m_props(c, t):
+    """paper x2, pen, glass of water pop in; then their roles"""
+    items = [(.2, "종이 두 장"), (.5, "펜 하나"), (.8, "물 한 컵")]
+    y = BH * .55
+    for k, (fx, lab) in enumerate(items):
+        u = ease((t - .4 - k * .5) / .4)
+        if u <= 0:
+            continue
+        x = BW * fx
+        sc = pop(u)
+        if k == 0:
+            for q in range(2):
+                c.rrect(x - 90 * sc + q * 24, y - 130 * sc + q * 18, x + 90 * sc + q * 24, y + 110 * sc + q * 18, 6, fill=PAPER if q else CREAM)
+        elif k == 1:
+            pen_ic(c, x, y, 1.1 * sc)
+        else:
+            glass(c, x, y + 130 * sc, 1.1 * sc)
+        c.text((x, y + 220), lab, 50, col=WHITE, f=GAE, alpha=u)
+    r = ease((t - 2.4) / .5)
+    if r > 0:
+        c.text((BW * .8, y - 230), "예전의 나를 데려가요", 42, col=SKY, f=GAE, alpha=r)
+        c.text((BW / 2, BH * .04), "그리고 숨 한 번은, 새 이름을 깨워요", 54, col=GOLD, f=GAE, alpha=ease((t - 3.2) / .5))
+
+
+def m_choice(c, t):
+    """share the name or keep it: both are fine"""
+    c.text((BW / 2, BH * .04), "알릴까, 간직할까", 60, col=GOLD, f=GAE, alpha=ease(t / .4))
+    for k, (cx, ic, lab, sub) in enumerate(((BW * .28, "mic", "세상에 알리기", "무대 이름 · 브랜드 이름"), (BW * .72, "lock", "나만 간직하기", "처음엔 이쪽을 추천"))):
+        u = ease((t - .6 - k * .6) / .4)
+        if u <= 0:
+            continue
+        y = BH * .52
+        w, h = 260, 260
+        if k == 1:
+            glow(c, cx, y, 280, GOLD, .4 * ease((t - 2.6) / .5))
+        fast_shadow(c, cx - w, y - h, cx + w, y + h, 26)
+        c.rrect(cx - w, y - h, cx + w, y + h, 26, fill=CREAM)
+        if ic == "mic":
+            c.rrect(cx - 34, y - 190, cx + 34, y - 80, 34, fill=INK)
+            c.line([(cx, y - 80), (cx, y - 30)], col=INK, w=8, raw=True)
+            c.line([(cx - 50, y - 30), (cx + 50, y - 30)], col=INK, w=8, raw=True)
+        else:
+            c.d.arc([*c.P(cx - 46, y - 200), *c.P(cx + 46, y - 110)], 180, 360, fill=INK, width=int(14 * SS))
+            c.rrect(cx - 70, y - 160, cx + 70, y - 40, 14, fill=GOLD)
+            c.ell(cx, y - 100, 14, fill=INK)
+        c.text((cx, y + 60), lab, 56, col=INK, f=GAE)
+        c.text((cx, y + 150), sub, 40, col=RED if k == 1 else GREY, f=GAE)
+    c.text((BW / 2, BH * .52), "or", 50, col=A(WHITE, .6), f=UIB, alpha=ease((t - 1.4) / .4))
+
+
+MODES.update({"labels": m_labels, "fork": m_fork, "newgame": m_newgame, "props": m_props, "choice": m_choice})
+
 def frame(t):
     c = Cv()
     MODES[MODE](c, t * float(E("SPEED", 1)))

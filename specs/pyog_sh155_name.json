@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh155_name",
- "status": "ready-ep056-revoice",
+ "status": "done-ep056",
  "hook_size": 88,
  "hook_hi": 1,
  "gap": 0.3,
@@ -66,8 +66,7 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "교황도, 스님도, 다시 태어날 때는 이름부터 바꿔요.",
-    "caption": "교황도, 스님도, 다시 태어날 때는 이름부터 바꿔요.",
-    "skip": true
+    "caption": "교황도, 스님도, 다시 태어날 때는 이름부터 바꿔요."
    },
    {
     "name": "l01",
@@ -76,8 +75,7 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "오늘은 나도, 세상에 하나뿐인 이름을 하나 지어 볼 거예요.",
-    "caption": "오늘은 나도, 세상에 하나뿐인 이름을 하나 지어 볼 거예요.",
-    "skip": true
+    "caption": "오늘은 나도, 세상에 하나뿐인 이름을 하나 지어 볼 거예요."
    },
    {
     "name": "l02",
@@ -95,8 +93,7 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "\"나는 사람들 앞에서 내 생각을 자신 있게 말하는 사람이다.\" 이런 식으로요.",
-    "caption": "\"나는 사람들 앞에서 내 생각을 자신 있게 말하는 사람이다.\" 이런 식으로요.",
-    "skip": true
+    "caption": "\"나는 사람들 앞에서 내 생각을 자신 있게 말하는 사람이다.\" 이런 식으로요."
    },
    {
     "name": "l04",
@@ -105,8 +102,7 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "세 문장을 다시 읽고, 그 안에 흐르는 느낌을 한 단어로 골라요. 단단함, 자유, 빛처럼요.",
-    "caption": "세 문장을 다시 읽고, 그 안에 흐르는 느낌을 한 단어로 골라요. 단단함, 자유, 빛처럼요.",
-    "skip": true
+    "caption": "세 문장을 다시 읽고, 그 안에 흐르는 느낌을 한 단어로 골라요. 단단함, 자유, 빛처럼요."
    },
    {
     "name": "l05",
@@ -115,8 +111,7 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "이제 그 느낌으로 이름을 지어요. '빛'을 골랐다면, 빛을 뜻하는 라틴어 '룩스'에서, '룩시아'.",
-    "caption": "이제 그 느낌으로 이름을 지어요. '빛'을 골랐다면, 빛을 뜻하는 라틴어 '룩스'에서, '룩시아'.",
-    "skip": true
+    "caption": "이제 그 느낌으로 이름을 지어요. '빛'을 골랐다면, 빛을 뜻하는 라틴어 '룩스'에서, '룩시아'."
    },
    {
     "name": "l06",
@@ -125,8 +120,7 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "한국어든 외국어든, 세상에 없는 말이든 괜찮아요. 기준은 하나, 속으로 불러 봤을 때 기분이 좋아지는지.",
-    "caption": "한국어든 외국어든, 세상에 없는 말이든 괜찮아요. 기준은 하나, 속으로 불러 봤을 때 기분이 좋아지는지.",
-    "skip": true
+    "caption": "한국어든 외국어든, 세상에 없는 말이든 괜찮아요. 기준은 하나, 속으로 불러 봤을 때 기분이 좋아지는지."
    },
    {
     "name": "l07",
@@ -135,8 +129,7 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "고르는 순간이 오면 손을 살짝 쥐고 그 이름을 불러요. 그리고 물어봐요. \"이 이름의 나라면, 지금 뭘 고를까?\"",
-    "caption": "고르는 순간이 오면 손을 살짝 쥐고 그 이름을 불러요. 그리고 물어봐요. \"이 이름의 나라면, 지금 뭘 고를까?\"",
-    "skip": true
+    "caption": "고르는 순간이 오면 손을 살짝 쥐고 그 이름을 불러요. 그리고 물어봐요. \"이 이름의 나라면, 지금 뭘 고를까?\""
    },
    {
     "name": "l08",
@@ -148,6 +141,6 @@
     "caption": "여러분의 새 이름엔 어떤 느낌을 담고 싶어요? 댓글로 딱 한 단어만 남겨 주세요."
    }
   ],
-  "_music": "Bright gentle acoustic guitar and soft marimba playing a light playful curious melody that changes and grows across phrases, soft pizzicato strings, airy warm pad, a fresh hopeful creative feeling like naming something new on a sunny morning, cozy and uplifting, major key, 88 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no heavy percussion, not dark, not eerie, not mysterious, not sad"
+  "music": "Bright gentle acoustic guitar and soft marimba playing a light playful curious melody that changes and grows across phrases, soft pizzicato strings, airy warm pad, a fresh hopeful creative feeling like naming something new on a sunny morning, cozy and uplifting, major key, 88 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no heavy percussion, not dark, not eerie, not mysterious, not sad"
  }
 }

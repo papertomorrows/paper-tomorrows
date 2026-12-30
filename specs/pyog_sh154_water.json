@@ -1,0 +1,266 @@
+{
+ "id": "pyog_sh154_water",
+ "status": "ready-ep056",
+ "hook_size": 88,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "cap_pause": 0.45,
+ "min_tempo": 0.93,
+ "cap_lead": 0.1,
+ "hook": "물 한 컵으로|다시 태어나는 법",
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "visuals": [
+  "img_02.jpg",
+  "img_01.jpg",
+  "img_03.jpg",
+  "img_04.jpg",
+  "img_05.jpg",
+  "img_07.jpg",
+  "img_08.jpg",
+  "img_09.jpg",
+  "img_10.jpg",
+  "img_11.jpg",
+  "img_12.jpg"
+ ],
+ "seed": 561,
+ "assets": {
+  "style": "Cinematic photoreal film still, a strikingly beautiful original fictional Korean woman in her mid twenties with clear luminous skin, bright warm gentle eyes, shoulder-length softly wavy chestnut brown hair, cozy modern Korean apartment with warm wooden tones and green plants, lighting exactly as described in the scene, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, her face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+  "size": [
+   1080,
+   1920
+  ],
+  "animate": [],
+  "music_seconds": 185,
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "물 한 컵이면, 오늘 밤 다시 태어날 수 있어요.",
+    "caption": "물 한 컵이면, 오늘 밤 다시 태어날 수 있어요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "방 불을 끄고, 작은 불빛 하나만 남겨요. 그리고 천천히 숨을 세 번 쉬어요.",
+    "caption": "방 불을 끄고, 작은 불빛 하나만 남겨요. 그리고 천천히 숨을 세 번 쉬어요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "지금 앉은 이 자리가, 예전의 나와 새로운 나 사이의 문턱이에요.",
+    "caption": "지금 앉은 이 자리가, 예전의 나와 새로운 나 사이의 문턱이에요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "종이 한 장에, 지금까지의 나를 붙잡던 말을 적어요. \"나는 원래 이래\" 같은 말이요.",
+    "caption": "종이 한 장에, 지금까지의 나를 붙잡던 말을 적어요. \"나는 원래 이래\" 같은 말이요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "잘게 찢어서 물 컵에 넣고, 종이가 물에 풀어지는 걸 가만히 지켜봐요.",
+    "caption": "잘게 찢어서 물 컵에 넣고, 종이가 물에 풀어지는 걸 가만히 지켜봐요."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "다른 종이에는, 새로 태어날 나에게 붙일 새 이름을 적어요.",
+    "caption": "다른 종이에는, 새로 태어날 나에게 붙일 새 이름을 적어요."
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "두 손으로 감싸 쥐고, 눈을 감고, 새 이름을 속으로 세 번 불러요.",
+    "caption": "두 손으로 감싸 쥐고, 눈을 감고, 새 이름을 속으로 세 번 불러요."
+   },
+   {
+    "name": "l07",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "눈을 뜨고, 종이 위에 숨을 한 번 길게 불어 넣어요. 이름에 생명을 불어넣는 거예요.",
+    "caption": "눈을 뜨고, 종이 위에 숨을 한 번 길게 불어 넣어요. 이름에 생명을 불어넣는 거예요."
+   },
+   {
+    "name": "l08",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "종이 조각은 건져 내고, 물을 흘려보내요. 예전의 나도 그 물과 함께 흘러가요.",
+    "caption": "종이 조각은 건져 내고, 물을 흘려보내요. 예전의 나도 그 물과 함께 흘러가요."
+   },
+   {
+    "name": "l09",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "이제 불을 켜요. 이 방에 있는 건, 새 이름의 나예요.",
+    "caption": "이제 불을 켜요. 이 방에 있는 건, 새 이름의 나예요."
+   },
+   {
+    "name": "l10",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "새 이름에 담고 싶은 느낌, 댓글에 한 단어로 남겨 주세요.",
+    "caption": "새 이름에 담고 싶은 느낌, 댓글에 한 단어로 남겨 주세요."
+   }
+  ],
+  "images": [
+   {
+    "prompt": "She sits at her light oak desk in her cozy room in the early evening wearing a soft cream knit cardigan, smiling gently at the camera, both hands resting on the desk beside a blank notebook and a pen, warm lamp light."
+   },
+   {
+    "ref": 0,
+    "prompt": "She lights a single small white candle on her desk in a dark room at night wearing a soft cream knit cardigan, the warm candle glow softly lighting her calm focused face, the rest of the room in deep shadow."
+   },
+   {
+    "plain": true,
+    "prompt": "A clear glass of water beside a single lit small white candle on a wooden desk in a dark cozy room at night, two blank sheets of white paper and a pen next to it, warm magical golden glow reflecting in the water, sacred quiet atmosphere. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no faces, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "ref": 0,
+    "prompt": "She sits on a floor cushion in a dark room lit only by one small candle wearing a soft cream knit cardigan, eyes closed, breathing slowly and deeply, hands resting on her knees, peaceful serene expression."
+   },
+   {
+    "ref": 0,
+    "prompt": "She writes on a sheet of white paper with a pen at her desk by candlelight at night wearing a soft cream knit cardigan, a thoughtful slightly heavy expression, a glass of water beside the paper."
+   },
+   {
+    "plain": true,
+    "prompt": "Close-up of a woman's two hands tearing a sheet of white paper into small pieces above a clear glass of water on a wooden desk, lit by warm candlelight at night. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no letters, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "Macro close-up of small torn white paper pieces floating and softening in a clear glass of water, faint blue ink blurring and dissolving into the water, warm candle glow behind, magical calm mood. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no faces, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "Close-up of a woman's hand slowly writing with a black pen on a sheet of white paper by warm candlelight at night, the handwriting soft and out of focus so it cannot be read. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no letters, no watermark, no brand logos."
+   },
+   {
+    "ref": 0,
+    "prompt": "She sits by candlelight at night wearing a soft cream knit cardigan, holding a folded sheet of white paper gently with both hands close to her chest, eyes closed, a serene sacred expression."
+   },
+   {
+    "ref": 0,
+    "prompt": "She sits by candlelight at night wearing a soft cream knit cardigan, holding a sheet of white paper in both hands in front of her lips and gently blowing a soft breath onto it, eyes soft and tender, a quiet magical moment."
+   },
+   {
+    "plain": true,
+    "prompt": "Close-up of a woman's hand pouring clear water from a glass into a clean white ceramic sink, the water flowing away down the drain, soft warm light. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no letters, no watermark, no brand logos."
+   },
+   {
+    "ref": 0,
+    "prompt": "She stands in her room at night wearing a soft cream knit cardigan, having just switched on the warm ceiling light, the whole room bathed in soft golden light, her hand lowering from the wall switch, she smiles with fresh bright renewed eyes."
+   },
+   {
+    "ref": 0,
+    "prompt": "She smiles warmly at the camera in her softly lit cozy room at night wearing a soft cream knit cardigan, holding a small folded white paper at chest height."
+   },
+   {
+    "ref": 0,
+    "prompt": "She writes three short lines in a notebook at a sunny cafe table in the afternoon wearing a light blue shirt, focused and hopeful, a cup of tea beside the notebook."
+   },
+   {
+    "ref": 0,
+    "prompt": "She stands confidently in front of a small group of colleagues seated with their backs to the camera in a bright modern meeting room, wearing a smart beige blazer, speaking with a calm confident smile and one open hand gesture."
+   },
+   {
+    "ref": 0,
+    "prompt": "She sits by a sunny window in the morning wearing a light blue shirt, eyes closed, smiling softly to herself with one hand resting on her chest, peaceful and happy."
+   },
+   {
+    "ref": 0,
+    "prompt": "She stands in a bright office hallway wearing a smart beige blazer, holding her phone in one hand and pausing thoughtfully before a decision, her other hand lightly closed into a gentle fist at her side."
+   },
+   {
+    "ref": 0,
+    "prompt": "She smiles brightly and playfully at the camera in her sunny room in the morning wearing a light blue shirt, holding a pen up beside her face."
+   },
+   {
+    "plain": true,
+    "prompt": "A humble old shared courtyard house in an Istanbul neighborhood in the 1970s, many small wooden doors around one courtyard, laundry lines, a shared water tap, warm nostalgic afternoon light. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no faces, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "An empty theater stage with a single vintage microphone stand under a warm golden spotlight, sparkling dust in the light beam, the audience seats dark, a feeling of a star about to be born. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no faces, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "A quiet Korean Buddhist mountain temple courtyard at dawn, soft mist, wooden halls with colorful dancheong eaves, a neatly folded grey monk robe on the wooden veranda, serene sacred atmosphere. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no faces, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "The interior of a grand old European cathedral, many lit candles, soft rays of light falling through tall windows, solemn sacred quiet atmosphere. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no faces, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "ref": 0,
+    "prompt": "She looks at her own reflection in a bathroom mirror in the evening wearing a grey hoodie, a tired resigned expression with a small sigh, soft dim light."
+   },
+   {
+    "ref": 0,
+    "prompt": "She lies on a light grey sofa in the afternoon wearing a grey hoodie, scrolling her phone while a closed laptop and an untouched notebook sit on the coffee table, a slightly guilty expression."
+   },
+   {
+    "ref": 0,
+    "prompt": "At an office desk a colleague whose back is to the camera hands her a thick stack of documents, she wears a smart beige blazer and politely declines with a gentle firm smile, one palm raised slightly."
+   },
+   {
+    "ref": 0,
+    "prompt": "She sits at her desk in the morning wearing a soft cream knit cardigan, tucking a small folded white paper into the back of a plain clear phone case, smiling softly."
+   },
+   {
+    "ref": 0,
+    "prompt": "She sits at her desk on a calm weekend morning wearing a soft cream knit cardigan, unfolding a small white paper and reading it with a soft reflective smile, sunlight on the desk."
+   },
+   {
+    "plain": true,
+    "prompt": "A small folded white paper tucked between the pages of an open diary lying on a neatly made bed beside a soft pillow, cozy warm morning light. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, no people, no faces, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "ref": 0,
+    "prompt": "She sits at her desk in front of an open laptop in the morning wearing a smart beige blazer, eyes closed for a moment before starting work, one hand lightly closed into a gentle fist, calm determined expression."
+   }
+  ],
+  "music": "Soft warm felt piano playing a slow tender flowing melody that gently evolves and varies across phrases, delicate celesta and harp sparkles like candlelight, warm soft string pad, a hushed sacred magical yet cozy feeling like a quiet candlelit night ritual of renewal, comforting and gently hopeful, major key, 70 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no percussion, not dark, not eerie, not mysterious, not scary, not sad"
+ }
+}

@@ -1,0 +1,175 @@
+{
+ "id": "pyog_sh158_thread",
+ "status": "ready-ep057",
+ "hook_size": 88,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "cap_pause": 0.45,
+ "min_tempo": 0.93,
+ "cap_lead": 0.1,
+ "hook": "실 한 가닥으로|그 사람과의 끈 끊는 법",
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9,
+  10
+ ],
+ "visuals": [
+  "img_00.jpg",
+  "img_00.jpg",
+  "img_00.jpg",
+  "img_00.jpg",
+  "img_01.jpg",
+  "img_01.jpg",
+  "img_02.jpg",
+  "img_03.jpg",
+  "img_04.jpg",
+  "img_04.jpg",
+  "img_05.jpg"
+ ],
+ "seed": 572,
+ "assets": {
+  "style": "Cinematic photoreal film still, a strikingly beautiful original fictional Korean woman in her mid twenties with clear luminous skin, bright warm gentle eyes, shoulder-length softly wavy chestnut brown hair, cozy modern Korean apartment with warm wooden tones and green plants, lighting exactly as described in the scene, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, her face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+  "size": [
+   1080,
+   1920
+  ],
+  "animate": [],
+  "music_seconds": 185,
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "끝난 사이인데도 그 사람 생각이 자꾸 난다면, 아직 보이지 않는 끈이 이어져 있는 거예요.",
+    "caption": "끝난 사이인데도 그 사람 생각이 자꾸 난다면, 아직 보이지 않는 끈이 이어져 있는 거예요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "오늘은 그 끈을, 실 한 가닥으로 내 눈앞에서 끊어 볼 거예요.",
+    "caption": "오늘은 그 끈을, 실 한 가닥으로 내 눈앞에서 끊어 볼 거예요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "빨간 실이 있다면 더 좋아요. 인연을 묶어 준다는 월하노인의 붉은 실처럼요.",
+    "caption": "빨간 실이 있다면 더 좋아요. 인연을 묶어 준다는 월하노인의 붉은 실처럼요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "먼저 창문을 조금 열어 두세요. 끊어진 끈이 빠져나갈 길이에요.",
+    "caption": "먼저 창문을 조금 열어 두세요. 끊어진 끈이 빠져나갈 길이에요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그 사람에게 서운했던 것들을 종이에 적고, 돌돌 말아요.",
+    "caption": "그 사람에게 서운했던 것들을 종이에 적고, 돌돌 말아요."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "실 한쪽은 그 종이에 묶고, 다른 쪽은 내 왼손 검지에 한 바퀴 감아요. 이 실이, 나와 그 사람을 이어 온 끈이에요.",
+    "caption": "실 한쪽은 그 종이에 묶고, 다른 쪽은 내 왼손 검지에 한 바퀴 감아요. 이 실이, 나와 그 사람을 이어 온 끈이에요."
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "눈을 감고, 숨을 세 번 깊게 쉬어요. 그리고 속으로 마지막 인사를 해요. 고마웠어. 이제 각자의 길로 가자.",
+    "caption": "눈을 감고, 숨을 세 번 깊게 쉬어요. 그리고 속으로 마지막 인사를 해요. 고마웠어. 이제 각자의 길로 가자."
+   },
+   {
+    "name": "l07",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "준비가 되면, 실 한가운데를 싹둑 잘라요.",
+    "caption": "준비가 되면, 실 한가운데를 싹둑 잘라요."
+   },
+   {
+    "name": "l08",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그리고 창문 쪽으로 숨을 길게 내쉬어요. 끈이 끊긴 자리로, 바람이 지나가요.",
+    "caption": "그리고 창문 쪽으로 숨을 길게 내쉬어요. 끈이 끊긴 자리로, 바람이 지나가요."
+   },
+   {
+    "name": "l09",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "서운했던 종이는 실과 함께 뭉쳐서, 오늘 안에 집 밖으로 내보내요.",
+    "caption": "서운했던 종이는 실과 함께 뭉쳐서, 오늘 안에 집 밖으로 내보내요."
+   },
+   {
+    "name": "l10",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "여러분이 오늘 끊고 싶은 끈은 어떤 끈이에요? 이름은 말고, 어떤 관계였는지만 댓글로 남겨 주세요.",
+    "caption": "여러분이 오늘 끊고 싶은 끈은 어떤 끈이에요? 이름은 말고, 어떤 관계였는지만 댓글로 남겨 주세요."
+   }
+  ],
+  "images": [
+   {
+    "plain": true,
+    "prompt": "Close-up of a woman's hand opening a window slightly at night, the sheer curtain starting to move in the breeze, city lights faint outside. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "Close-up on a wooden desk at night: a small rolled paper tied with a bright red thread, the thread stretching across the desk to a woman's left index finger wrapped once with the red thread, warm lamp light, magical mood. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no watermark, no brand logos."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits at her desk at night wearing a soft dusty pink knit sweater, eyes closed, a bright red thread wrapped once around her left index finger stretching across the desk, a peaceful solemn farewell expression."
+   },
+   {
+    "plain": true,
+    "prompt": "Extreme close-up of silver scissors cutting a bright red thread in the middle above a wooden desk, warm lamp light, the moment of cutting. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "Close-up of a woman's hand holding a small crumpled paper ball wrapped with red thread, at an apartment front door at night. Cinematic photoreal film still, shallow depth of field, subtle film grain, vertical 9:16 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no watermark, no brand logos."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She stands by an open window at night wearing a soft dusty pink knit sweater, the curtain flowing in the breeze, smiling with a light free relieved expression, eyes bright."
+   }
+  ],
+  "music": "Delicate harp and soft celesta playing a flowing magical melody that gently grows and varies, warm airy strings and a soft shimmering pad, a hushed sacred yet cozy feeling like a gentle moonlit night ritual of letting go and fresh air through an open window, comforting and hopeful, major key, 72 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no percussion, not dark, not eerie, not mysterious, not scary, not sad"
+ }
+}

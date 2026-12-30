@@ -1,0 +1,95 @@
+{
+ "id": "pyog_sh159_lfimg",
+ "status": "ready-ep057",
+ "assets": {
+  "style": "Cinematic photoreal film still, a strikingly beautiful original fictional Korean woman in her mid twenties with clear luminous skin, bright warm gentle eyes, shoulder-length softly wavy chestnut brown hair, cozy modern Korean apartment with warm wooden tones and green plants, lighting exactly as described in the scene, shallow depth of field, subtle film grain, wide 16:9 composition with one clear subject, her face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+  "size": [
+   1920,
+   1080
+  ],
+  "animate": [],
+  "voices": [],
+  "images": [
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She lies in bed at night wearing a soft dusty pink knit sweater, looking at her phone screen with a lonely longing expression, the phone light on her face."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She stops on a city street in the evening wearing a beige trench coat, turning her head with a startled heart-skipping expression as a stranger walks away in the crowd."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She lies awake in bed at night wearing a soft dusty pink knit sweater, staring at the ceiling, replaying old words in her head, a tired sad expression, dim blue moonlight."
+   },
+   {
+    "plain": true,
+    "prompt": "Two dark silhouettes standing far apart in a misty dusk field, a faint thin glowing golden thread of light connecting them, magical and quiet. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, no faces, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "A traditional Chinese garden at night under a full moon, an old tree with many bright red threads tied on its branches gently swaying, lanterns glowing softly, magical romantic legend atmosphere. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, no faces, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She slumps on a light grey sofa in the evening wearing a soft dusty pink knit sweater, drained and tired for no clear reason, staring blankly."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She laughs warmly with a friend whose back is to the camera at a sunny cafe table, wearing a light blue shirt, a happy memory."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits cross-legged on a floor cushion in her quiet room in the evening wearing a soft dusty pink knit sweater, eyes closed, a phone timer face up beside her, calm and brave."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She writes a letter at her desk in the evening wearing a soft dusty pink knit sweater, a sheet of paper folded vertically into three columns, a thoughtful emotional expression."
+   },
+   {
+    "plain": true,
+    "prompt": "Close-up of a sheet of white paper folded vertically into three columns on a wooden desk, a pen beside it, handwriting blurred and unreadable, warm lamp light. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "A spool of bright red thread, a pair of silver scissors and a folded handwritten letter neatly placed on a wooden desk at night, warm lamp light, a ritual about to begin. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, no faces, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "Close-up of a woman's hands cutting a sheet of paper along its fold lines with silver scissors on a wooden desk, warm lamp light. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "Close-up of a woman's hand hovering and pausing just before tapping a glowing phone screen in a dark bedroom at night, then the phone being placed face down. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no watermark, no brand logos."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits on her bedroom floor wearing a soft dusty pink knit sweater, gently closing the lid of a cardboard box filled with photos and small gifts, a calm bittersweet expression."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits alone at a cozy cafe window seat in the afternoon wearing a light blue shirt, enjoying her favorite drink with a peaceful content smile."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She writes one short line in a small notebook at her desk wearing a soft dusty pink knit sweater and gently closes it, a calm relieved expression."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She steps outside her apartment building at night wearing a beige trench coat and drops a small paper bundle into an outdoor trash bin, a light decisive expression."
+   },
+   {
+    "plain": true,
+    "prompt": "A small open notebook with two neatly cut paper strips with blurred handwriting tucked between the pages, on a wooden desk in soft morning light. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, no faces, no text, no letters, no numbers, no watermark, no brand logos."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She stands by an open window at night wearing a soft dusty pink knit sweater, eyes closed, breathing out slowly as the curtain flows in the breeze, serene."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She walks lightly down a bright tree-lined street in the morning wearing a beige trench coat, smiling with a fresh new-beginning feeling."
+   }
+  ]
+ }
+}

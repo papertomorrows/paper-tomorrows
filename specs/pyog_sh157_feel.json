@@ -1,0 +1,160 @@
+{
+ "id": "pyog_sh157_feel",
+ "status": "ready-ep057",
+ "hook_size": 88,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "cap_pause": 0.45,
+ "min_tempo": 0.93,
+ "cap_lead": 0.1,
+ "hook": "억지로 잊을수록|더 생각나는 이유",
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "visuals": [
+  "img_00.jpg",
+  "img_00.jpg",
+  "img_00.jpg",
+  "img_01.jpg",
+  "img_01.jpg",
+  "img_02.jpg",
+  "img_02.jpg",
+  "img_03.jpg",
+  "img_03.jpg",
+  "img_04.jpg"
+ ],
+ "seed": 571,
+ "assets": {
+  "style": "Cinematic photoreal film still, a strikingly beautiful original fictional Korean woman in her mid twenties with clear luminous skin, bright warm gentle eyes, shoulder-length softly wavy chestnut brown hair, cozy modern Korean apartment with warm wooden tones and green plants, lighting exactly as described in the scene, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, her face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+  "size": [
+   1080,
+   1920
+  ],
+  "animate": [],
+  "music_seconds": 185,
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그 사람, 잊으려고 할수록 더 생각나죠?",
+    "caption": "그 사람, 잊으려고 할수록 더 생각나죠?"
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "생각하지 말아야지 하고 꾹 누르면, 그 감정은 사라지지 않고 안에 남아요.",
+    "caption": "\"생각하지 말아야지\" 하고 꾹 누르면, 그 감정은 사라지지 않고 안에 남아요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그래서 밀어낼수록, 더 자주 튀어나오기 쉬워요.",
+    "caption": "그래서 밀어낼수록, 더 자주 튀어나오기 쉬워요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "방법은 반대예요. 딱 십 분만, 그 사람을 제대로 떠올려 보세요.",
+    "caption": "방법은 반대예요. 딱 10분만, 그 사람을 제대로 떠올려 보세요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "조용한 곳에 앉아 타이머를 맞추고, 올라오는 감정에 속으로 이름을 붙여요.",
+    "caption": "조용한 곳에 앉아 타이머를 맞추고, 올라오는 감정에 속으로 이름을 붙여요."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "아, 지금 서운하구나. 지금 화가 나는구나. 지금 그립구나.",
+    "caption": "아, 지금 서운하구나. 지금 화가 나는구나. 지금 그립구나."
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "눈물이 나면 울어도 괜찮아요. 감정이 다 지나갈 때까지, 그냥 지켜봐 주세요.",
+    "caption": "눈물이 나면 울어도 괜찮아요. 감정이 다 지나갈 때까지, 그냥 지켜봐 주세요."
+   },
+   {
+    "name": "l07",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "너무 힘들면 멈춰도 괜찮아요. 오늘은 삼 분이어도 충분해요.",
+    "caption": "너무 힘들면 멈춰도 괜찮아요. 오늘은 3분이어도 충분해요."
+   },
+   {
+    "name": "l08",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "끝까지 느껴 준 감정은, 조금씩 지나가요.",
+    "caption": "끝까지 느껴 준 감정은, 조금씩 지나가요."
+   },
+   {
+    "name": "l09",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "요즘 여러분이 가장 많이 느끼는 감정은 뭐예요? 한 단어로 댓글에 남겨 주세요.",
+    "caption": "요즘 여러분이 가장 많이 느끼는 감정은 뭐예요? 한 단어로 댓글에 남겨 주세요."
+   }
+  ],
+  "images": [
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits alone on her bed at night wearing a soft dusty pink knit sweater, staring at her glowing phone screen with a heavy longing sad expression, the room dark around her."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits quietly on a floor cushion in her dim cozy room at night wearing a soft dusty pink knit sweater, eyes closed, both hands resting on her knees, a small timer on the floor beside her, calm and brave."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits on the floor of her dim room at night wearing a soft dusty pink knit sweater, eyes closed, a single tear running down her cheek, letting herself feel the sadness, not hiding her face."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits on her bed at night wearing a soft dusty pink knit sweater, one hand resting on her chest, breathing slowly with eyes half closed, gently comforting herself."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits by a bright window in the morning wearing a soft dusty pink knit sweater, smiling softly with relief and lightness, sunlight on her face."
+   }
+  ],
+  "music": "Soft warm felt piano playing a slow gentle tender melody that evolves across phrases, warm cello countermelody, soft string pad, a comforting understanding feeling like a kind friend sitting beside you in a quiet evening, gently hopeful, major key, 68 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no percussion, not dark, not eerie, not mysterious, not scary, not sad, not melancholic"
+ }
+}

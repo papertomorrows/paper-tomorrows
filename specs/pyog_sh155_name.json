@@ -9,25 +9,45 @@
  "cap_lead": 0.1,
  "hook": "세상에 없는|내 이름 짓는 법",
  "line_vis": [
-  0,
-  1,
+  [
+   0,
+   1
+  ],
   2,
-  3,
-  4,
+  [
+   3,
+   4
+  ],
   5,
-  6,
-  7,
-  8
+  [
+   6,
+   7
+  ],
+  8,
+  [
+   9,
+   10
+  ],
+  [
+   11,
+   12
+  ],
+  13
  ],
  "visuals": [
   "img_21.jpg",
+  "gfx_namecards.mp4",
   "img_00.jpg",
   "img_13.jpg",
-  "img_14.jpg",
+  "gfx_notepad.mp4",
+  "img_14s.jpg",
+  "img_26.jpg",
+  "gfx_cards.mp4",
+  "gfx_luxmorph.mp4",
   "img_15.jpg",
-  "img_17.jpg",
-  "img_15.jpg",
-  "img_16.jpg",
+  "gfx_mood.mp4",
+  "img_24.jpg",
+  "gfx_hand.mp4",
   "img_17.jpg"
  ],
  "seed": 562,

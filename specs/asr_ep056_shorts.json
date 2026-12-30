@@ -1,0 +1,8 @@
+{
+ "id": "asr_ep056_shorts",
+ "status": "ready-asr1",
+ "shorts": [
+  "specs/pyog_sh154_water.json",
+  "specs/pyog_sh155_name.json"
+ ]
+}

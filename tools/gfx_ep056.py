@@ -1412,9 +1412,10 @@ def m_fork(c, t):
         ex, ey = jx + BW * .25 * u2, jy - BH * .36 * u2
         glow(c, ex, ey, 200, GOLD, .55 * u2)
         c.line([(jx, jy), (ex, ey)], col=A(GOLD, .95), w=46, raw=True)
-    c.text((BW * .25, BH * .08), "늘 고르던 길", 50, col=A((190, 180, 170, 255), 1), f=GAE, alpha=u1)
-    c.text((BW * .75, BH * .08), "아직 안 골라 본 길", 50, col=GOLD, f=GAE, alpha=u2)
-    c.text((BW / 2, BH * .99), "카르마는 벌이 아니에요", 60, col=WHITE, f=GAE, alpha=ease((t - 2.6) / .6))
+    fk = L("FKL", "늘 고르던 길|아직 안 골라 본 길")
+    c.text((BW * .25, BH * .08), fk[0], 50, col=A((190, 180, 170, 255), 1), f=GAE, alpha=u1)
+    c.text((BW * .75, BH * .08), fk[1], 50, col=GOLD, f=GAE, alpha=u2)
+    c.text((BW / 2, BH * .99), E("FKT", "카르마는 벌이 아니에요"), 60, col=WHITE, f=GAE, alpha=ease((t - 2.6) / .6))
 
 
 def m_newgame(c, t):
@@ -1501,7 +1502,7 @@ MODES.update({"labels": m_labels, "fork": m_fork, "newgame": m_newgame, "props":
 
 def frame(t):
     c = Cv()
-    MODES[MODE](c, t * float(E("SPEED", 1)))
+    MODES[MODE](c, max(0.0, t - float(E("OFF", 0))) * float(E("SPEED", 1)))
     return c.im.resize((W, H), Image.LANCZOS)
 
 

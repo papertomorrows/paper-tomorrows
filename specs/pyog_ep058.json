@@ -26,7 +26,7 @@
  "id": "pyog_ep058",
  "script": "pyog/ep058_spell.md",
  "seed": 581,
- "status": "done-ep058",
+ "status": "ready-ep058-lf2",
  "voice_id": "Korean_IntellectualMan",
  "speed": 1.14,
  "preview": false,
@@ -1163,9 +1163,8 @@
    "outputs/shorts/pyog_sh160_spell/img_02.jpg"
   ],
   "b1": [
-   "outputs/gfx/ep058_lamp.mp4",
-   "outputs/shorts/pyog_sh161_then/img_00.jpg",
-   "outputs/shorts/pyog_sh162_lfimg/img_11.jpg"
+   "outputs/shorts/pyog_sh162_lfimg/img_11.jpg",
+   "outputs/gfx/ep058_lamp.mp4"
   ],
   "b2": [
    "outputs/shorts/pyog_sh162_lfimg/img_02.jpg",
@@ -1200,6 +1199,7 @@
    "outputs/shorts/pyog_sh162_lfimg/img_09.jpg"
   ],
   "s3": [
+   "outputs/shorts/pyog_sh162_lfimg/img_01.jpg",
    "outputs/gfx/ep058_stampgr.mp4",
    "outputs/gfx/ep058_chat.mp4"
   ],
@@ -1221,11 +1221,12 @@
    "outputs/shorts/pyog_sh162_lfimg/img_13.jpg"
   ],
   "r1": [
+   "outputs/shorts/pyog_sh162_lfimg/img_03.jpg",
    "outputs/gfx/ep058_recap.mp4"
   ],
   "e1": [
-   "outputs/gfx/ep058_clear7.mp4",
    "outputs/shorts/pyog_sh162_lfimg/img_14.jpg",
+   "outputs/shorts/pyog_sh162_lfimg/img_09.jpg",
    "outputs/gfx/ep058_magic_cta.mp4"
   ]
  },
@@ -1246,13 +1247,6 @@
    ]
   },
   "a2:2": {
-   "fit": 0.62,
-   "y": [
-    0,
-    0.014
-   ]
-  },
-  "b1:1": {
    "fit": 0.62,
    "y": [
     0,

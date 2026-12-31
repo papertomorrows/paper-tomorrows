@@ -1,4 +1,4 @@
-voice check: 8/20 lines flagged
+voice check: 5/20 lines flagged
 
 ok pyog_sh160_spell l00 match=1.000
   SAY: 지금 이 순간에도, 여러분은 주문을 걸고 있어요. 그것도 내 운을 막는 주문을요.
@@ -19,10 +19,9 @@ ok pyog_sh160_spell l01 match=1.000
   HEARD: 내가 나에게 안 된다는 주문을 3650번 건 거예요.
   DIFF replace: [는주문을|삼천육백오십|번건거예] -> [3650]
 
-!! pyog_sh160_spell l04 match=1.000
-  SAY: 영어로 마법 주문을 스펠이라고 하죠. 그런데 이 단어엔, 글자를 쓴다는 뜻도 있어요.
-  HEARD: 영어로 마법 주문을 스펠이라고 하죠 그런데 이 단어엔 글자를 쓴다는 뜻도 있어요
-  PAUSE 0.51s between [영어로] and [주문을]
+ok pyog_sh160_spell l04 match=1.000
+  SAY: 마법 주문을 영어로 스펠이라고 하죠. 그런데 이 단어엔, 글자를 쓴다는 뜻도 있어요.
+  HEARD: 마법 주문을 영어로 스펠이라고 하죠. 그런데 이 단어엔 글자를 쓴다는 뜻도 있어요.
 
 ok pyog_sh160_spell l05 match=1.000
   SAY: 우리가 매일 하는 말이, 곧 나에게 거는 주문이라는 뜻이죠.
@@ -59,16 +58,16 @@ ok pyog_sh161_then l02 match=1.000
   SAY: 문제는, 아무것도 안 바꾸고 같은 말만 반복할 때예요.
   HEARD: 문제는 아무것도 안 바꾸고 같은 말만 반복할 때예요.
 
-!! pyog_sh161_then l03 match=0.923
-  SAY: 그럴 때 그래서를 붙이는 거예요. 소리 내지 않고, 속으로 해도 돼요.
-  HEARD: 그럴 때 글에서를 붙이는 거예요. 소리 내지 않고 속으로 해도 돼요.
-  DIFF replace: [그럴때|그래|서를붙이] -> [글에]
+ok pyog_sh161_then l03 match=1.000
+  SAY: 그럴 때 그래서, 이 한 마디를 붙이는 거예요. 소리 내지 않고, 속으로 해도 돼요.
+  HEARD: 그럴 때 그래서 이 한마디를 붙이는 거예요. 소리 내지 않고 속으로 해도 돼요.
 
-!! pyog_sh161_then l04 match=1.000
-  SAY: 아, 짜증 나. 그래서? 그래서 오늘은 이것만 끝내고 일찍 쉬자.
-  HEARD: 아, 짜증나. 그래서? 그래서 오늘은 이것만 끝내고 일찍 쉬자.
-  PAUSE 0.55s between [오늘은] and [끝내고]
-  PAUSE 0.55s between [끝내고] and [쉬자.]
+!! pyog_sh161_then l04 match=0.978
+  SAY: 아, 짜증 나. 그래서? 그래서 오늘은 이것만 끝내고, 일찍 쉬자.
+  HEARD: 짜증나. 그래서? 그래서 오늘은 이것만 끝내고 일찍 쉬자.
+  DIFF delete: [|아|짜증나그] -> []
+  PAUSE 0.48s between [] and [그래서?]
+  PAUSE 0.60s between [오늘은] and [끝내고]
 
 ok pyog_sh161_then l05 match=1.000
   SAY: 역시 나는 안 돼. 그래서? 그래서 다음엔 이 부분만 바꿔 보자.
@@ -86,7 +85,6 @@ ok pyog_sh161_then l08 match=1.000
   SAY: 움직이는 사람 곁엔, 같이 움직이는 사람이 모여요.
   HEARD: 움직이는 사람 곁엔 같이 움직이는 사람이 모여요.
 
-!! pyog_sh161_then l09 match=0.929
-  SAY: 오늘 여러분이 그래서를 붙이고 싶은 말은 뭐예요? 댓글로 남겨 주세요.
-  HEARD: 오늘 여러분이 글에서를 붙이고 싶은 말은 뭐예요? 댓글로 남겨주세요.
-  DIFF replace: [여러분이|그래|서를붙이] -> [글에]
+ok pyog_sh161_then l09 match=1.000
+  SAY: 오늘 여러분은 어떤 불평 뒤에, 그래서 한 마디를 붙이고 싶나요? 댓글로 남겨 주세요.
+  HEARD: 오늘 여러분은 어떤 불평 뒤에 그래서 한마디를 붙이고 싶나요? 댓글로 남겨주세요.

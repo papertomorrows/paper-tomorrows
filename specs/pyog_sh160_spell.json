@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh160_spell",
- "status": "done-ep058",
+ "status": "ready-ep058-revoice",
  "hook_size": 88,
  "hook_hi": 1,
  "gap": 0.3,
@@ -49,7 +49,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "지금 이 순간에도, 여러분은 주문을 걸고 있어요. 그것도 내 운을 막는 주문을요.",
-    "caption": "지금 이 순간에도, 여러분은 주문을 걸고 있어요. 그것도 내 운을 막는 주문을요."
+    "caption": "지금 이 순간에도, 여러분은 주문을 걸고 있어요. 그것도 내 운을 막는 주문을요.",
+    "skip": true
    },
    {
     "name": "l01",
@@ -58,7 +59,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "아, 피곤해. 어차피 안 될 거야. 나는 원래 이래.",
-    "caption": "\"아, 피곤해.\" \"어차피 안 될 거야.\" \"나는 원래 이래.\""
+    "caption": "\"아, 피곤해.\" \"어차피 안 될 거야.\" \"나는 원래 이래.\"",
+    "skip": true
    },
    {
     "name": "l02",
@@ -67,7 +69,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "이 말을 하루에 열 번만 해도, 일 년이면 삼천육백오십 번이에요.",
-    "caption": "이 말을 하루에 열 번만 해도, 1년이면 3,650번이에요."
+    "caption": "이 말을 하루에 열 번만 해도, 1년이면 3,650번이에요.",
+    "skip": true
    },
    {
     "name": "l03",
@@ -76,7 +79,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "내가 나에게, 안 된다는 주문을 삼천육백오십 번 건 거예요.",
-    "caption": "내가 나에게, 안 된다는 주문을 3,650번 건 거예요."
+    "caption": "내가 나에게, 안 된다는 주문을 3,650번 건 거예요.",
+    "skip": true
    },
    {
     "name": "l04",
@@ -84,8 +88,8 @@
     "voice_id": "Korean_IntellectualMan",
     "speed": 1.15,
     "lang": "Korean",
-    "text": "영어로 마법 주문을 스펠이라고 하죠. 그런데 이 단어엔, 글자를 쓴다는 뜻도 있어요.",
-    "caption": "영어로 마법 주문을 '스펠'이라고 하죠. 그런데 이 단어엔, 글자를 쓴다는 뜻도 있어요."
+    "text": "마법 주문을 영어로 스펠이라고 하죠. 그런데 이 단어엔, 글자를 쓴다는 뜻도 있어요.",
+    "caption": "마법 주문을 영어로 '스펠'이라고 하죠. 그런데 이 단어엔, 글자를 쓴다는 뜻도 있어요."
    },
    {
     "name": "l05",
@@ -94,7 +98,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "우리가 매일 하는 말이, 곧 나에게 거는 주문이라는 뜻이죠.",
-    "caption": "우리가 매일 하는 말이, 곧 나에게 거는 주문이라는 뜻이죠."
+    "caption": "우리가 매일 하는 말이, 곧 나에게 거는 주문이라는 뜻이죠.",
+    "skip": true
    },
    {
     "name": "l06",
@@ -103,7 +108,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그리고 이 주문은, 내 인생의 알고리즘을 움직여요.",
-    "caption": "그리고 이 주문은, 내 인생의 알고리즘을 움직여요."
+    "caption": "그리고 이 주문은, 내 인생의 알고리즘을 움직여요.",
+    "skip": true
    },
    {
     "name": "l07",
@@ -112,7 +118,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "어차피 안 돼를 누를수록, 내 인생은 안 되는 이유만 추천해 줘요.",
-    "caption": "\"어차피 안 돼\"를 누를수록, 내 인생은 안 되는 이유만 추천해 줘요."
+    "caption": "\"어차피 안 돼\"를 누를수록, 내 인생은 안 되는 이유만 추천해 줘요.",
+    "skip": true
    },
    {
     "name": "l08",
@@ -121,7 +128,8 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그런데 칠 일만 그 버튼에서 손을 떼면, 피드가 바뀌기 시작해요.",
-    "caption": "그런데 7일만 그 버튼에서 손을 떼면, 피드가 바뀌기 시작해요."
+    "caption": "그런데 7일만 그 버튼에서 손을 떼면, 피드가 바뀌기 시작해요.",
+    "skip": true
    },
    {
     "name": "l09",
@@ -130,10 +138,11 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "여러분이 풀고 싶은 낡은 주문은 뭐예요? 딱 한 마디만 댓글로 남겨 주세요.",
-    "caption": "여러분이 풀고 싶은 낡은 주문은 뭐예요? 딱 한 마디만 댓글로 남겨 주세요."
+    "caption": "여러분이 풀고 싶은 낡은 주문은 뭐예요? 딱 한 마디만 댓글로 남겨 주세요.",
+    "skip": true
    }
   ],
-  "images": [
+  "_images": [
    {
     "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
     "prompt": "She sits at her desk in the evening wearing a grey hoodie, letting out a long tired sigh with her chin resting on her hand, a heavy discouraged expression, warm desk lamp."
@@ -147,6 +156,6 @@
     "prompt": "She stands by a bright window in the morning wearing a light blue shirt, looking at her phone screen with a bright surprised happy smile, sunlight on her face."
    }
   ],
-  "music": "Soft shimmering celesta and gentle music box playing a curious enchanting melody that evolves across phrases, warm felt piano, airy strings and soft magical sparkles, a cozy mystical feeling like discovering a secret spell in a warm room, gently uplifting, major key, 76 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no percussion, not dark, not eerie, not mysterious, not scary, not sad"
+  "_music": "Soft shimmering celesta and gentle music box playing a curious enchanting melody that evolves across phrases, warm felt piano, airy strings and soft magical sparkles, a cozy mystical feeling like discovering a secret spell in a warm room, gently uplifting, major key, 76 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no percussion, not dark, not eerie, not mysterious, not scary, not sad"
  }
 }

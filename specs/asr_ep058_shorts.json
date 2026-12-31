@@ -1,6 +1,6 @@
 {
  "id": "asr_ep058_shorts",
- "status": "ready-asr2",
+ "status": "done-ep058",
  "shorts": [
   "specs/pyog_sh160_spell.json",
   "specs/pyog_sh161_then.json"

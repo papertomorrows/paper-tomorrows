@@ -1,6 +1,6 @@
 {
  "id": "pyog_sh161_then",
- "status": "ready-ep058-revoice",
+ "status": "done-ep058",
  "hook_size": 88,
  "hook_hi": 1,
  "gap": 0.3,
@@ -53,8 +53,7 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "불평이 나올 때, 딱 한 마디만 붙여 보세요. 그래서.",
-    "caption": "불평이 나올 때, 딱 한 마디만 붙여 보세요. '그래서'.",
-    "skip": true
+    "caption": "불평이 나올 때, 딱 한 마디만 붙여 보세요. '그래서'."
    },
    {
     "name": "l01",
@@ -63,8 +62,7 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "불평은 나쁜 게 아니에요. 뭐가 문제인지 알려 주니까요.",
-    "caption": "불평은 나쁜 게 아니에요. 뭐가 문제인지 알려 주니까요.",
-    "skip": true
+    "caption": "불평은 나쁜 게 아니에요. 뭐가 문제인지 알려 주니까요."
    },
    {
     "name": "l02",
@@ -73,8 +71,7 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "문제는, 아무것도 안 바꾸고 같은 말만 반복할 때예요.",
-    "caption": "문제는, 아무것도 안 바꾸고 같은 말만 반복할 때예요.",
-    "skip": true
+    "caption": "문제는, 아무것도 안 바꾸고 같은 말만 반복할 때예요."
    },
    {
     "name": "l03",
@@ -101,8 +98,7 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "역시 나는 안 돼. 그래서? 그래서 다음엔 이 부분만 바꿔 보자.",
-    "caption": "\"역시 나는 안 돼.\" 그래서? \"그래서 다음엔 이 부분만 바꿔 보자.\"",
-    "skip": true
+    "caption": "\"역시 나는 안 돼.\" 그래서? \"그래서 다음엔 이 부분만 바꿔 보자.\""
    },
    {
     "name": "l06",
@@ -111,8 +107,7 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "바꿀 수 없는 일이라면? 그래서, 그냥 내려놓자.",
-    "caption": "바꿀 수 없는 일이라면? \"그래서, 그냥 내려놓자.\"",
-    "skip": true
+    "caption": "바꿀 수 없는 일이라면? \"그래서, 그냥 내려놓자.\""
    },
    {
     "name": "l07",
@@ -121,8 +116,7 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "그래서 한 마디면, 불평이 다음 행동이 돼요. 투덜대던 자리에서, 움직이기 시작하는 거예요.",
-    "caption": "'그래서' 한 마디면, 불평이 다음 행동이 돼요. 투덜대던 자리에서, 움직이기 시작하는 거예요.",
-    "skip": true
+    "caption": "'그래서' 한 마디면, 불평이 다음 행동이 돼요. 투덜대던 자리에서, 움직이기 시작하는 거예요."
    },
    {
     "name": "l08",
@@ -131,8 +125,7 @@
     "speed": 1.15,
     "lang": "Korean",
     "text": "움직이는 사람 곁엔, 같이 움직이는 사람이 모여요.",
-    "caption": "움직이는 사람 곁엔, 같이 움직이는 사람이 모여요.",
-    "skip": true
+    "caption": "움직이는 사람 곁엔, 같이 움직이는 사람이 모여요."
    },
    {
     "name": "l09",
@@ -144,7 +137,7 @@
     "caption": "오늘 여러분은 어떤 불평 뒤에, '그래서' 한 마디를 붙이고 싶나요? 댓글로 남겨 주세요."
    }
   ],
-  "_images": [
+  "images": [
    {
     "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
     "prompt": "She sits at her office desk in the afternoon wearing a smart beige blazer, pausing for a moment with a thoughtful calm expression, one hand resting near her laptop."
@@ -158,6 +151,6 @@
     "prompt": "She laughs and talks with two colleagues whose backs are to the camera in a bright modern office, wearing a smart beige blazer, energetic friendly teamwork mood."
    }
   ],
-  "_music": "Light bright ukulele and soft whistle-like flute playing a cheerful clever melody that changes and grows across phrases, gentle pizzicato strings and soft claps-free bounce, a fresh witty motivating feeling like a smart little life hack on a sunny day, cozy and uplifting, major key, 96 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no heavy percussion, not dark, not eerie, not mysterious, not sad"
+  "music": "Light bright ukulele and soft whistle-like flute playing a cheerful clever melody that changes and grows across phrases, gentle pizzicato strings and soft claps-free bounce, a fresh witty motivating feeling like a smart little life hack on a sunny day, cozy and uplifting, major key, 96 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no heavy percussion, not dark, not eerie, not mysterious, not sad"
  }
 }

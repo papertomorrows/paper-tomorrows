@@ -2137,7 +2137,7 @@ def m_dict(c, t):
             for k, (n, m) in enumerate((("①", "마법 주문"), ("②", "글자를 쓰다"))):
                 a = ease((t - 1.3 - k * .8) / .4)
                 c.text((cx, cy - 20 + k * 130), f"{n} {m}", 64, col=A(VIOLET if k == 0 else RED, a), f=GAE, scale=sx)
-    titl(c, t, "주문 = 내가 쓰는 말", 2.9, y=BH * .98)
+    titl(c, t, "주문 = 내가 쓰는 말", 2.9, y=BH * .08)
 
 
 def phone(c, x, y, s=1.0):

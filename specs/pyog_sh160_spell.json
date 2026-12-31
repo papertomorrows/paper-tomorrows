@@ -21,15 +21,15 @@
   9
  ],
  "visuals": [
+  "gfx_magic.mp4",
+  "gfx_smoke.mp4",
+  "gfx_counter.mp4",
   "img_00.jpg",
-  "img_00.jpg",
-  "img_00.jpg",
-  "img_00.jpg",
-  "img_00.jpg",
+  "gfx_dict.mp4",
   "img_01.jpg",
-  "img_01.jpg",
-  "img_01.jpg",
-  "img_02.jpg",
+  "gfx_like.mp4",
+  "gfx_feed.mp4",
+  "gfx_refresh.mp4",
   "img_02.jpg"
  ],
  "seed": 581,

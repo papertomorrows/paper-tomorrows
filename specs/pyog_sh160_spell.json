@@ -1,0 +1,152 @@
+{
+ "id": "pyog_sh160_spell",
+ "status": "ready-ep058",
+ "hook_size": 88,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "cap_pause": 0.45,
+ "min_tempo": 0.93,
+ "cap_lead": 0.1,
+ "hook": "지금 이 순간에도|당신은 주문을 걸고 있어요",
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "visuals": [
+  "img_00.jpg",
+  "img_00.jpg",
+  "img_00.jpg",
+  "img_00.jpg",
+  "img_00.jpg",
+  "img_01.jpg",
+  "img_01.jpg",
+  "img_01.jpg",
+  "img_02.jpg",
+  "img_02.jpg"
+ ],
+ "seed": 581,
+ "assets": {
+  "style": "Cinematic photoreal film still, a strikingly beautiful original fictional Korean woman in her mid twenties with clear luminous skin, bright warm gentle eyes, shoulder-length softly wavy chestnut brown hair, cozy modern Korean apartment with warm wooden tones and green plants, lighting exactly as described in the scene, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, her face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+  "size": [
+   1080,
+   1920
+  ],
+  "animate": [],
+  "music_seconds": 185,
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "지금 이 순간에도, 여러분은 주문을 걸고 있어요. 그것도 내 운을 막는 주문을요.",
+    "caption": "지금 이 순간에도, 여러분은 주문을 걸고 있어요. 그것도 내 운을 막는 주문을요."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "아, 피곤해. 어차피 안 될 거야. 나는 원래 이래.",
+    "caption": "\"아, 피곤해.\" \"어차피 안 될 거야.\" \"나는 원래 이래.\""
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "이 말을 하루에 열 번만 해도, 일 년이면 삼천육백오십 번이에요.",
+    "caption": "이 말을 하루에 열 번만 해도, 1년이면 3,650번이에요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "내가 나에게, 안 된다는 주문을 삼천육백오십 번 건 거예요.",
+    "caption": "내가 나에게, 안 된다는 주문을 3,650번 건 거예요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "영어로 마법 주문을 스펠이라고 하죠. 그런데 이 단어엔, 글자를 쓴다는 뜻도 있어요.",
+    "caption": "영어로 마법 주문을 '스펠'이라고 하죠. 그런데 이 단어엔, 글자를 쓴다는 뜻도 있어요."
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "우리가 매일 하는 말이, 곧 나에게 거는 주문이라는 뜻이죠.",
+    "caption": "우리가 매일 하는 말이, 곧 나에게 거는 주문이라는 뜻이죠."
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그리고 이 주문은, 내 인생의 알고리즘을 움직여요.",
+    "caption": "그리고 이 주문은, 내 인생의 알고리즘을 움직여요."
+   },
+   {
+    "name": "l07",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "어차피 안 돼를 누를수록, 내 인생은 안 되는 이유만 추천해 줘요.",
+    "caption": "\"어차피 안 돼\"를 누를수록, 내 인생은 안 되는 이유만 추천해 줘요."
+   },
+   {
+    "name": "l08",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그런데 칠 일만 그 버튼에서 손을 떼면, 피드가 바뀌기 시작해요.",
+    "caption": "그런데 7일만 그 버튼에서 손을 떼면, 피드가 바뀌기 시작해요."
+   },
+   {
+    "name": "l09",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "여러분이 풀고 싶은 낡은 주문은 뭐예요? 딱 한 마디만 댓글로 남겨 주세요.",
+    "caption": "여러분이 풀고 싶은 낡은 주문은 뭐예요? 딱 한 마디만 댓글로 남겨 주세요."
+   }
+  ],
+  "images": [
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits at her desk in the evening wearing a grey hoodie, letting out a long tired sigh with her chin resting on her hand, a heavy discouraged expression, warm desk lamp."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits by a dark window at night wearing a soft cream knit cardigan, quietly murmuring to herself, faint glowing golden abstract light particles drifting from near her lips into the air like a spell, magical and quiet, no letters."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She stands by a bright window in the morning wearing a light blue shirt, looking at her phone screen with a bright surprised happy smile, sunlight on her face."
+   }
+  ],
+  "music": "Soft shimmering celesta and gentle music box playing a curious enchanting melody that evolves across phrases, warm felt piano, airy strings and soft magical sparkles, a cozy mystical feeling like discovering a secret spell in a warm room, gently uplifting, major key, 76 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no percussion, not dark, not eerie, not mysterious, not scary, not sad"
+ }
+}

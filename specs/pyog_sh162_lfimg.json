@@ -1,0 +1,75 @@
+{
+ "id": "pyog_sh162_lfimg",
+ "status": "ready-ep058",
+ "assets": {
+  "style": "Cinematic photoreal film still, a strikingly beautiful original fictional Korean woman in her mid twenties with clear luminous skin, bright warm gentle eyes, shoulder-length softly wavy chestnut brown hair, cozy modern Korean apartment with warm wooden tones and green plants, lighting exactly as described in the scene, shallow depth of field, subtle film grain, wide 16:9 composition with one clear subject, her face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+  "size": [
+   1920,
+   1080
+  ],
+  "animate": [],
+  "voices": [],
+  "images": [
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She slumps on a light grey sofa in the evening wearing a grey hoodie, rubbing her forehead with a tired weary expression as if saying she is exhausted."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She frowns at her laptop at a desk in the afternoon wearing a smart beige blazer, a resigned doubtful expression as if thinking it will never work."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She lies in bed at night wearing a grey hoodie, scrolling her phone with a dull tired face, the phone light glowing on her face."
+   },
+   {
+    "plain": true,
+    "prompt": "Close-up of a woman's hand writing a few short lines on a small sheet of paper on a wooden desk in soft morning light, handwriting blurred and unreadable. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "A small folded sheet of paper tucked under an upside-down small ceramic bowl on a wooden shelf, soft golden morning light, a quiet magical sealed feeling. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, no people, no faces, no text, no letters, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "Close-up of a woman's hand dropping a single shiny coin into the left pocket of her beige trench coat, soft morning light. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "Close-up of a woman's hand moving a single shiny coin from one jeans pocket to the other pocket, natural daylight. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "An open canvas tote bag on a table showing a small inner zip pocket and an outer pocket, a single shiny coin resting at the edge of the inner pocket, soft daylight. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, no people, no faces, no text, no letters, no watermark, no brand logos."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She stands in a bright office hallway wearing a smart beige blazer, pausing mid-step with one hand in her coat pocket, a small aware smile as she catches herself."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She walks home along a tree-lined street in the evening wearing a beige trench coat, light energetic steps, a content smile, warm sunset light."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She writes a short to-do list in a notebook at a bright cafe table wearing a light blue shirt, a motivated focused expression."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She confidently presents an idea to a small team seated with their backs to the camera in a bright meeting room, wearing a smart beige blazer, people leaning in with interest."
+   },
+   {
+    "plain": true,
+    "prompt": "Close-up of a woman's hands tearing a small folded sheet of paper into small pieces at night under a warm desk lamp, the pieces falling onto the desk. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no watermark, no brand logos."
+   },
+   {
+    "plain": true,
+    "prompt": "Close-up of a woman's hand placing a single shiny coin into the coin pocket of an open leather wallet, warm soft light. Cinematic photoreal film still, shallow depth of field, subtle film grain, wide 16:9 composition, only hands visible, anatomically correct natural hands with five fingers, no faces, no readable text, no watermark, no brand logos."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She stands by a sunny window in the morning wearing a soft cream knit cardigan, a calm confident smile, eyes bright, a new beginning feeling."
+   }
+  ]
+ }
+}

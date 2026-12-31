@@ -1,0 +1,152 @@
+{
+ "id": "pyog_sh161_then",
+ "status": "ready-ep058",
+ "hook_size": 88,
+ "hook_hi": 1,
+ "gap": 0.3,
+ "cap_pause": 0.45,
+ "min_tempo": 0.93,
+ "cap_lead": 0.1,
+ "hook": "불평할 때|이 한 마디만 붙이세요",
+ "line_vis": [
+  0,
+  1,
+  2,
+  3,
+  4,
+  5,
+  6,
+  7,
+  8,
+  9
+ ],
+ "visuals": [
+  "img_00.jpg",
+  "img_00.jpg",
+  "img_00.jpg",
+  "img_00.jpg",
+  "img_00.jpg",
+  "img_00.jpg",
+  "img_01.jpg",
+  "img_01.jpg",
+  "img_02.jpg",
+  "img_02.jpg"
+ ],
+ "seed": 582,
+ "assets": {
+  "style": "Cinematic photoreal film still, a strikingly beautiful original fictional Korean woman in her mid twenties with clear luminous skin, bright warm gentle eyes, shoulder-length softly wavy chestnut brown hair, cozy modern Korean apartment with warm wooden tones and green plants, lighting exactly as described in the scene, shallow depth of field, subtle film grain, vertical 9:16 composition with one clear subject, her face clearly visible, anatomically correct, exactly two arms and two hands, natural relaxed hands with five fingers, no extra limbs, no text, no letters, no numbers, no watermark, no alcohol, no brand logos.",
+  "size": [
+   1080,
+   1920
+  ],
+  "animate": [],
+  "music_seconds": 185,
+  "voices": [
+   {
+    "name": "l00",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "불평이 나올 때, 딱 한 마디만 붙여 보세요. 그래서.",
+    "caption": "불평이 나올 때, 딱 한 마디만 붙여 보세요. '그래서'."
+   },
+   {
+    "name": "l01",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "불평은 나쁜 게 아니에요. 뭐가 문제인지 알려 주니까요.",
+    "caption": "불평은 나쁜 게 아니에요. 뭐가 문제인지 알려 주니까요."
+   },
+   {
+    "name": "l02",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "문제는, 아무것도 안 바꾸고 같은 말만 반복할 때예요.",
+    "caption": "문제는, 아무것도 안 바꾸고 같은 말만 반복할 때예요."
+   },
+   {
+    "name": "l03",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그럴 때 그래서를 붙이는 거예요. 소리 내지 않고, 속으로 해도 돼요.",
+    "caption": "그럴 때 '그래서'를 붙이는 거예요. 소리 내지 않고, 속으로 해도 돼요."
+   },
+   {
+    "name": "l04",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "아, 짜증 나. 그래서? 그래서 오늘은 이것만 끝내고 일찍 쉬자.",
+    "caption": "\"아, 짜증 나.\" 그래서? \"그래서 오늘은 이것만 끝내고 일찍 쉬자.\""
+   },
+   {
+    "name": "l05",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "역시 나는 안 돼. 그래서? 그래서 다음엔 이 부분만 바꿔 보자.",
+    "caption": "\"역시 나는 안 돼.\" 그래서? \"그래서 다음엔 이 부분만 바꿔 보자.\""
+   },
+   {
+    "name": "l06",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "바꿀 수 없는 일이라면? 그래서, 그냥 내려놓자.",
+    "caption": "바꿀 수 없는 일이라면? \"그래서, 그냥 내려놓자.\""
+   },
+   {
+    "name": "l07",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "그래서 한 마디면, 불평이 다음 행동이 돼요. 투덜대던 자리에서, 움직이기 시작하는 거예요.",
+    "caption": "'그래서' 한 마디면, 불평이 다음 행동이 돼요. 투덜대던 자리에서, 움직이기 시작하는 거예요."
+   },
+   {
+    "name": "l08",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "움직이는 사람 곁엔, 같이 움직이는 사람이 모여요.",
+    "caption": "움직이는 사람 곁엔, 같이 움직이는 사람이 모여요."
+   },
+   {
+    "name": "l09",
+    "provider": "minimax",
+    "voice_id": "Korean_IntellectualMan",
+    "speed": 1.15,
+    "lang": "Korean",
+    "text": "오늘 여러분이 그래서를 붙이고 싶은 말은 뭐예요? 댓글로 남겨 주세요.",
+    "caption": "오늘 여러분이 '그래서'를 붙이고 싶은 말은 뭐예요? 댓글로 남겨 주세요."
+   }
+  ],
+  "images": [
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She sits at her office desk in the afternoon wearing a smart beige blazer, pausing for a moment with a thoughtful calm expression, one hand resting near her laptop."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She stands on a sunny balcony wearing a light blue shirt, exhaling slowly with her shoulders relaxing, eyes closed, a relieved light expression."
+   },
+   {
+    "ref_url": "https://raw.githubusercontent.com/papertomorrows/paper-tomorrows/main/outputs/shorts/pyog_sh154_water/img_00.jpg",
+    "prompt": "She laughs and talks with two colleagues whose backs are to the camera in a bright modern office, wearing a smart beige blazer, energetic friendly teamwork mood."
+   }
+  ],
+  "music": "Light bright ukulele and soft whistle-like flute playing a cheerful clever melody that changes and grows across phrases, gentle pizzicato strings and soft claps-free bounce, a fresh witty motivating feeling like a smart little life hack on a sunny day, cozy and uplifting, major key, 96 bpm, high quality studio recording, natural soft dynamics, low volume, spacious for spoken narration, no vocals, no drums, no heavy percussion, not dark, not eerie, not mysterious, not sad"
+ }
+}
